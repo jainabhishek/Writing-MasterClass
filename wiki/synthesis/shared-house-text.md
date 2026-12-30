@@ -36,7 +36,7 @@ On 2026-12-29, a script compared the text of the 20 class guides and workbooks, 
 
 - Follow the advice if it helps. It is sound general advice, and it is not wrong because staff wrote it.
 - Do not count it as agreement between writers.
-- For a writer's own view, trust what the guide quotes from the writer, and what the writer's drafts and outlines show. Examples are [[baldacci-the-innocent-outline]], [[patterson-honeymoon-outline]], and [[rhimes-scandal-pilot-final]].
+- For a writer's own view, trust what the guide quotes from the writer, and what the writer's drafts and outlines show. [[drafting-and-revision]] collects that evidence.
 
 ## Related
 

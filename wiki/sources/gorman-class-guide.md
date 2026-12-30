@@ -111,7 +111,7 @@ The guide lists groups and magazines, such as Cave Canem, WriteGirl, and the Nuy
 
 ## Examples worth studying
 
-- "The Man the Color of Midnight" by Arielle Davis, printed with hand-made pencil and red marks (p. 12). The marks number the sections, circle words, and add slashes inside lines. It shows what a close-read page looks like. The marks are in the PDF image only, and the text capture does not hold them.
+- "The Man the Color of Midnight" by Arielle Davis, printed with hand-made pencil and red marks (p. 12, image). The marks number the sections, circle words, and add slashes inside lines. It shows what a close-read page looks like. The marks are in the PDF image only, and the text capture does not hold them.
 - Plummer's diary page beside the haiku idea (p. 25). It shows a document becoming a form.
 - Five earlier inaugural poets: Frost, Angelou, Williams, Alexander, and Blanco (p. 33-35). Each entry gives the poet, the context, and the message. It is a model for studying an occasional poem.
 - Notes on craft from six Black American women writers (p. 8-9). Toni Morrison points to the power of what a writer leaves out (p. 8).

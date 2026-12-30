@@ -46,6 +46,8 @@ wiki/
 - Every page starts with the frontmatter from `templates/`.
 - **Cite every claim.** On a source page, give the PDF page: `(p. 12)`. On any
   other page, give the source and the page: `([[mamet-class-guide]], p. 12)`.
+  If the words are visible only in the PDF image, and not in `raw/`, write
+  `(p. 12, image)`.
 - **Say who says it.** Advice belongs to a writer. "Patterson outlines first" is
   useful. "Writers should outline first" hides that Atwood disagrees.
 - **Keep disagreements.** When two writers conflict, record both under
@@ -99,6 +101,8 @@ page supports the claim, so also compare a sample of claims with
 `python3 tools/show_page.py <slug> <page>`. Then read pages for what the tool cannot see:
 contradictions, claims with no page number, missing concept pages, and missing
 links. Report first, and fix after the human agrees.
+
+After any change in `tools/`, run `python3 tools/test_tools.py`. It needs no PDF.
 
 ## Log format
 
