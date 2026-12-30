@@ -53,7 +53,8 @@ wiki/
 - **Cite every claim.** On a source page, give the PDF page: `(p. 12)`. On any
   other page, give the source and the page: `([[mamet-class-guide]], p. 12)`.
   Write page numbers only as `p. 5`, `pp. 5-7`, or `pp. 5, 7, and 9`. The checker
-  reports every other form.
+  reports "p 5", "pg. 5", "(5)", and "(page 5)". It cannot report "page 5"
+  outside a bracket, and only counts it.
   On a source page, `(p. 12)` always means that page's own source. So name any
   other source inside the brackets.
   Each paragraph, list item, and table row names its own source.
@@ -67,6 +68,7 @@ wiki/
   page reports it as her view, such as "Judy believes". For other text, write
   "Blume's guide says". If the page credits an outsider, name the outsider. If
   the page sets a task for the reader, do not call it the writer's habit.
+  A tip for the reader is not a habit either: write "Rhimes tells you to plan".
 - **Read who signs a chapter quote.** Seven guides sign the quote at the head of
   a chapter: Blume, Gladwell, Mamet, Patterson, Rhimes, Stine, and Woodward. The
   name is the teacher's, with one exception: Jack Black, who plays Stine in a film

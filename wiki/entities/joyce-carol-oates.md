@@ -15,7 +15,7 @@ tags: [short-story, novelist, teacher, workshop, literary-fiction]
 
 Oates teaches the short story to undergraduates at Princeton, and her class borrows the format of that course ([[oates-class-workbook]], p. 2). She advises a fast first draft, in one sitting if possible. She rewrites her own work again and again ([[oates-class-workbook]], pp. 5-6).
 
-She has kept a journal since she was 21 ([[oates-class-workbook]], p. 10). She runs, walks, and daydreams to find stories ([[oates-class-workbook]], p. 11). She works in the quiet hours, near a window that looks onto nature ([[oates-class-workbook]], pp. 7, 65).
+She has kept a journal since she was 21 ([[oates-class-workbook]], p. 10). Walks and runs have been part of her process for years. She tells you to walk, and then to write down your thoughts about a story ([[oates-class-workbook]], p. 11). She works in the quiet hours, near a window that looks onto nature ([[oates-class-workbook]], pp. 7, 65).
 
 She traces her fiction about domestic violence to a family next door in her childhood ([[oates-class-workbook]], p. 19). Some early critics were hostile to a woman who wrote about large political subjects, and she continued ([[oates-class-workbook]], p. 18).
 

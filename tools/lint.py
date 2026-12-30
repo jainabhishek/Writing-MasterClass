@@ -43,7 +43,7 @@ from dedup import all_pairs, load_ignore
 from search import find_orphans
 from wikilib import (FOLDER_TYPES, INDEX_FILE, ROOT, WIKI_DIR, extract_links,
                      is_empty, load_raw, load_wiki, norm_path, raw_files,
-                     require_layout, split_fences, under_raw, unreadable_raw)
+                     options, require_layout, split_fences, under_raw, unreadable_raw)
 
 REQUIRED_FIELDS = ("title", "type", "created", "updated", "tags")
 
@@ -180,6 +180,7 @@ def check_duplicates():
 
 
 def main() -> int:
+    options(__doc__)
     require_layout()
     pages = load_wiki()
     raw = load_raw()

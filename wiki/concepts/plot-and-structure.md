@@ -15,7 +15,7 @@ tags: [plot, structure, time, flashback, planting, payoff, middle]
 - **Something must break the routine.** Atwood's guide says that an ordinary day is a routine, and not yet a story ([[atwood-class-guide]], p. 10). Mamet's guide asks for a precipitating event ([[mamet-class-guide]], p. 16). Blume tells you to start on the day when something changes ([[blume-class-guide]], p. 23).
 - **One question holds the whole.** In Mamet's guide, the end answers the question that the start raised ([[mamet-class-guide]], p. 16). Brown's guide calls it the sole dramatic question ([[brown-class-guide]], p. 47). Baldacci's workbook calls it the major dramatic question ([[baldacci-class-workbook]], p. 26).
 - **The middle is the hard part.** Atwood finds it the hardest part to write ([[atwood-class-guide]], p. 69). The guides for Blume ([[blume-class-guide]], p. 27) and Mamet ([[mamet-class-guide]], p. 8) also call it hard.
-- **Prepare what you will use.** Stine's guide says to go back and set up a twist that you add late ([[stine-class-guide]], p. 42). Rhimes plans act breaks early, so that each one is prepared and then pays off ([[rhimes-class-guide]], p. 36).
+- **Prepare what you will use.** Stine's guide says to go back and set up a twist that you add late ([[stine-class-guide]], p. 42). Rhimes advises you to plan act breaks early, and to plant, build, and pay off each one ([[rhimes-class-guide]], p. 36).
 
 ## Methods to try
 

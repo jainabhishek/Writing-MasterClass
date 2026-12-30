@@ -14,11 +14,11 @@ tags: [screenwriting, playwriting, television, adaptation, pitching]
 
 The three main voices are [[david-mamet]] (stage and film), [[shonda-rhimes]] (television), and [[amy-tan]] (adapting her own novel).
 
-- **Each scene must earn its place.** Mamet cuts anything that the audience would not miss ([[mamet-class-guide]], p. 35). Rhimes asks whether the story could still be told without it ([[rhimes-class-guide]], p. 40).
+- **Each scene must earn its place.** Mamet's guide tells you to cut any scene that the audience would not miss ([[mamet-class-guide]], p. 35). Rhimes asks whether the story could still be told without it ([[rhimes-class-guide]], p. 40).
 - **People hide what they want.** Mamet's characters speak only to get something ([[mamet-class-guide]], p. 29). Rhimes says that people rarely say exactly what they mean ([[rhimes-class-guide]], p. 33).
 - **Do not stop the drama to give facts.** Mamet's guide trims exposition for as long as the audience still keeps up ([[mamet-class-guide]], p. 32). Rhimes's guide gives the facts to an audience guide, a character who learns them when we do ([[rhimes-class-guide]], p. 30).
 - **Let the picture carry it.** Tan learned that a script cannot explain; the viewer must see ([[tan-class-guide]], p. 18). Rhimes shows how Olivia's silence conveys fear and respect ([[rhimes-class-guide]], p. 44). Her guide also asks for visual ways to show who a character is (p. 18).
-- **Know the end first.** Mamet writes the plot on one page before the script ([[mamet-class-guide]], p. 16). Rhimes pictures the last scene before she starts ([[rhimes-class-guide]], p. 26).
+- **Know the end first.** Mamet says that you are ready to write when the plot fits on one page ([[mamet-class-guide]], p. 16). Rhimes pictures the last scene before she starts ([[rhimes-class-guide]], p. 26).
 
 ## Methods to try
 
@@ -41,7 +41,7 @@ The three main voices are [[david-mamet]] (stage and film), [[shonda-rhimes]] (t
 4. Act four starts the ticking clock.
 5. Act five gives the victory.
 
-Each act runs about 11 pages. An A story leads, a B story supports it, and a small C story runs through ([[rhimes-class-guide]], p. 23). Rhimes goes from beat sheet to outline to script ([[rhimes-class-guide]], p. 26).
+Each act runs about 11 pages. An A story leads, a B story supports it, and a small C story runs through ([[rhimes-class-guide]], p. 23). Rhimes recommends a beat sheet, then an outline, and then the script ([[rhimes-class-guide]], p. 26).
 
 **Tan's guide: adapt a book.** Count one page as about one minute. Do not copy the book too closely, and do not betray its readers. The guide also quotes Gillian Flynn, the author of *Gone Girl*, who gives every scene several jobs ([[tan-class-guide]], p. 18).
 

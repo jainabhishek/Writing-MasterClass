@@ -16,18 +16,30 @@ Problems (exit 1):
     bad-page    a page number that its source does not have, or that has no
                 source link before it, or that stands beside a link to a page
                 that is not a source
-    unread      a page number in any form but these: "p. 5", "pp. 5-7", "pp. 5, 7,
-                and 9", each with an optional ", image". The bracket around a
-                page number may hold other digits only in a link, or after "ch."
-                or "beats". A range that runs backward is also unread.
+    unread      a page number that is not in one of these forms: "p. 5",
+                "pp. 5-7", "pp. 5, 7, and 9", each with an optional ", image".
+                The tool reports these cases:
+                - "p 5", "pg. 5", "P. 5", or "p. xii", in any place
+                - other digits in a bracket that holds a link or a page number,
+                  unless they stand in the link, or after "ch." or "beats"
+                - a bracket that holds only numbers, such as "(5)" or "[5]". A
+                  bracket that holds only years from 1500 to 2099 is allowed.
+                - "page 5" in a bracket
+                - other digits within three words after a page number
+                - a range that runs backward
+                It does not report "page 5" outside a bracket, but counts it.
     quote       a quotation of 4 or more words that its cited source lacks. If
                 "..." or square brackets divide it, each part needs 3 words or
                 more, and the parts must stand in the same order in the source.
+                A part starts and ends at a whole word of the source, except where
+                a square bracket touches it, as in "[w]rite".
     quote-page  a quotation that the source has, but not on the cited page. It
                 may start on the cited page and end on the next one.
     long-quote  a quotation of 15 words or more
     no-page     a source link on a concept, entity, overview, or synthesis page
-                with no page number, in a unit of more than 12 words
+                with no page number, in a unit of more than 12 words. A link in a
+                round bracket needs its own page number. A link in the running
+                text needs one, or another link to that source that has one.
     copied      12 or more words in a row that match a cited source and are not
                 in quotation marks
     unbalanced  an odd number of straight double quotation marks in a unit, or a
@@ -51,7 +63,7 @@ them.
 import re
 import sys
 
-from wikilib import RAW_DIR, ROOT, load_wiki, require, require_layout
+from wikilib import RAW_DIR, ROOT, load_wiki, options, require, require_layout
 
 PAGE_RE = re.compile(r"^=== PAGE (\d+) \[\w+\] ===$", re.M)
 NUMS = r"\d+(?:\s*[-–]\s*\d+)?(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)\d+(?:\s*[-–]\s*\d+)?)*"
@@ -69,6 +81,9 @@ LABEL_RE = re.compile(r"\b(?:ch\.|beats)\s*\d+(?:-\d+)?")
 # Outside a bracket: a digit within three words of a page number.
 NEAR_RE = re.compile(r"[^\w|.]*(?:[A-Za-z]+[^\w|.]+){0,3}\d")
 IN_WORDS_RE = re.compile(r"\bpages?\s+\d+", re.I)
+# A bracket that holds only numbers, and the years that such a bracket may hold.
+BARE_RE = re.compile(rf"\s*{NUMS}(?:,\s*image)?\s*")
+YEAR_RE = re.compile(r"(?:1[5-9]|20)\d\d")
 MIN_PIECE = 3
 KINDS = ("no-capture", "bad-page", "unread", "quote", "quote-page", "long-quote",
          "no-page", "copied", "unbalanced")
@@ -76,11 +91,43 @@ MAX_QUOTE = 14
 COPY_RUN = 12
 
 
+class Text:
+    """Text without case, spacing, or punctuation, and where its words start and end."""
+
+    def __init__(self, s=""):
+        s = re.sub(r"\[(?:check|X|\?|illegible)\]", " ", s)  # marks in transcriptions
+        s = re.sub(r"[-\u00ad]\s*\n\s*", "", s)
+        s = s.replace("ﬁ", "fi").replace("ﬂ", "fl").replace("ﬀ", "ff").replace("ﬃ", "ffi")
+        self.s, self.starts, self.ends = "", set(), set()
+        parts, at = [], 0
+        # "can't" is one word, so that "can" does not match a part of it.
+        for word in re.findall(r"[^\W_]+(?:['’][^\W_]+)*", s.lower()):
+            plain = re.sub(r"[^a-z0-9]+", "", word)
+            self.starts.add(at)
+            at += len(plain)
+            self.ends.add(at)
+            parts.append(plain)
+        self.s = "".join(parts)
+
+    def __add__(self, other):
+        both, n = Text(), len(self.s)
+        both.s = self.s + other.s
+        both.starts = self.starts | {n + i for i in other.starts}
+        both.ends = self.ends | {n + i for i in other.ends}
+        return both
+
+    def find(self, piece, at, cut_start, cut_end):
+        """The end of the first match from `at` that starts and ends at a whole word, or -1."""
+        while (at := self.s.find(piece, at)) >= 0:
+            end = at + len(piece)
+            if (cut_start or at in self.starts) and (cut_end or end in self.ends):
+                return end
+            at += 1
+        return -1
+
+
 def norm(s):
-    s = re.sub(r"\[(?:check|X|\?|illegible)\]", " ", s)  # marks in transcriptions
-    s = re.sub(r"[-\u00ad]\s*\n\s*", "", s)
-    s = s.replace("ﬁ", "fi").replace("ﬂ", "fl").replace("ﬀ", "ff").replace("ﬃ", "ffi")
-    return re.sub(r"[^a-z0-9]+", "", s.lower())
+    return Text(s).s
 
 
 def words(s):
@@ -130,9 +177,23 @@ def bracket_around(text, at):
     return text[start:] if depth else None
 
 
+def brackets(text):
+    """The text in each outermost bracket, round or square. A link is "\x00"."""
+    out, depth, start = [], 0, 0
+    for i, ch in enumerate(text):
+        if ch in "([":
+            start = i + 1 if depth == 0 else start
+            depth += 1
+        elif ch in ")]" and depth:
+            depth -= 1
+            if depth == 0:
+                out.append(text[start:i])
+    return out + ([text[start:]] if depth else [])
+
+
 def unread_pages(text):
     """The page numbers in a unit that are not in a form that CITE_RE reads."""
-    text = re.sub(r"\[\[[^\]]*\]\]", "[]", text)
+    text = re.sub(r"\[\[[^\]]*\]\]", "\x00", text)
     good = {m.start(): m for m in CITE_RE.finditer(text)}
     out = [text[m.start():m.start() + 20] for m in MARK_RE.finditer(text) if m.start() not in good]
     for at, m in good.items():
@@ -145,17 +206,26 @@ def unread_pages(text):
             out.append(inside or text[at:extra.end()])
         out += [f"{a}-{b} runs backward" for a, b in
                 re.findall(r"(\d+)\s*[-–]\s*(\d+)", m.group("cite")) if int(b) < int(a)]
+    for inside in brackets(text):
+        rest = LABEL_RE.sub("", CITE_RE.sub("", inside))
+        bare = BARE_RE.fullmatch(rest) and not all(map(YEAR_RE.fullmatch, re.findall(r"\d+", rest)))
+        if bare or IN_WORDS_RE.search(rest) or ("\x00" in inside and re.search(r"\d", rest)):
+            out.append(f"({inside})".replace("\x00", "[[...]]"))
     return out
 
 
 def in_text(quote, hay):
     """True if the pieces of the quotation stand in `hay`, in the same order."""
     at = 0
-    for piece in map(norm, pieces_of(quote)):
-        at = hay.find(piece, at)
+    for piece in re.finditer(r"(\[[^\]]*\])|((?:(?!\.\.\.|…|\[[^\]]*\]).)+)", quote, re.S):
+        if piece.group(1) or not norm(piece.group()):
+            continue
+        # "[w]rite": the bracket replaces a part of the word that it touches.
+        cut_start = re.search(r"\]\w$", quote[:piece.start() + 1])
+        cut_end = re.match(r"\w\[", quote[piece.end() - 1:])
+        at = hay.find(norm(piece.group()), at, cut_start, cut_end)
         if at < 0:
             return False
-        at += len(piece)
     return True
 
 
@@ -167,13 +237,13 @@ def directly_beside(gap):
 class Source:
     def __init__(self, text):
         self.pages = pages_of(text)
-        self.norm = {n: norm(t) for n, t in self.pages.items()}
-        self.all = norm("\n".join(self.pages.values()))
+        self.text = {n: Text(t) for n, t in self.pages.items()}
+        self.all = Text("\n".join(self.pages.values()))
         toks = words("\n".join(self.pages.values()))
         self.runs = {tuple(toks[i:i + COPY_RUN]) for i in range(len(toks) - COPY_RUN + 1)}
 
     def on_page(self, quote, n):
-        here, after = self.norm.get(n, ""), self.norm.get(n + 1, "")
+        here, after = self.text.get(n, Text()), self.text.get(n + 1, Text())
         return in_text(quote, here) or (in_text(quote, here + after)
                                         and not in_text(quote, after))
 
@@ -188,7 +258,7 @@ def check_unit(unit, own, src, report, skip):
             beside = (slug, m.end())
             if slug in src:
                 last, link_end = slug, m.end()
-                linked.append([slug, False])
+                linked.append([slug, False, bracket_around(text, m.start()) is not None])
         elif m.group("cite"):
             home = own if own and not (last and directly_beside(text[link_end:m.start()])) else last
             homes = [home] if home else []
@@ -254,12 +324,12 @@ def check_unit(unit, own, src, report, skip):
 
     bare = re.sub(r"\[\[[^\]]*\]\]", "", text)
     if not own and len(bare.split()) > 12 and not text.startswith("#"):
-        paged = {s for s, has in linked if has}
-        for s in {s for s, _ in linked} - paged:
+        paged = {s for s, has, _ in linked if has}
+        for s in sorted({s for s, has, cited in linked if not has and (cited or s not in paged)}):
             report("no-page", s, text)
 
     plain = re.sub(r'"[^"]*"|“[^”]*”', " \x00 ", re.sub(r"\[\[[^\]]*\]\]", " \x00 ", text))
-    for s in {s for s, _ in linked} | ({own} if own else set()):
+    for s in {s for s, *_ in linked} | ({own} if own else set()):
         for part in plain.split("\x00"):
             toks = words(part)
             for i in range(len(toks) - COPY_RUN + 1):
@@ -270,6 +340,7 @@ def check_unit(unit, own, src, report, skip):
 
 
 def main():
+    show = "--skipped" in options(__doc__, "--skipped")
     require_layout()
     found = {k: [] for k in KINDS}
     skipped = {"short": [], "image": [], "uncited": [], "in words": []}
@@ -295,7 +366,7 @@ def main():
     for k, v in found.items():
         print(f"  {k:<11}{len(v):>4} found")
     print("Skipped: " + ", ".join(f"{len(v)} {k}" for k, v in skipped.items()))
-    for groups in (found, skipped if "--skipped" in sys.argv[1:] else {}):
+    for groups in (found, skipped if show else {}):
         for k, v in groups.items():
             for line in v:
                 print(f"{k}: {line}")

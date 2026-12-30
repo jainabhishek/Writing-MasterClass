@@ -58,7 +58,7 @@ The business advice in these guides has no dates. Check prices, websites, and su
 
 **Do you repeat a success?** Baldacci credits his fan base to two things: several series that run at once, and marketing that he takes seriously, such as readings and signings ([[baldacci-class-workbook]], pp. 87-88). His workbook suggests a book a year, because readers of a genre series accept long gaps less easily (p. 88). Atwood's guide tells you to write the second book that you want, even if publishers ask for the first one again ([[atwood-class-guide]], p. 90).
 
-**Do you publish it yourself?** Gay prefers a small press, and her guide adds a careful look at the contract ([[gay-class-guide]], p. 24). Jemisin's guide lays out the gains and costs, and does not choose ([[jemisin-class-guide]], p. 31).
+**Do you publish it yourself?** Gay prefers a small press, and her guide adds a careful look at the contract. The guide allows exceptions, above all for marginalized voices ([[gay-class-guide]], p. 24). Jemisin's guide lays out the gains and costs, and does not choose ([[jemisin-class-guide]], p. 31).
 
 *This wiki's suggestion:* keep the job until writing income has been steady for some time. Choose the idea for love, and then use the market to decide how you describe it. Study genre rules early if you want to publish a series.
 

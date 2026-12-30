@@ -15,7 +15,7 @@ Two writers speak at length here: [[judy-blume]], who writes realistic novels, a
 ## What the writers agree on
 
 - **Go back to your own childhood.** Blume draws on her memory of being a child ([[blume-class-guide]], p. 9). Stine goes back to what scared him ([[stine-class-guide]], p. 7).
-- **Hook them at once.** Blume's guide says that adults may give a book 100 pages, but children will not ([[blume-class-guide]], p. 9). Stine uses short, fast chapters that end on cliffhangers ([[stine-class-guide]], p. 12).
+- **Hook them at once.** Blume's guide says that adults may give a book 100 pages, but children will not ([[blume-class-guide]], p. 9). Stine's guide asks for short chapters, a fast pace, and many cliffhangers ([[stine-class-guide]], p. 12).
 - **Do not teach a lesson.** Blume stays away from themes, and her guide leaves the meaning to readers ([[blume-class-guide]], p. 9). Stine's guide says that a children's book may exist only to entertain ([[stine-class-guide]], p. 21).
 - **Listen to real children.** Blume listened to her daughter and her daughter's classmates for *Blubber* ([[blume-class-guide]], p. 7). Stine's guide sends you out to hear how children talk ([[stine-class-guide]], pp. 7, 36).
 - **Keep slang out.** It dates the book ([[blume-class-guide]], p. 18; [[stine-class-guide]], p. 35).
@@ -44,7 +44,7 @@ Two writers speak at length here: [[judy-blume]], who writes realistic novels, a
 
 The "When each suits you" lines are this wiki's own suggestions.
 
-**Real life, or a safe fantasy?** Blume's guide says that children want to deal with reality ([[blume-class-guide]], p. 9). Stine keeps real terrors mostly out of MG horror, so that the reader knows it is a fantasy ([[stine-class-guide]], p. 23).
+**Real life, or a safe fantasy?** Blume's guide says that children want to deal with reality ([[blume-class-guide]], p. 9). Stine's guide keeps real terrors mostly out of MG horror, and wants readers to know that the monsters are fantasies ([[stine-class-guide]], p. 23).
 *When each suits you:* the two serve different promises. If the book promises truth, do not soften it. If it promises a ride, keep the exit in sight.
 
 **How deep is the hero?** Blume puts nothing above character ([[blume-class-guide]], p. 14). Stine keeps MG heroes light on purpose, so that readers can step into them ([[stine-class-guide]], p. 38). He wants more depth in YA (p. 40), so the gap is about MG.

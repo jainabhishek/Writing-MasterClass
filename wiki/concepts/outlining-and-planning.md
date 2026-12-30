@@ -32,7 +32,7 @@ tags: [outlining, planning, discovery, process, plot]
 **Discover first**
 
 - **Atwood: 50 pages, then structure.** Start from a voice, a scene, or an object. Write fast. Think about structure at page 50 or 60 ([[atwood-class-guide]], p. 7).
-- **Blume: one scene at a time.** Her scenes can come to her out of order. She writes them to learn what happens ([[blume-class-guide]], p. 23).
+- **Blume: one scene at a time.** Her scenes can come to her out of order. Her guide tells you to write scenes to find out what happens ([[blume-class-guide]], p. 23).
 
 ## Where the writers disagree
 

@@ -61,7 +61,7 @@ The "When each suits you" lines are this wiki's own suggestions.
 **Must every question be answered?** Brown's guide says to keep every promise ([[brown-class-guide]], p. 8), and Baldacci's workbook agrees ([[baldacci-class-workbook]], p. 38). Gladwell's guide prefers an imperfect puzzle ([[gladwell-class-guide]], p. 5). Oates's workbook gives a rule that explains the split: a detective novel may owe the reader an answer, but literary fiction can circle its mystery ([[oates-class-workbook]], p. 29).
 *When each suits you:* if the question is why people read on, answer it. If the question is about a person, you can leave part of it open.
 
-**How much of the strange do you show?** Rushdie's guide wants magic in small amounts ([[rushdie-class-guide]], p. 12). Jemisin follows one invented element through a whole world ([[jemisin-class-guide]], p. 10).
+**How much of the strange do you show?** Rushdie's guide wants magic in small amounts ([[rushdie-class-guide]], p. 12). Jemisin's guide prefers an invented element that is part of how the whole world works ([[jemisin-class-guide]], p. 10).
 *When each suits you:* these are two genres, not two opinions. Ask whether the magic is an event in our world, or a law of another one.
 
 ## Seen in the drafts

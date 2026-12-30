@@ -49,7 +49,7 @@ tags: [habit, daily-writing, schedule, workspace, goals]
 
 **Do you need a private place?** Brown's guide says that privacy matters more than a fine desk ([[brown-class-guide]], p. 80). Baldacci's perfect place is "in your head", so any place will do ([[baldacci-class-workbook]], pp. 63-64). Collins sends you somewhere busy, and lets the distractions into the poem ([[collins-class-workbook]], p. 9).
 
-**Hours or words?** Brown measures hours, and is gentle about output ([[brown-class-guide]], p. 80). Stine measures words ([[stine-class-guide]], p. 54).
+**Hours or words?** Brown's guide measures hours, and is gentle about output ([[brown-class-guide]], p. 80). Stine measures words ([[stine-class-guide]], p. 54).
 
 *This wiki's suggestion:* if you do not have a habit, write daily and make it very small. If you have one, protect three or four longer sessions a week. Count hours when you are inventing. Count words when you have an outline.
 

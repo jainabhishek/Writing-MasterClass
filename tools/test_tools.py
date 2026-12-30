@@ -24,6 +24,11 @@ and ends there. {LONG}.
 === PAGE 3 [text] ===
 Nothing here either.
 """
+# Words that a shorter word stands inside: "able" in "unable", "can" in "can't".
+CAPTURE_C = """Title: C
+=== PAGE 1 [text] ===
+He is unable to write every day. He says you can't stop now. Then he rewrites
+"""
 CAPTURE_B = """Title: B
 === PAGE 1 [text] ===
 Some other words entirely, from another writer.
@@ -114,6 +119,21 @@ class CheckCitations(Wiki):
         for body in ("On p. 1 and then on 99 he says so.", "See p. 1, 2, then 99."):
             self.assertFlags("unread", body, "sources/src.md")
 
+    def test_numbers_in_a_bracket_without_a_page_mark(self):
+        for inside in ("999", "999, image", "9-12", "1, 3, and 9", "1984, 3", "page 1", "see pages 1-2"):
+            for left, right in ("()", "[]"):
+                for path in ("concepts/c.md", "sources/src.md"):
+                    self.assertFlags("unread", f"A claim {left}{inside}{right}.", path)
+        for inside in ("[[src]], 999", "[[src]] 999", "[[src]], page 1", "[[src]]: 1-2", "999, [[src]]",
+                       "[[src]], p. 1; [[other]], 1", "[[topic]], 999", "[[src]], 1984"):
+            for path in ("concepts/c.md", "sources/src.md"):
+                self.assertFlags("unread", f"A claim ({inside}).", path)
+        self.assertFlags("unread", "A claim (p. 1) (99).", "sources/src.md")
+
+    def test_numbers_in_a_bracket_that_are_not_pages(self):
+        self.assertClean("Two films (1984) and (1999-2004), and a son (he is 12).", "sources/src.md")
+        self.assertClean("## Openings (chapters 5 and 6)", "sources/src.md")
+
     def test_page_numbers_that_the_tool_reads(self):
         self.assertClean("A claim (ch. 9, p. 1; beats 2-7, pp. 1-2). On p. 1 he says so.", "sources/src.md")
         self.assertIn("2 in words", self.assertClean("Page 1 and pages 2-3 differ.", "sources/src.md"))
@@ -123,6 +143,17 @@ class CheckCitations(Wiki):
         self.assertClean('He says "the quick brown ... the lazy dog" ([[src]], p. 1).')
         self.assertClean('He says "[A fox] jumps over the lazy dog" ([[src]], p. 1).')
         self.assertFlags("quote", 'He says "the lazy dog ... the quick brown" ([[src]], p. 1).')
+
+    def test_quote_starts_and_ends_at_a_whole_word(self):
+        self.write("raw/src.txt", CAPTURE_C)
+        for path in ("concepts/c.md", "sources/src.md"):
+            for quote in ("able to write every day", "He is unable to wri", "he says you can",
+                          "able to write ... you can't stop", "is unable to ... says you can",
+                          "[He is] able to write every day"):
+                self.assertFlags("quote", f'He says "{quote}" ([[src]], p. 1).', path)
+            for quote in ("unable to write every day", "you can't stop now", "[un]able to write every day",
+                          "[W]rite every day. He says", "is unable to writ[e]", "is unable to ... every day. He"):
+                self.assertClean(f'He says "{quote}" ([[src]], p. 1).', path)
 
     def test_quote_with_too_few_words_to_look_up(self):
         for quote in ("[he always writes in the rain]", "the ... fox ... lazy ... dog",
@@ -163,6 +194,11 @@ class CheckCitations(Wiki):
         claim = "He says that every writer must plan the whole story before the first draft"
         self.assertFlags("no-page", f"{claim} ([[src]]).")
         self.assertFlags("no-page", f"{claim} ([[src]]). She does not ([[other]], p. 1).")
+        # A page number on one citation is no excuse for another one.
+        self.assertFlags("no-page", f"{claim} ([[src]]). He repeats it ([[src]], p. 1).")
+        self.assertFlags("no-page", f"{claim} ([[src]], p. 1). He repeats it ([[src]]).")
+        self.assertFlags("no-page", f"{claim} ([[src]]; [[src]], p. 1).")
+        self.assertClean(f"In [[src]], {claim} ([[src]], p. 1).")
 
     def test_copied_words(self):
         copied = LONG.replace("fifteen", "")
@@ -301,6 +337,26 @@ class OtherTools(Wiki):
         self.assertIn("1 pair(s) of 2 guides", out)
         (self.root / "raw/y-class-guide.txt").unlink()
         self.assertEqual(self.run_tool("shared_text.py")[0], 1)
+
+
+class Options(Wiki):
+    def files(self):
+        return {p: p.read_bytes() for p in self.root.rglob("*")
+                if p.is_file() and "__pycache__" not in p.parts}
+
+    def test_every_tool_refuses_an_unknown_option_and_changes_nothing(self):
+        self.write("CLAUDE.md", "<!-- sync-note -->x<!-- /sync-note -->\nNew rules.\n")
+        self.page("concepts/brand-new.md", "Text.")
+        before = self.files()
+        names = sorted(p.name for p in TOOLS.glob("*.py") if p.name not in ("test_tools.py", "wikilib.py"))
+        self.assertGreater(len(names), 7)
+        for name in names:
+            # For search.py, a bare word is a query.
+            for args in (("--chekc",), ("--check", "--chekc")) + ((("extra",),) if name != "search.py" else ()):
+                code, out = self.run_tool(name, *args)
+                self.assertNotEqual(code, 0, f"{name} {args}: {out}")
+            self.assertRegex(self.run_tool(name, "--help")[1], rf"(?i)tools/{name}|usage")
+        self.assertEqual(self.files(), before)
 
 
 class ExtractPdfs(Wiki):

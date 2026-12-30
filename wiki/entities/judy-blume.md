@@ -15,7 +15,7 @@ tags: [writer, young-readers, character, childhood, censorship]
 
 Blume describes two sides of herself as a child: a fearful one, and a performer with an active imagination ([[blume-class-guide]], p. 4). As an adult she lacked a creative outlet, and that led her to write ([[blume-class-guide]], p. 38). The editor Dick Jackson saw promise in her first book, *Iggie's House*. She still asks herself the questions that he used to ask ([[blume-class-guide]], p. 31).
 
-She calls herself an intuitive writer, not an analytical one ([[blume-class-guide]], p. 40). She writes scenes, sometimes out of order, to learn who a character is and what happens ([[blume-class-guide]], pp. 14, 23). She keeps notebooks and idea files, and she walks every morning ([[blume-class-guide]], pp. 5, 12). She admits that she struggles with plot ([[blume-class-guide]], p. 23).
+She calls herself an intuitive writer, not an analytical one ([[blume-class-guide]], p. 40). She gets to know a character by writing ([[blume-class-guide]], p. 14). She often writes one scene at a time, and the scenes can come out of order ([[blume-class-guide]], p. 23). She keeps notebooks and idea files, and she walks every morning ([[blume-class-guide]], pp. 5, 12). She admits that she struggles with plot ([[blume-class-guide]], p. 23).
 
 ## Key facts
 
