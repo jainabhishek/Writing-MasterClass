@@ -40,7 +40,7 @@ tags: [ideas, observation, what-if, premise, curiosity]
 
 **Do you start from an idea at all?** Atwood never does. She starts from characters, voices, scenes, and objects, and thinks that readers discover the ideas later ([[atwood-class-guide]], p. 7). Brown's guide starts from a question and a world. For *Digital Fortress*, that world helped Brown find the characters ([[brown-class-guide]], p. 19). *This wiki's reading:* a thriller needs a question that can be answered. A voice-led novel can find its question late.
 
-**Do you begin at once, or wait?** Stine says to sit down when an idea comes, flesh it out, and go for it ([[stine-class-guide]], p. 10). Blume's guide accepts both ways. You may start at once, or let the idea simmer for years, and the wait is also creative work ([[blume-class-guide]], p. 5). Blume began *Margaret* as soon as she connected with its heroine (p. 7).
+**Do you begin at once, or wait?** Stine's guide says to sit down when an idea comes, flesh it out, and go for it ([[stine-class-guide]], p. 10). Blume's guide accepts both ways. You may start at once, or let the idea simmer for years, and the wait is also creative work ([[blume-class-guide]], p. 5). Blume began *Margaret* as soon as she connected with its heroine (p. 7).
 
 **Must it come from deep inside?** Blume says, "Always dig deep inside yourself, write what's there" ([[blume-class-guide]], p. 34). Stine urges you to drop that belief. None of his more than 300 books came "from his heart" ([[stine-class-guide]], p. 6). Oates's workbook stands with Blume: write about what haunts you ([[oates-class-workbook]], p. 19).
 

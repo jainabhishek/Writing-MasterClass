@@ -14,7 +14,7 @@ tags: [openings, first-lines, hooks, prologue, revision]
 
 - **Raise a question at once.** Atwood's guide wants a first page that makes the reader curious ([[atwood-class-guide]], p. 53). One of Patterson's lesson titles is "Involve the Reader Quickly" ([[patterson-class-guide]], p. 27). Rhimes's guide wants an opening that grabs the viewer ([[rhimes-class-guide]], p. 30).
 - **Make the opening fit the story that follows.** Rhimes's guide says that it must tell viewers something important about the show ([[rhimes-class-guide]], p. 30). Rushdie's guide calls a first line a contract for a certain kind of story ([[rushdie-class-guide]], p. 6).
-- **Go lightly on explanation.** Atwood's guide warns against overloading the reader ([[atwood-class-guide]], p. 53). Rhimes gives the audience a guide figure, so that facts arrive without a lecture ([[rhimes-class-guide]], p. 30).
+- **Go lightly on explanation.** Atwood's guide warns against overloading the reader ([[atwood-class-guide]], p. 53). Rhimes's guide suggests a character who guides the audience, so that facts arrive without a lecture ([[rhimes-class-guide]], p. 30).
 - **Write several.** Atwood's guide asks for seven opening lines ([[atwood-class-guide]], p. 54), Patterson's for five ([[patterson-class-guide]], p. 27), and Rhimes's for four scenes ([[rhimes-class-guide]], p. 31).
 
 ## Methods to try

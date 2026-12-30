@@ -17,7 +17,7 @@ Robert Lawrence Stine grew up near Columbus, Ohio, on old radio shows and monste
 
 He works in a fixed order. He gets an idea, often from a title ([[stine-class-guide]], p. 10). He lists the cast on a cheat sheet ([[stine-class-guide]], p. 40). He writes a detailed outline by hand, and then drafts 2,000 words a day on a laptop ([[stine-class-guide]], p. 54).
 
-The companion files show this at work. His first outline for *I Am Slappy's Evil Twin* keeps the twin hidden until near the end ([[stine-slappy-outline-original]], pp. 9-10). The accepted version puts both dummies on stage in the first garage scene, and makes one of them seem kind ([[stine-slappy-outline-revised]], pp. 2, 4).
+The companion files show this at work. His first outline for *I Am Slappy's Evil Twin* does not reveal the evil twin until near the end ([[stine-slappy-outline-original]], pp. 9-10). The accepted version puts both dummies on stage in the first garage scene, and makes one of them seem kind ([[stine-slappy-outline-revised]], pp. 2, 4).
 
 ## Key facts
 
@@ -46,5 +46,5 @@ The companion files show this at work. His first outline for *I Am Slappy's Evil
 
 ## Contradictions / open questions
 
-- He says that he always outlines, but he also expects the plan to change during the draft ([[stine-class-guide]], pp. 12, 42).
+- He says that he always outlines, but his guide also expects the plan to change during the draft ([[stine-class-guide]], pp. 12, 42).
 - The sources do not say why his editor rejected the first Slappy outline ([[stine-class-guide]], p. 19).

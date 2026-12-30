@@ -45,7 +45,7 @@ The Jemisin guide adds that the characters accept the fantastic as normal ([[jem
 4. Draft it very fast ([[oates-class-workbook]], p. 5).
 5. End when the choice is made ([[oates-class-workbook]], p. 47).
 
-She tells beginners to start with stories, because finishing gives you energy ([[oates-class-workbook]], p. 8).
+Her workbook tells beginners to start with stories, because finishing gives you energy ([[oates-class-workbook]], p. 8).
 
 **Atwood: a rule for a believable future.** For *The Handmaid's Tale*, she used nothing that had not already happened somewhere ([[atwood-class-guide]], p. 81).
 
@@ -58,7 +58,7 @@ The "When each suits you" lines are this wiki's own suggestions.
 **Should you write for a shelf?** Stine's guide says to study the market. A book that tries to be its own category almost never works ([[stine-class-guide]], p. 50). Atwood's guide says to let other people worry about genre ([[atwood-class-guide]], p. 76). Blume calls it a mistake to write to trends ([[blume-class-guide]], p. 34).
 *When each suits you:* forget the shelf while you draft something personal. Choose one before you sell, or before you draft if you want to sell genre fiction.
 
-**Must every question be answered?** Brown's guide says to keep every promise ([[brown-class-guide]], p. 8), and Baldacci's workbook agrees ([[baldacci-class-workbook]], p. 38). Gladwell likes to leave a puzzle imperfect ([[gladwell-class-guide]], p. 5). Oates's workbook gives a rule that explains the split: a detective novel may owe the reader an answer, but literary fiction can circle its mystery ([[oates-class-workbook]], p. 29).
+**Must every question be answered?** Brown's guide says to keep every promise ([[brown-class-guide]], p. 8), and Baldacci's workbook agrees ([[baldacci-class-workbook]], p. 38). Gladwell's guide prefers an imperfect puzzle ([[gladwell-class-guide]], p. 5). Oates's workbook gives a rule that explains the split: a detective novel may owe the reader an answer, but literary fiction can circle its mystery ([[oates-class-workbook]], p. 29).
 *When each suits you:* if the question is why people read on, answer it. If the question is about a person, you can leave part of it open.
 
 **How much of the strange do you show?** Rushdie's guide wants magic in small amounts ([[rushdie-class-guide]], p. 12). Jemisin follows one invented element through a whole world ([[jemisin-class-guide]], p. 10).

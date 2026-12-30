@@ -21,8 +21,10 @@ Read this file at the start of every session.
    follows `.gitignore` (ripgrep, or the `grep` in a Claude Code shell) finds
    nothing there and gives no error. Use `python3 tools/search.py --scope raw`
    or `/usr/bin/grep`. If a capture looks wrong, look at the PDF page.
-   `captures.tsv` holds the number of pages and words in each capture.
-   `tools/extract_pdfs.py` writes it, and reports a capture that no longer matches.
+   `captures.tsv` holds a fingerprint of the words on each page of each capture.
+   `tools/extract_pdfs.py` writes it, and names each page that no longer matches.
+   OCR can read a page image in another way on another run. For those pages the
+   tool prints a note, and not a problem.
 3. **`wiki/`** — everything that you write.
 4. **This file** — the rules. When a convention works, write it down here.
    <!-- sync-note -->
@@ -48,6 +50,8 @@ wiki/
 - Every page starts with the frontmatter from `templates/`.
 - **Cite every claim.** On a source page, give the PDF page: `(p. 12)`. On any
   other page, give the source and the page: `([[mamet-class-guide]], p. 12)`.
+  Write page numbers only as `p. 5`, `pp. 5-7`, or `pp. 5, 7, and 9`. The checker
+  reports every other form.
   On a source page, `(p. 12)` always means that page's own source. So name any
   other source inside the brackets.
   Each paragraph, list item, and table row names its own source.

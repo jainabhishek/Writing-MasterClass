@@ -22,7 +22,7 @@ tags: [point-of-view, narrator, first-person, third-person, suspense, distance]
 - **Brown's rule for a scene.** Give the scene to the person with the most to lose or to learn ([[brown-class-guide]], p. 67). His guide adds two rules. Name that person early (p. 68). Keep one viewpoint in each section (p. 69).
 - **The bystander, from Brown's guide.** If the hero knows a secret that you want to hide, use a minor character's eyes ([[brown-class-guide]], pp. 67-68).
 - **Patterson's split.** Use first person for the hero, and third person for everyone else ([[patterson-class-guide]], p. 37).
-- **Rhimes's newcomer.** Let one new person ask what the audience needs to ask ([[rhimes-class-guide]], p. 30).
+- **Rhimes's guide: the newcomer.** Let one new person ask what the audience needs to ask ([[rhimes-class-guide]], p. 30).
 - **Hemingway's word list, from Oates's workbook.** Limit the vocabulary to what a child knows ([[oates-class-workbook]], pp. 52-53). In this wiki's reading, the viewpoint then lives in the words.
 
 ## Where the writers disagree

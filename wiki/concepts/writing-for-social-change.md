@@ -43,7 +43,7 @@ This page reports what each writer says about craft and purpose. The wiki takes 
 - **It can.** Gay values work that challenges ideas and tries to change minds. Her guide admits that writing may not change the world at once ([[gay-class-guide]], p. 6).
 - **It should help us understand.** Mosley wants a story that helps us know our world and ourselves ([[mosley-class-guide]], p. 12).
 
-In this wiki's reading, the forms differ. Mamet speaks about drama, where an audience can leave. Gay speaks mostly about essays, where argument is expected. Mamet also says that people come to the theater to hear the truth ([[mamet-class-guide]], p. 44). So he rejects the lesson, not the truth.
+In this wiki's reading, the forms differ. Mamet speaks about drama, where an audience can leave. Gay speaks mostly about essays, where argument is expected. Mamet's guide also says that people come to the theater to hear the truth ([[mamet-class-guide]], p. 44). So he rejects the lesson, not the truth.
 
 **When each suits you (the wiki's suggestion).** In an essay, state your view. In a play or a novel, give the best lines to both sides, and cut the speech that explains the point.
 

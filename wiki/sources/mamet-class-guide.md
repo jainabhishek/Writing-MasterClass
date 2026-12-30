@@ -204,4 +204,4 @@ Answer three questions for every scene:
 - [[david-mamet]] — the teacher.
 - [[rhimes-class-guide]] — another guide to writing for the screen.
 - [[patterson-honeymoon-outline]] — this wiki's comparison: the gun in the blue box returns late in the story, much like the knife ([[patterson-honeymoon-outline]], pp. 4, 24).
-- [[woodward-class-guide]] — Woodward collects facts. Mamet says that drama has nothing to do with information (p. 32).
+- [[woodward-class-guide]] — Woodward collects facts. His guide says that drama has nothing to do with information (p. 32).

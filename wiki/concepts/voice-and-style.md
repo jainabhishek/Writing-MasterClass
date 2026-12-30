@@ -13,7 +13,7 @@ tags: [voice, style, prose, clarity, explanation, data, jargon, rhythm]
 ## What the writers agree on
 
 - **Listen to it.** Sedaris catches repeated words when he reads aloud ([[sedaris-class-guide]], p. 25). Three guides tell you to read your own work aloud: Atwood's ([[atwood-class-guide]], p. 47), Gladwell's ([[gladwell-class-guide]], p. 27), and Blume's ([[blume-class-guide]], p. 27).
-- **Concrete beats abstract.** Harjo's guide explains that "beautiful meadow" tells us about an experience, but does not give it ([[harjo-class-guide]], p. 19). Atwood's guide asks for exact detail that carries meaning ([[atwood-class-guide]], p. 44). Woodward asks for concrete facts and active verbs ([[woodward-class-guide]], p. 43).
+- **Concrete beats abstract.** Harjo's guide explains that "beautiful meadow" tells us about an experience, but does not give it ([[harjo-class-guide]], p. 19). Atwood's guide asks for exact detail that carries meaning ([[atwood-class-guide]], p. 44). Woodward asks for concrete facts, and his guide adds active verbs ([[woodward-class-guide]], p. 43).
 - **Refuse the ready-made phrase.** Tan calls a cliché somebody else's association ([[tan-class-guide]], p. 26). Rhimes tells you not to use what you have already seen or heard ([[rhimes-class-guide]], p. 36).
 
 ## Methods to try
