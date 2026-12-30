@@ -45,5 +45,5 @@ See [[scene-construction]], [[plot-and-structure]], [[dialogue]], and [[writing-
 
 ## Contradictions / open questions
 
-- He says that drama must not teach ([[mamet-class-guide]], p. 5). He also says that people come to the theater to hear the truth (p. 44).
+- His guide says that drama must not teach ([[mamet-class-guide]], p. 5). It also says that people come to the theater to hear the truth (p. 44).
 - He calls endless outlines a form of avoidance, and admits that he writes them ([[mamet-class-guide]], p. 38).

@@ -14,10 +14,15 @@ citation after it, or to the last one before it if none follows.
 Problems (exit 1):
     no-capture  sources.tsv lists a source, and raw/ holds no pages for it
     bad-page    a page number that its source does not have, or that has no
-                source link before it
-    unread      a page number in a form that the tool cannot read, such as
-                "p. xii", "pp. 5 to 9", "p. 5; 9", or a range that runs backward
-    quote       a quotation of 4 or more words that its cited source lacks
+                source link before it, or that stands beside a link to a page
+                that is not a source
+    unread      a page number in any form but these: "p. 5", "pp. 5-7", "pp. 5, 7,
+                and 9", each with an optional ", image". The bracket around a
+                page number may hold other digits only in a link, or after "ch."
+                or "beats". A range that runs backward is also unread.
+    quote       a quotation of 4 or more words that its cited source lacks. If
+                "..." or square brackets divide it, each part needs 3 words or
+                more, and the parts must stand in the same order in the source.
     quote-page  a quotation that the source has, but not on the cited page. It
                 may start on the cited page and end on the next one.
     long-quote  a quotation of 15 words or more
@@ -26,7 +31,8 @@ Problems (exit 1):
     copied      12 or more words in a row that match a cited source and are not
                 in quotation marks
     unbalanced  an odd number of straight double quotation marks in a unit, or a
-                curly one with no partner
+                curly one with no partner, a mark such as « that the tool does not
+                read, or a round bracket with no partner
 
 Skipped, and counted in the output:
     short       quotations of 1 to 3 words
@@ -34,10 +40,11 @@ Skipped, and counted in the output:
                 shows. The mark covers only the quotations that it follows.
     uncited     quotations in a unit with no citation. On a source page they are
                 looked up in the whole source, but no page is checked.
+    in words    page numbers in the text, such as "page 12" or "Pages 7 to 11"
 
 The tool cannot tell whether a page supports a claim, or who said the words. It
-does not see a claim that has no source link at all, or a page number written
-as "page 12". The match ignores case,
+does not see a claim that has no source link at all, or a quotation with no
+quotation marks. The match ignores case,
 punctuation, spacing, and line-break hyphens, because PDF extraction changes
 them.
 """
@@ -48,15 +55,21 @@ from wikilib import RAW_DIR, ROOT, load_wiki, require, require_layout
 
 PAGE_RE = re.compile(r"^=== PAGE (\d+) \[\w+\] ===$", re.M)
 NUMS = r"\d+(?:\s*[-–]\s*\d+)?(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)\d+(?:\s*[-–]\s*\d+)?)*"
+CITE = rf"\bpp?\.\s*(?P<cite>{NUMS})(?P<image>,\s*image\b)?(?!\w)"
+CITE_RE = re.compile(CITE)
 TOKEN_RE = re.compile(
     r"\[\[(?P<link>[^\]|#]+)[^\]]*\]\]"
-    rf"|\bpp?\.\s*(?P<cite>{NUMS})(?P<image>,\s*image\b)?"
+    rf"|{CITE}"
     r'|"(?P<q1>[^"]+)"|“(?P<q2>[^”]+)”'
     r"|(?<![\w'’])['‘](?P<q3>[^'‘’\"]+(?:['’]\w[^'‘’\"]*)*)['’](?!\w)")
 UNIT_RE = re.compile(r"\n\s*\n|\n(?=\s*(?:[-*]|\d+\.) )|\n(?=\s*\|)|\n(?=#)")
-NO_NUMBER_RE = re.compile(r"\bpp?\.(?!\s*\d|m\.)")  # "p.m." is a time
-# More digits after a page number, joined in a way that NUMS does not cover.
-MORE_RE = re.compile(r"\s*(?:to|through|or|&|/|;|—|-|–)\s*\d+")
+# Everything that looks like a page number. What CITE_RE does not match is unread.
+MARK_RE = re.compile(r"(?<![\w.])(?:pp?\.(?!m\.)|pgs?\b|pp?(?=\s*\d))", re.I)
+LABEL_RE = re.compile(r"\b(?:ch\.|beats)\s*\d+(?:-\d+)?")
+# Outside a bracket: a digit within three words of a page number.
+NEAR_RE = re.compile(r"[^\w|.]*(?:[A-Za-z]+[^\w|.]+){0,3}\d")
+IN_WORDS_RE = re.compile(r"\bpages?\s+\d+", re.I)
+MIN_PIECE = 3
 KINDS = ("no-capture", "bad-page", "unread", "quote", "quote-page", "long-quote",
          "no-page", "copied", "unbalanced")
 MAX_QUOTE = 14
@@ -95,10 +108,50 @@ def listed_slugs():
             if line.strip() and not line.startswith("#")]
 
 
+def pieces_of(quote):
+    """The parts of a quotation between "..." and words in square brackets."""
+    parts = re.split(r"\.\.\.|…|\[[^\]]*\]", quote)
+    return [p for p in parts if norm(p)]
+
+
+def bracket_around(text, at):
+    """The text in the outermost round bracket around `at`, or None."""
+    depth = start = 0
+    for i, ch in enumerate(text):
+        if ch == "(":
+            start = i if depth == 0 else start
+            depth += 1
+        elif ch == ")" and depth:
+            depth -= 1
+            if depth == 0 and start < at < i:
+                return text[start:i]
+        if i >= at and depth == 0:
+            return None
+    return text[start:] if depth else None
+
+
+def unread_pages(text):
+    """The page numbers in a unit that are not in a form that CITE_RE reads."""
+    text = re.sub(r"\[\[[^\]]*\]\]", "[]", text)
+    good = {m.start(): m for m in CITE_RE.finditer(text)}
+    out = [text[m.start():m.start() + 20] for m in MARK_RE.finditer(text) if m.start() not in good]
+    for at, m in good.items():
+        inside = bracket_around(text, at)
+        if inside is None:
+            extra = NEAR_RE.match(text, m.end())
+        else:
+            extra = re.search(r"\d", LABEL_RE.sub("", CITE_RE.sub("", inside)))
+        if extra:
+            out.append(inside or text[at:extra.end()])
+        out += [f"{a}-{b} runs backward" for a, b in
+                re.findall(r"(\d+)\s*[-–]\s*(\d+)", m.group("cite")) if int(b) < int(a)]
+    return out
+
+
 def in_text(quote, hay):
     """True if the pieces of the quotation stand in `hay`, in the same order."""
     at = 0
-    for piece in map(norm, re.split(r"\.\.\.|…|\[[^\]]*\]", quote)):
+    for piece in map(norm, pieces_of(quote)):
         at = hay.find(piece, at)
         if at < 0:
             return False
@@ -128,21 +181,19 @@ class Source:
 def check_unit(unit, own, src, report, skip):
     """Check one unit. Return (quotations looked up, page numbers checked)."""
     text = " ".join(unit.split())
-    linked, quotes, cites, last, link_end = [], [], [], None, 0
+    linked, quotes, cites, last, link_end, beside = [], [], [], None, 0, None
     for m in TOKEN_RE.finditer(text):
         if m.group("link"):
             slug = m.group("link").strip()
+            beside = (slug, m.end())
             if slug in src:
                 last, link_end = slug, m.end()
                 linked.append([slug, False])
         elif m.group("cite"):
             home = own if own and not (last and directly_beside(text[link_end:m.start()])) else last
             homes = [home] if home else []
-            more = MORE_RE.match(text, m.end())
-            backward = any(int(b) < int(a) for a, b in
-                           re.findall(r"(\d+)\s*[-–]\s*(\d+)", m.group("cite")))
-            if more or backward:
-                report("unread", m.group() + (more.group() if more else ""), text)
+            if beside and beside[0] not in src and directly_beside(text[beside[1]:m.start()]):
+                report("bad-page", f"{m.group()} beside [[{beside[0]}]], which is not a source", text)
             if linked:
                 linked[-1][1] = True
             ns = numbers(m.group("cite"))
@@ -152,10 +203,17 @@ def check_unit(unit, own, src, report, skip):
                 report("bad-page", f"p. {bad} in {homes or 'no linked source'}", text)
         else:
             quotes.append((m.start(), m.group("q1") or m.group("q2") or m.group("q3")))
-    if NO_NUMBER_RE.search(text):
-        report("unread", "p. with no number", text)
-    if text.count('"') % 2 or text.count("“") != text.count("”"):
-        report("unbalanced", "odd number of quotation marks", text)
+    for what in unread_pages(text):
+        report("unread", what, text)
+    for m in IN_WORDS_RE.finditer(text):
+        skip("in words", m.group())
+    if text.count('"') % 2 or text.count("“") != text.count("”") or re.search("[«»„‟‹›＂]", text):
+        report("unbalanced", "a quotation mark with no partner, or of an unknown kind", text)
+
+    # "a)" is a list mark, and not a closing bracket.
+    round_only = re.sub(r"(?<![\w'’])[a-z]\)", "", re.sub(r"\[\[[^\]]*\]\]", "", text))
+    if round_only.count("(") != round_only.count(")"):
+        report("unbalanced", "a round bracket with no partner", text)
 
     looked_up = 0
     for at, q in quotes:
@@ -164,6 +222,9 @@ def check_unit(unit, own, src, report, skip):
             report("long-quote", f"{n} words", q)
         if n < 4:
             skip("short", q)
+            continue
+        if min((len(words(p)) for p in pieces_of(q)), default=0) < MIN_PIECE:
+            report("quote", f"a part has fewer than {MIN_PIECE} words", q)
             continue
         after = [c for c in cites if c[0] > at]
         if after:
@@ -211,7 +272,7 @@ def check_unit(unit, own, src, report, skip):
 def main():
     require_layout()
     found = {k: [] for k in KINDS}
-    skipped = {"short": [], "image": [], "uncited": []}
+    skipped = {"short": [], "image": [], "uncited": [], "in words": []}
     src = {p.stem: Source(p.read_text(encoding="utf-8")) for p in RAW_DIR.glob("*.txt")}
     for slug in listed_slugs():
         if slug not in src or not src[slug].pages:
@@ -233,7 +294,7 @@ def main():
     print(f"Looked up {quotes} quotation(s) and {cites} page number(s) in {len(src)} capture(s).")
     for k, v in found.items():
         print(f"  {k:<11}{len(v):>4} found")
-    print("Skipped quotations: " + ", ".join(f"{len(v)} {k}" for k, v in skipped.items()))
+    print("Skipped: " + ", ".join(f"{len(v)} {k}" for k, v in skipped.items()))
     for groups in (found, skipped if "--skipped" in sys.argv[1:] else {}):
         for k, v in groups.items():
             for line in v:

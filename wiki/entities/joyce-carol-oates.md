@@ -44,5 +44,5 @@ In the workshop she asks for fewer characters, higher stakes, and an earlier end
 
 ## Contradictions / open questions
 
-- She calls interruption the worst thing for writing, but she also tells students to write when busy or tired ([[oates-class-workbook]], pp. 7, 11).
+- Her workbook calls interruption the worst thing for writing, but it also tells students to write when busy or tired ([[oates-class-workbook]], pp. 7, 11).
 - She advised Skillen to cut the tarot scene. The marked-up draft keeps it and makes it longer ([[skillen-labor-day-revision]], pp. 17-18).

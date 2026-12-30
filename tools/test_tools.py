@@ -103,13 +103,36 @@ class CheckCitations(Wiki):
         self.assertFlags("bad-page", "A claim by [[src]] that she repeats (p. 3).", "sources/other.md")
 
     def test_page_numbers_that_the_tool_cannot_read(self):
-        for form in ("p. xii", "pp. 1 to 99", "pp. 1 & 99", "pp. 1—99", "p. 1; 99", "pp. 3-1"):
-            self.assertFlags("unread", f"A claim ([[src]], {form}).")
+        forms = ["p. xii", "p. 1ff", "p. 1a", "P. 1", "PP. 1-2", "p 1", "pg. 1", "pgs 1-2", "pp. 3-1",
+                 "p. 1 (and 99)", "p. 1, 99ff", "pp. 1 99", "p. 1.99"]
+        forms += [f"pp. 1{joint}99" for joint in (" to ", " & ", "—", "; ", ", then ", ", or ", " + ",
+                                                  " plus ", " until ", " as well as ", "/", " … ")]
+        for form in forms:
+            for path in ("concepts/c.md", "sources/src.md"):
+                self.assertFlags("unread", f"A claim ([[src]], {form}).", path)
+            self.assertFlags("unread", f"A claim ({form}) here.", "sources/src.md")
+        for body in ("On p. 1 and then on 99 he says so.", "See p. 1, 2, then 99."):
+            self.assertFlags("unread", body, "sources/src.md")
+
+    def test_page_numbers_that_the_tool_reads(self):
+        self.assertClean("A claim (ch. 9, p. 1; beats 2-7, pp. 1-2). On p. 1 he says so.", "sources/src.md")
+        self.assertIn("2 in words", self.assertClean("Page 1 and pages 2-3 differ.", "sources/src.md"))
         self.assertClean("A claim ([[src]], pp. 1-2, 3; [[other]], p. 1). He starts at 5 p.m. each day.")
 
     def test_joined_quote_keeps_its_order(self):
-        self.assertClean('He says "quick brown ... the lazy dog" ([[src]], p. 1).')
-        self.assertFlags("quote", 'He says "the lazy dog ... quick brown" ([[src]], p. 1).')
+        self.assertClean('He says "the quick brown ... the lazy dog" ([[src]], p. 1).')
+        self.assertClean('He says "[A fox] jumps over the lazy dog" ([[src]], p. 1).')
+        self.assertFlags("quote", 'He says "the lazy dog ... the quick brown" ([[src]], p. 1).')
+
+    def test_quote_with_too_few_words_to_look_up(self):
+        for quote in ("[he always writes in the rain]", "the ... fox ... lazy ... dog",
+                      "[he always writes] over the dog [in rain]", "... [always] ... [in the rain]"):
+            self.assertFlags("quote", f'He says "{quote}" ([[src]], p. 1).')
+            self.assertFlags("quote", f'He says "{quote}" (p. 1).', "sources/src.md")
+
+    def test_page_number_beside_a_page_that_is_not_a_source(self):
+        self.assertFlags("bad-page", "A claim ([[topic]], p. 1).", "sources/src.md")
+        self.assertFlags("bad-page", "As [[src]] says ([[topic]], p. 1).")
 
     def test_page_number_with_no_source_beside_it(self):
         self.assertFlags("bad-page", "First ([[src]], p. 1).\n\n- Then this (p. 2).")
@@ -149,6 +172,10 @@ class CheckCitations(Wiki):
     def test_unbalanced_quotation_marks(self):
         self.assertFlags("unbalanced", 'He says "quick brown fox jumps ([[src]], p. 1).')
         self.assertFlags("unbalanced", 'He says “quick brown fox jumps ([[src]], p. 1).')
+        self.assertFlags("unbalanced", "A claim ([[src]], p. 1), then 99).")
+        self.assertFlags("unbalanced", "A claim ([[src]], p. 1.")
+        self.assertClean("Steps a), b), and c) are his (as [[src]] says, p. 1).")
+        self.assertFlags("unbalanced", 'He says «quick brown fox jumps» ([[src]], p. 1).')
 
     def test_image_mark_covers_only_its_own_quote(self):
         out = self.assertClean('He says "words in a picture" ([[src]], p. 1, image).')
@@ -283,18 +310,38 @@ class ExtractPdfs(Wiki):
 
     def test_emptied_cut_or_edited_capture(self):
         for name, whole in (("src", CAPTURE_A), ("other", CAPTURE_B)):
-            for broken in ("", "=== PAGE 1 [text] ===\n", whole[:len(whole) * 2 // 3], whole + "more"):
+            swapped = re.sub(r"\b(else|entirely)\b", "changed", whole).replace("either", "neither")
+            self.assertNotEqual(swapped, whole)
+            for broken in ("", "=== PAGE 1 [text] ===\n", whole[:len(whole) * 2 // 3], whole + "more",
+                           swapped, whole.replace("PAGE 1 [text]", "PAGE 1 [ocr]"),
+                           whole + "=== PAGE 9 [text] ===\nmore\n"):
                 self.write(f"raw/{name}.txt", broken)
                 for args in ((), ("--check",)):
                     code, out = self.check(*args)
                     self.assertEqual(code, 1, out)
-                    self.assertRegex(out, rf"(changed|empty) capture: raw/{name}.txt")
+                    self.assertRegex(out, rf"(raw/{name}.txt differs|empty capture: raw/{name}.txt)")
             self.write(f"raw/{name}.txt", whole)
         self.assertEqual(self.check("--check")[0], 0)
 
-    def test_capture_with_no_recorded_counts(self):
+    def test_spaces_and_control_characters_do_not_count(self):
+        self.write("raw/src.txt", CAPTURE_A.replace(" fox ", " \x07 fox\n"))
+        self.assertEqual(self.check("--check")[0], 0)
+
+    def test_new_ocr_words_give_a_note(self):
+        scan = CAPTURE_A.replace("PAGE 3 [text]", "PAGE 3 [ocr]")
+        self.write("raw/src.txt", scan)
         (self.root / "captures.tsv").unlink()
-        self.assertIn("no line in captures.tsv: src", self.check("--check")[1])
+        self.assertEqual(self.check()[0], 0)
+        self.write("raw/src.txt", scan.replace("Nothing here", "Nothing hcre"))
+        code, out = self.check("--check")
+        self.assertEqual(code, 0, out)
+        self.assertRegex(out, r"note: raw/src.txt .* p. 3\. Compare")
+        self.write("raw/src.txt", scan.replace("and ends there", "and ends now"))
+        self.assertIn("raw/src.txt differs from captures.tsv on p. 2", self.check("--check")[1])
+
+    def test_capture_with_no_recorded_fingerprints(self):
+        (self.root / "captures.tsv").unlink()
+        self.assertIn("no lines in captures.tsv: src", self.check("--check")[1])
 
     def check(self, *args):
         return self.run_tool("extract_pdfs.py", *args)

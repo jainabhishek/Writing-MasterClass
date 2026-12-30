@@ -16,26 +16,30 @@ writes nothing for it and tells you to restore it. "web" means text copied from
 a web page, and the second column then holds its URLs, with a space between them.
 This tool does not open web pages, so it also reports a missing "web" capture.
 
-captures.tsv holds the number of pages and words in each capture. The tool adds a
-line for a capture that has none, and never changes a line. So a capture that was
-emptied, cut off, or edited no longer matches its line. To accept a new version
-of a capture, delete its line first.
+captures.tsv holds a fingerprint of the words on each page of each capture. The
+tool adds the lines for a capture that has none, and never changes a line. If the
+words on a page differ from its fingerprint, that is a problem. A page that OCR
+reads is the exception: OCR can give other words on each run. The tool prints a
+note for such a page, and you compare it with the PDF. The lines above page 1 are
+not checked. To accept a new version of a capture, delete its lines first.
 
 Exit 1 if a PDF is not in sources.tsv, a listed PDF is missing, an extraction
 fails, any capture is still missing at the end, or a capture does not match its
-line in captures.tsv.
+lines in captures.tsv.
 """
+import hashlib
+import re
 import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-from check_citations import pages_of
+from check_citations import PAGE_RE
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw"
-COUNTS = ROOT / "captures.tsv"
+CAPTURES = ROOT / "captures.tsv"
 
 
 def manifest():
@@ -52,34 +56,50 @@ def manifest():
     return rows
 
 
-def count(slug):
-    """The pages and words of a capture, as captures.tsv writes them."""
-    pages = pages_of((RAW / f"{slug}.txt").read_text(encoding="utf-8"))
-    return f"{len(pages)}\t{sum(len(t.split()) for t in pages.values())}"
+def fingerprints(slug):
+    """{page: (kind, fingerprint)}. Spaces and control characters do not count."""
+    text = (RAW / f"{slug}.txt").read_text(encoding="utf-8")
+    parts = PAGE_RE.split(text)
+    kinds = re.findall(r"^=== PAGE \d+ \[(\w+)\] ===$", text, re.M)
+    out = {}
+    for page, kind, body in zip(parts[1::2], kinds, parts[2::2]):
+        words = re.sub(r"[\x00-\x1f\x7f]", " ", body).split()
+        if page in out:
+            raise SystemExit(f"error: raw/{slug}.txt has page {page} twice")
+        out[page] = (kind, hashlib.sha256(" ".join(words).encode()).hexdigest()[:16])
+    return out
 
 
-def check_counts(rows, record):
-    """Compare each capture with captures.tsv. Return the problems."""
-    known, bad = {}, []
-    if COUNTS.is_file():
-        for line in COUNTS.read_text(encoding="utf-8").split("\n"):
+def check_captures(rows, record):
+    """Compare each capture with captures.tsv. Return the problems and the notes."""
+    known, bad, notes = {}, [], []
+    if CAPTURES.is_file():
+        for line in CAPTURES.read_text(encoding="utf-8").split("\n"):
             if line.strip() and not line.startswith("#"):
-                slug, _, numbers = line.partition("\t")
-                known[slug] = numbers
+                slug, page, kind, mark = line.split("\t")
+                known.setdefault(slug, {})[page] = (kind, mark)
     for slug in [r[0] for r in rows if (RAW / f"{r[0]}.txt").is_file()]:
-        now = count(slug)
-        if now.startswith("0\t") or now.endswith("\t0"):
+        now = fingerprints(slug)
+        if not now:
             bad.append(f"empty capture: raw/{slug}.txt")
-        elif slug in known and known[slug] != now:
-            bad.append("changed capture: raw/{}.txt has {} pages and {} words, but captures.tsv "
-                       "says {} and {}".format(slug, *now.split("\t"), *known[slug].split("\t")))
         elif slug not in known and record:
-            head = "" if COUNTS.is_file() else "# slug<TAB>pages<TAB>words (written by tools/extract_pdfs.py)\n"
-            with COUNTS.open("a", encoding="utf-8") as f:
-                f.write(f"{head}{slug}\t{now}\n")
+            head = "" if CAPTURES.is_file() else ("# slug<TAB>page<TAB>kind<TAB>fingerprint of the "
+                                                "words (written by tools/extract_pdfs.py)\n")
+            with CAPTURES.open("a", encoding="utf-8") as f:
+                f.write(head + "".join(f"{slug}\t{p}\t{k}\t{m}\n" for p, (k, m) in now.items()))
         elif slug not in known:
-            bad.append(f"no line in captures.tsv: {slug}")
-    return bad
+            bad.append(f"no lines in captures.tsv: {slug}")
+        else:
+            old = known[slug]
+            differ = [p for p in sorted(old.keys() | now.keys(), key=int) if old.get(p) != now.get(p)]
+            ocr = [p for p in differ if old.get(p, "?")[0] == now.get(p, "!")[0] == "ocr"]
+            other = [p for p in differ if p not in ocr]
+            if other:
+                bad.append(f"raw/{slug}.txt differs from captures.tsv on p. {', '.join(other)}")
+            if ocr:
+                notes.append(f"note: raw/{slug}.txt has other OCR words than captures.tsv on p. "
+                             f"{', '.join(ocr)}. Compare these pages with the PDF")
+    return bad, notes
 
 
 def extract(rows):
@@ -127,11 +147,12 @@ def main() -> int:
             f"{r[1]} from page images" for r in missing("hand")]
     bad += [f"no web capture: raw/{r[0]}.txt. Restore it from a backup, or copy the text "
             f"again from {r[1]}" for r in missing("web")]
-    bad += check_counts(rows, record="--check" not in sys.argv[1:])
-    for line in bad:
+    differ, notes = check_captures(rows, record="--check" not in sys.argv[1:])
+    bad += differ
+    for line in bad + notes:
         print(line)
     print(f"{len(rows)} listed, {sum(len(missing(k)) for k in ('script', 'hand', 'web'))} without a capture, "
-          f"{len(bad)} problem(s)")
+          f"{len(bad)} problem(s), {len(notes)} note(s)")
     return 1 if bad else 0
 
 

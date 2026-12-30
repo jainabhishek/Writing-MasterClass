@@ -36,7 +36,7 @@ See [[interviewing-and-reporting]], [[research]], and [[writing-about-real-peopl
 ## Relationships
 
 - [[james-patterson]] — also advises open questions and active listening, but for fiction ([[patterson-class-guide]], p. 15).
-- [[david-mamet]] — a contrast. Mamet says that drama has nothing to do with information ([[mamet-class-guide]], p. 32).
+- [[david-mamet]] — a contrast. Mamet's guide says that drama has nothing to do with information ([[mamet-class-guide]], p. 32).
 
 ## Appears in
 
@@ -47,4 +47,4 @@ See [[interviewing-and-reporting]], [[research]], and [[writing-about-real-peopl
 ## Contradictions / open questions
 
 - He tells reporters to keep opinion out ([[woodward-class-guide]], p. 7). In the Trump interview he states his own verdict on Nixon ([[woodward-trump-interview]], p. 7).
-- He advises no time limit ([[woodward-class-guide]], p. 32). The Obama interview ran out of time with questions left ([[woodward-obama-interview]], p. 29).
+- His guide advises no time limit ([[woodward-class-guide]], p. 32). The Obama interview ran out of time with questions left ([[woodward-obama-interview]], p. 29).

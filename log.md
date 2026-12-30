@@ -68,13 +68,23 @@ Append-only. Newest at the bottom.
 
 ## [2026-12-29] schema | One meaning for a page number on a source page
 - CLAUDE.md: `(p. N)` on a source page always means that page's own source; also corrected the rule about chapter quotes, which said that the signed ones always name the teacher
-- captures.tsv is new: extract_pdfs reports a capture that was emptied, cut off, or edited
+- captures.tsv is new: it held the number of pages and words in each capture (round 3 replaced this)
 - check_citations: a named source is the only one that counts, and a page number that it cannot read is a problem
 
 ## [2026-12-29] lint | Review of the whole wiki, round 2
 - a second reviewer compared about 700 claims and found two blockers: the rule about chapter quotes, and a gap in check_citations. No quote was invented or credited to the wrong person.
 - 52 page numbers on source pages now name the other source that they mean
 - six paraphrases were a little simpler than their pages, and are corrected
+
+## [2026-12-29] schema | Strict page numbers, and a fingerprint for each page
+- check_citations: only the forms in CLAUDE.md count as page numbers; any other form is a problem. Before, the tool looked for known bad forms, and each review found another one.
+- check_citations: a quotation needs enough words outside square brackets to look up
+- captures.tsv: a fingerprint of the words on each page, so that extract_pdfs finds one changed word. OCR pages get a note, because OCR varies between runs.
+
+## [2026-12-29] lint | Review of the whole wiki, round 3
+- a third reviewer compared about 850 claims. It found no invented quote, no false number, and no false disagreement; its three blockers were in the tools
+- 28 sentences credited a writer with text that MasterClass staff wrote; they now credit the writer's guide or workbook
+- two sentences about the evil twin in Stine's first outline now say when the twin is revealed
 
 ## [2026-12-29] schema | Web pages can be sources
 - sources.tsv: a source can now be `web`, with URLs in place of a PDF; extract_pdfs reports a missing web capture

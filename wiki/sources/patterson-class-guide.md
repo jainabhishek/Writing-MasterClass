@@ -151,7 +151,7 @@ This guide has no chapter reviews. Each lesson holds a list of subtopics, one qu
 - A chapter ending from *Honeymoon*. Nora compares two fiancés as if she must choose a husband. Then we learn that she is choosing whom to kill first (p. 36).
 - The parking garage in *Honeymoon*. One short picture sets time, place, and silence (p. 15).
 - *Se7en*, for scenes that you can feel (p. 37).
-- His genre list includes George Pelecanos, Dennis Lehane, Gillian Flynn, and [[walter-mosley]] (p. 39).
+- His genre list includes George Pelecanos, Dennis Lehane, Gillian Flynn, and [[walter-mosley]], among others (p. 39).
 
 ## Distinctive positions
 

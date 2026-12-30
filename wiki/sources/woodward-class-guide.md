@@ -174,4 +174,4 @@ The chapter reviews report what Woodward teaches. The MasterClass team wrote the
 - [[bob-woodward]] — the teacher.
 - [[woodward-obama-interview]] — a transcript that the class studies (p. 30). In this wiki's reading, it shows homework, documents, and short follow-ups ([[woodward-obama-interview]], pp. 17-18).
 - [[woodward-trump-interview]] — the other transcript that the class studies (p. 12). In this wiki's reading, it shows persistence and picking up the subject's own words ([[woodward-trump-interview]], pp. 1, 5).
-- [[mamet-class-guide]] — a contrast. Mamet says that drama is not information ([[mamet-class-guide]], p. 32). Woodward's method is the pursuit of information.
+- [[mamet-class-guide]] — a contrast. Mamet's guide says that drama is not information ([[mamet-class-guide]], p. 32). Woodward's method is the pursuit of information.

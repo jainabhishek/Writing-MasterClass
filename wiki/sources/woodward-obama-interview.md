@@ -23,7 +23,7 @@ This page studies the technique. The statements about the war belong to the spea
 
 ## How the interview is built
 
-- **He sent questions ahead.** Woodward mentions them at the start, and Obama says that his staff gave him a full briefing (p. 1). This is the practice that Woodward teaches ([[woodward-class-guide]], p. 32).
+- **He sent questions ahead.** Woodward mentions them at the start, and Obama says that his staff gave him a full briefing (p. 1). This is the practice that Woodward's guide teaches ([[woodward-class-guide]], p. 32).
 - **He opens with "Where would you start the movie?"** (p. 1). The question is open, but it asks for a scene and a date. Obama picks 2002, and gives the story its frame.
 - **He uses the subject's own words.** He quotes Obama's 2002 speech, and asks whether it describes every war (p. 2).
 - **He then moves in date order:** two days after the election (p. 3), November 10 (p. 5), December (p. 6), three days after taking office (p. 8), May 11 (p. 12), and November 11 (p. 23).

@@ -12,7 +12,7 @@ tags: [titles, hooks, marketing, revision]
 
 ## What the writers agree on
 
-- **The title is the first hook.** Gladwell calls it an advertisement that has a split second to work ([[gladwell-class-guide]], p. 36). Stine's guide wants it to grab the reader and give nothing away ([[stine-class-guide]], p. 10). Patterson says, "Nobody buys a book that they don't pick up." ([[patterson-class-guide]], p. 51).
+- **The title is the first hook.** Gladwell's guide calls it an advertisement that has a split second to work ([[gladwell-class-guide]], p. 36). Stine's guide wants it to grab the reader and give nothing away ([[stine-class-guide]], p. 10). Patterson says, "Nobody buys a book that they don't pick up." ([[patterson-class-guide]], p. 51).
 - **Test it on other people.** Gladwell's guide tells you to ask friends what they think the piece is about ([[gladwell-class-guide]], p. 36). Stine's guide has you try titles on a child ([[stine-class-guide]], p. 11).
 - **A title can come first.** Stine often starts there ([[stine-class-guide]], p. 10). Gladwell's "The Art of Failure" also began as a title ([[gladwell-class-guide]], p. 36).
 
@@ -42,7 +42,7 @@ tags: [titles, hooks, marketing, revision]
 
 The "When each suits you" lines are this wiki's own suggestions.
 
-**How much time does a title deserve?** Gladwell says that it deserves as much thought as the content ([[gladwell-class-guide]], p. 36). Rhimes says not to become obsessed with the names of shows or characters, because the story matters more ([[rhimes-class-guide]], p. 10).
+**How much time does a title deserve?** Gladwell says that it deserves as much thought as the content ([[gladwell-class-guide]], p. 36). Rhimes's guide says not to become obsessed with the names of shows or characters, because the story matters more ([[rhimes-class-guide]], p. 10).
 *When each suits you:* the two are talking about different moments. Use a working title while you develop the idea. Give it real time before strangers see it.
 
 **Say what it is, or add a layer?** Stine's titles tell you the kind of story at once ([[stine-class-guide]], p. 10). Oates's workbook suggests a word or phrase that adds a layer to the story ([[oates-class-workbook]], p. 63).
@@ -57,7 +57,7 @@ The "When each suits you" lines are this wiki's own suggestions.
 - **A title can be a clue.** The *Scandal* pilot is called "Sweet Baby" ([[rhimes-scandal-pilot-final]], p. 1). Late in the script, that phrase convinces Olivia that Amanda is telling the truth about the President (pp. 70-72).
 - **A title phrase can return.** The title of episode 301, "It's Handled", comes back in the dialogue in changed forms, spoken by different people ([[rhimes-scandal-301-script]], pp. 21-22, 58).
 - **A title can work with a theme word.** Each episode in the *Grey's* bible has a borrowed phrase and a theme. "Get Off of My Cloud" goes with boundaries ([[rhimes-greys-anatomy-story-bible]], p. 6). "No Man's Land" goes with intimacy (p. 8).
-- **Keep the title's promise early.** *I Am Slappy's Evil Twin* promises a twin. The first outline brings the twin into the action late ([[stine-slappy-outline-original]], p. 9). The accepted outline shows both dummies near the start ([[stine-slappy-outline-revised]], p. 2). The link to the title is this wiki's reading.
+- **Keep the title's promise early.** *I Am Slappy's Evil Twin* promises a twin. The first outline does not tell the reader who the twin is until near the end ([[stine-slappy-outline-original]], p. 9). The accepted outline shows both dummies near the start ([[stine-slappy-outline-revised]], p. 2). The link to the title is this wiki's reading.
 - **A title can sharpen the hero's problem.** A note on the ending of *The Innocent* reads as an answer to its title: the hero is not innocent, but he protects those who are ([[baldacci-the-innocent-outline]], p. 39).
 - **A title can explain an ending.** Oates's workbook says that the title "Near Death" helps to make the last scene clear ([[oates-class-workbook]], p. 63).
 

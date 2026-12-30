@@ -35,7 +35,7 @@ This wiki draws three main lessons from his class. The first is how to make a ha
 
 ## Relationships
 
-- [[david-sedaris]] — another nonfiction writer in this wiki. Sedaris's guide tells writers to find stories in their own daily lives ([[sedaris-class-guide]], p. 12). Gladwell warns against first-person writing ([[gladwell-class-guide]], p. 14).
+- [[david-sedaris]] — another nonfiction writer in this wiki. Sedaris's guide tells writers to find stories in their own daily lives ([[sedaris-class-guide]], p. 12). Gladwell's guide warns against first-person writing ([[gladwell-class-guide]], p. 14).
 
 ## Appears in
 
@@ -43,5 +43,5 @@ This wiki draws three main lessons from his class. The first is how to make a ha
 
 ## Contradictions / open questions
 
-- He warns against the first person ([[gladwell-class-guide]], p. 14), yet "Something Borrowed" is told in it ([[gladwell-class-guide]], pp. 55-60). This wiki's reading is that he uses it because he was part of the dispute.
+- His guide warns against the first person ([[gladwell-class-guide]], p. 14), yet "Something Borrowed" is told in it ([[gladwell-class-guide]], pp. 55-60). This wiki's reading is that he uses it because he was part of the dispute.
 - The guide dates *David and Goliath* to 2015 ([[gladwell-class-guide]], p. 2). Check the first-edition date before you cite it.

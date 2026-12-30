@@ -33,7 +33,7 @@ The library holds 39 PDFs: 20 class guides, and 19 companion documents such as o
 
 1. **A first draft may be bad.** Atwood compares fast drafting to downhill skiing ([[atwood-class-guide]], p. 7). Jemisin writes a "zeroeth draft" that nobody else sees ([[jemisin-class-guide]], p. 9).
 2. **Most of the work is rewriting.** Sedaris rewrites an essay 12 to 18 times before his editor sees it ([[sedaris-class-guide]], p. 11). See [[drafting-and-revision]].
-3. **Someone must want something.** Mamet gives every character an objective ([[mamet-class-guide]], p. 14). Rhimes's guide asks what each person wants and needs ([[rhimes-class-guide]], p. 18). See [[character-development]].
+3. **Someone must want something.** Mamet's guide gives every character an objective ([[mamet-class-guide]], p. 14). Rhimes's guide asks what each person wants and needs ([[rhimes-class-guide]], p. 18). See [[character-development]].
 4. **A few exact details beat a full description.** Gladwell showed that a scientist was unusual within three sentences ([[gladwell-class-guide]], p. 21). See [[voice-and-style]].
 5. **Read as a maker.** Gladwell finds it more interesting to study what is great in a piece than to hunt for its flaws ([[gladwell-class-guide]], p. 43). See [[reading-as-a-writer]].
 6. **Use your ear.** The Atwood ([[atwood-class-guide]], p. 73) and Blume ([[blume-class-guide]], p. 27) guides tell you to read late drafts aloud. Sedaris reads his to audiences, and marks where they laugh and cough ([[sedaris-class-guide]], p. 25). See [[performance-and-reading-aloud]].
@@ -43,7 +43,7 @@ The library holds 39 PDFs: 20 class guides, and 19 companion documents such as o
 | Question | One side | The other side | Page |
 |---|---|---|---|
 | Do you need an outline? | Stine cannot work without one ([[stine-class-guide]], p. 12) | Atwood encourages you to draft without one, and to discover the story ([[atwood-class-guide]], p. 53) | [[outlining-and-planning]] |
-| Do you need a backstory? | Mamet calls it an excuse not to write ([[mamet-class-guide]], p. 14) | Atwood's guide calls it essential to know a character's history ([[atwood-class-guide]], p. 31) | [[character-development]] |
+| Do you need a backstory? | Mamet's guide calls it an excuse not to write ([[mamet-class-guide]], p. 14) | Atwood's guide calls it essential to know a character's history ([[atwood-class-guide]], p. 31) | [[character-development]] |
 | Must you write every day? | Rhimes's guide says yes, even if it is only a little ([[rhimes-class-guide]], p. 54) | Jemisin does not ([[jemisin-class-guide]], p. 9) | [[writing-routine]] |
 | Must you keep every promise to the reader? | Brown's guide says yes ([[brown-class-guide]], p. 8) | Gladwell's guide says that a story can fit together too neatly ([[gladwell-class-guide]], p. 5) | [[plot-and-structure]] |
 | Can you learn to be funny? | Collins says no ([[collins-class-workbook]], p. 16) | Gay's guide teaches five tools ([[gay-class-guide]], p. 9) | [[humor]] |

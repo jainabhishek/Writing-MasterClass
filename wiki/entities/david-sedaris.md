@@ -36,7 +36,7 @@ At first he wanted only to make readers laugh. Later he wanted to join comedy to
 
 - [[roxane-gay]] — her memoir *Hunger* is one of his 21 recommended books ([[sedaris-class-guide]], p. 15).
 - [[joyce-carol-oates]] — the guide names her as a fellow diarist ([[sedaris-class-guide]], p. 9), and his anthology includes her (p. 4).
-- [[malcolm-gladwell]] — both write nonfiction, but Gladwell warns against the first person ([[gladwell-class-guide]], p. 14).
+- [[malcolm-gladwell]] — both write nonfiction, but Gladwell's guide warns against the first person ([[gladwell-class-guide]], p. 14).
 
 ## Appears in
 
@@ -45,4 +45,4 @@ At first he wanted only to make readers laugh. Later he wanted to join comedy to
 ## Contradictions / open questions
 
 - He says that writers exploit the people they meet ([[sedaris-class-guide]], p. 17), and that he tries to celebrate the people he knows (p. 22).
-- He teaches both exaggeration ([[sedaris-class-guide]], p. 6) and honesty (p. 20). The guide does not set a limit for invented detail.
+- His guide teaches both exaggeration ([[sedaris-class-guide]], p. 6) and honesty (p. 20). The guide does not set a limit for invented detail.

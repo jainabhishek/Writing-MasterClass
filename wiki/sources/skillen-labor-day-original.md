@@ -48,7 +48,7 @@ The points come from the workbook. The draft pages are matches made for this wik
 
 Two further points are readings made for this wiki:
 
-- **The slow start.** The story reaches the couple's door on p. 5, after about 1,370 words of background.
+- **The slow start.** About 1,370 words of background come first. The story reaches the couple's door on p. 5.
 - **The explained theme.** On p. 22 Bianca states what the weekend meant: she wanted to be a child again, and the couple made bad parents. The image of her asleep between them, head at their feet, already says so.
 
 ## What a writer can copy

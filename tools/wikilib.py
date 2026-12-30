@@ -1,6 +1,6 @@
 """Shared loaders for the wiki tools. Pure stdlib, no dependencies.
 
-`search.py`, `dedup.py`, and `lint.py` import this module. It knows the
+Most of the tools import this module. It knows the
 repository layout from `CLAUDE.md` and nothing about the wiki's subject:
 
     raw/              immutable source documents; raw/assets/ is skipped
@@ -9,8 +9,8 @@ repository layout from `CLAUDE.md` and nothing about the wiki's subject:
     dedup-ignore.txt  optional; page pairs a human judged "not duplicates"
 
 Every path is resolved from this file's location, so a copy of `tools/` works
-in any wiki that uses the same layout. `search.py`, `dedup.py`, and `lint.py`
-call `require_layout()` first: a missing `raw/`, `wiki/`, or `index.md` is an
+in any wiki that uses the same layout. A tool that reads the wiki calls
+`require_layout()` first: a missing `raw/`, `wiki/`, or `index.md` is an
 error (exit 2), never an empty result.
 
 Line numbers: the tools split text on "\\n" only. Python's `splitlines()` also
