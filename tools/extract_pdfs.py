@@ -12,7 +12,9 @@ never overwritten, because raw/ is immutable.
 The last column of sources.tsv says how a capture is made. "script" means this
 tool. "hand" means a transcription of handwriting, which this tool cannot make:
 its OCR of handwriting is wrong. If a "hand" capture is missing, the tool
-writes nothing for it and tells you to restore it.
+writes nothing for it and tells you to restore it. "web" means text copied from
+a web page, and the second column then holds its URLs, with a space between them.
+This tool does not open web pages, so it also reports a missing "web" capture.
 
 captures.tsv holds the number of pages and words in each capture. The tool adds a
 line for a capture that has none, and never changes a line. So a capture that was
@@ -43,9 +45,9 @@ def manifest():
         if not line.strip() or line.startswith("#"):
             continue
         cells = line.split("\t")
-        if len(cells) != 4 or cells[3] not in ("script", "hand"):
-            raise SystemExit(f"error: sources.tsv:{number}: expected slug, PDF, title, "
-                             f"and 'script' or 'hand', separated by tabs")
+        if len(cells) != 4 or cells[3] not in ("script", "hand", "web"):
+            raise SystemExit(f"error: sources.tsv:{number}: expected slug, PDF or URLs, title, "
+                             f"and 'script', 'hand', or 'web', separated by tabs")
         rows.append(cells)
     return rows
 
@@ -107,11 +109,12 @@ def extract(rows):
 
 def main() -> int:
     rows, bad = manifest(), []
-    listed = {pdf for _, pdf, _, _ in rows}
+    pdfs = [r[1] for r in rows if r[3] != "web"]
     bad += [f"not in sources.tsv: {p.name}" for p in sorted(ROOT.iterdir())
-            if p.suffix.lower() == ".pdf" and p.name not in listed]
-    bad += [f"listed PDF is missing: {pdf}" for _, pdf, _, _ in rows
-            if not (ROOT / pdf).is_file()]
+            if p.suffix.lower() == ".pdf" and p.name not in pdfs]
+    bad += [f"listed PDF is missing: {pdf}" for pdf in pdfs if not (ROOT / pdf).is_file()]
+    bad += [f"not a web address: {url}" for r in rows if r[3] == "web"
+            for url in r[1].split(" ") if not url.startswith("https://")]
 
     def missing(how):
         return [r for r in rows if r[3] == how and not (RAW / f"{r[0]}.txt").is_file()]
@@ -122,10 +125,12 @@ def main() -> int:
     bad += [f"no capture: raw/{r[0]}.txt" for r in missing("script")]
     bad += [f"no transcription: raw/{r[0]}.txt. Restore it from a backup, or transcribe "
             f"{r[1]} from page images" for r in missing("hand")]
+    bad += [f"no web capture: raw/{r[0]}.txt. Restore it from a backup, or copy the text "
+            f"again from {r[1]}" for r in missing("web")]
     bad += check_counts(rows, record="--check" not in sys.argv[1:])
     for line in bad:
         print(line)
-    print(f"{len(rows)} listed, {len(missing('script')) + len(missing('hand'))} without a capture, "
+    print(f"{len(rows)} listed, {sum(len(missing(k)) for k in ('script', 'hand', 'web'))} without a capture, "
           f"{len(bad)} problem(s)")
     return 1 if bad else 0
 

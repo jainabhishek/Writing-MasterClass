@@ -319,6 +319,18 @@ class ExtractPdfs(Wiki):
         (self.root / "a.pdf").unlink()
         self.assertEqual(self.check("--check")[0], 1)
 
+    def test_web_source_needs_a_capture_and_no_pdf(self):
+        rows = (self.root / "sources.tsv").read_text(encoding="utf-8")
+        self.write("sources.tsv", rows + "post\thttps://a.example/1 https://a.example/2\tP\tweb\n")
+        code, out = self.check()
+        self.assertEqual(code, 1, out)
+        self.assertIn("no web capture: raw/post.txt", out)
+        self.write("raw/post.txt", "=== PAGE 1 [web] ===\nSome words\n")
+        self.assertEqual(self.check()[0], 0)
+        self.assertEqual(self.check("--check")[0], 0)
+        self.write("sources.tsv", rows + "post\tpost.pdf\tP\tweb\n")
+        self.assertIn("not a web address: post.pdf", self.check("--check")[1])
+
     def test_bad_manifest_line(self):
         self.write("sources.tsv", "src\ta.pdf\tA\n")
         self.assertEqual(self.check("--check")[0], 1)

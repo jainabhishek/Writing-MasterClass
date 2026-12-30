@@ -1,4 +1,4 @@
-# slug<TAB>pdf file<TAB>title<TAB>capture: "script" (tools/extract_pdfs.py) or "hand" (a transcription)
+# slug<TAB>pdf file, or URLs<TAB>title<TAB>capture: "script" (tools/extract_pdfs.py), "hand" (a transcription), or "web" (copied from web pages)
 gorman-class-guide	AGor_classguide_en-US.pdf	Amanda Gorman Teaches Writing and Performing Poetry	script
 tan-class-guide	AT_instructor_guide_complete (1).pdf	Amy Tan Teaches Fiction, Memory, and Imagination	script
 woodward-class-guide	BW_Complete.pdf	Bob Woodward Teaches Investigative Journalism	script
@@ -38,3 +38,5 @@ mosley-class-guide	WM_Complete.pdf	Walter Mosley Teaches Fiction and Storytellin
 baldacci-class-workbook	dba_complete_workbook.pdf	David Baldacci Teaches Mystery and Thriller Writing	script
 sedaris-class-guide	ds_complete.pdf	David Sedaris Teaches Storytelling and Humor	script
 oates-class-workbook	jco_complete_workbook.pdf	Joyce Carol Oates Teaches the Art of the Short Story	script
+gwern-make-me-care	https://gwern.net/blog/2026/make-me-care	First, Make Me Care	web
+patel-writing-posts	https://x.com/dwarkesh_sp/status/1914063267196256765 https://x.com/dwarkesh_sp/status/1968012981016608934 https://x.com/dwarkesh_sp/status/2127492331205234698 https://x.com/dwarkesh_sp/status/2134018906188865747	Four posts on writing	web

@@ -31,6 +31,7 @@ Choose by the cause. The grouping is this wiki's, and the methods are theirs.
 - Write TBD and move on. Patterson sometimes does this for two or three chapters in a row ([[patterson-class-guide]], p. 21).
 - Jump to an easier piece, as Gladwell's guide advises ([[gladwell-class-guide]], p. 37).
 - Let your character write a letter ([[blume-class-guide]], p. 14).
+- If the piece is an essay, answer three questions: what you claim, why you believe it, and how your points connect. Patel says that these questions are what makes a page slow ([[patel-writing-posts]], p. 3). See [[finding-your-point]].
 
 **If you are empty**
 

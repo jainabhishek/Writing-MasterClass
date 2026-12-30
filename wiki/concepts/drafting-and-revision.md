@@ -25,6 +25,7 @@ tags: [drafting, revision, editing, before-and-after, cutting]
 - **Oates's workbook: revise in parts.** For example, reread only the beginning, many times, and change it as you go. Oates herself often builds up the "sketchy" places ([[oates-class-workbook]], p. 6).
 - **Sedaris's guide: reorder before you rewrite.** Often the draft already holds the right material. Then the work is to move parts, go deeper, and change the speed ([[sedaris-class-guide]], p. 11).
 - **Rhimes: the removal test.** Could the story still be told without this element? If so, take it out ([[rhimes-class-guide]], p. 40).
+- **Patel: replace the draft.** When you at last find the right first sentence for an essay, you often have to discard the draft and write a new one ([[patel-writing-posts]], p. 4). See [[finding-your-point]].
 - **Atwood: the ruler.** Late in the work, move a ruler down a printed page, and read one line at a time ([[atwood-class-guide]], p. 73).
 - **Harjo's guide: test the form.** Force a poem into a fixed form, and ask if you need the parts that do not fit ([[harjo-class-guide]], p. 24).
 
@@ -80,6 +81,7 @@ The reasons below are this wiki's reading. The drafts show changes, not motives.
 ## Related
 
 - [[feedback-and-collaboration]] — what Skillen did with each workshop note.
+- [[finding-your-point]] — what to settle before you polish an essay.
 - [[outlining-and-planning]] — revision while change is still cheap.
 - [[openings]] and [[endings]] — the parts that these writers changed most.
 - [[point-of-view]] — the change that rescued *Alias Grace*.

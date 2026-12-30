@@ -75,3 +75,13 @@ Append-only. Newest at the bottom.
 - a second reviewer compared about 700 claims and found two blockers: the rule about chapter quotes, and a gap in check_citations. No quote was invented or credited to the wrong person.
 - 52 page numbers on source pages now name the other source that they mean
 - six paraphrases were a little simpler than their pages, and are corrected
+
+## [2026-12-29] schema | Web pages can be sources
+- sources.tsv: a source can now be `web`, with URLs in place of a PDF; extract_pdfs reports a missing web capture
+- CLAUDE.md: how to capture a web page, and what a page number means there
+
+## [2026-12-29] ingest | First, Make Me Care
+## [2026-12-29] ingest | Four posts on writing
+- an essay by Gwern, and four posts by Dwarkesh Patel; replies by other people were left out
+- new concept page: finding-your-point. No page taught a nonfiction writer to find the claim and put it first.
+- also changed: openings, titles, drafting-and-revision, self-doubt-and-writers-block, overview, exercise-catalog

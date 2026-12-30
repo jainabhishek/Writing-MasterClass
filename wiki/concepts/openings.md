@@ -25,6 +25,7 @@ tags: [openings, first-lines, hooks, prologue, revision]
 - **Patterson: the odd confession.** Several of his favorite first lines let a voice admit something strange before it explains anything ([[patterson-class-guide]], p. 27).
 - **Brown: the short prologue.** Show the villain, or the violent act that starts the story ([[brown-class-guide]], p. 47). The workbook for Baldacci's class suggests a prologue when the story starts slowly ([[baldacci-class-workbook]], p. 32).
 - **Jemisin's guide: hook with feeling.** If you have no action, open on a strong emotion ([[jemisin-class-guide]], p. 25).
+- **Gwern: the anomaly.** For an essay, start with the fact that does not fit, and not with the history of the subject ([[gwern-make-me-care]], p. 1). See [[finding-your-point]].
 - **Woodward's guide: choose by form.** The first paragraph of a news story tells the reader what is coming. A book can open inside a pivotal moment and then go back ([[woodward-class-guide]], p. 41).
 
 ## Where the writers disagree
@@ -39,7 +40,7 @@ tags: [openings, first-lines, hooks, prologue, revision]
 **When do you write the real opening?**
 
 - *Early.* Baldacci says that nobody finishes a book if its Big Pop is wrong ([[baldacci-class-workbook]], p. 31). He ranks the first chapter almost above the last (p. 35).
-- *Late.* Atwood drafts to discover her true beginning, which often differs from the first one that she writes ([[atwood-class-guide]], p. 53). Gladwell's guide says that writers think too much about how to start, and too little about how to end ([[gladwell-class-guide]], p. 37).
+- *Late.* Atwood drafts to discover her true beginning, which often differs from the first one that she writes ([[atwood-class-guide]], p. 53). Gladwell's guide says that writers think too much about how to start, and too little about how to end ([[gladwell-class-guide]], p. 37). Patel writes nonfiction, and says that finding the right first sentence often means starting the draft again ([[patel-writing-posts]], p. 4).
 
 The gap is smaller than it looks, because Baldacci's workbook also says to keep returning to the opening ([[baldacci-class-workbook]], p. 32). *This wiki's suggestion:* write a working opening in one sitting. Go on. Judge it when the draft is complete.
 
@@ -74,6 +75,7 @@ The gap is smaller than it looks, because Baldacci's workbook also says to keep 
 - [[endings]] — the place where the opening promise comes due.
 - [[suspense-and-pacing]] — how to keep the first question alive.
 - [[point-of-view]] — the voice that opens the door.
+- [[finding-your-point]] — the first line of an essay or an announcement.
 - [[titles]] — the hook before the first line.
 - [[character-development]] — how first appearances work.
 - [[drafting-and-revision]] — where true openings are found.

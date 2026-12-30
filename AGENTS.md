@@ -1,7 +1,8 @@
 # Wiki schema
 
 This folder is an **LLM-maintained wiki about the craft of writing**. It is
-built from MasterClass guides and their companion documents, on the pattern in
+built from MasterClass guides, their companion documents, and web pages that the
+human chooses, on the pattern in
 Karpathy's `llm-wiki.md`. You (the LLM agent) write and maintain everything
 under `wiki/`. The human chooses sources, asks questions, and directs the work.
 
@@ -13,7 +14,8 @@ Read this file at the start of every session.
 ## Layers
 
 1. **The PDFs in the root folder** — the originals. Never edit, move, or delete
-   them. `sources.tsv` maps each PDF to a slug and a title.
+   them. `sources.tsv` maps each PDF to a slug and a title. It also lists the web
+   sources, with their URLs.
 2. **`raw/<slug>.txt`** — one text capture per PDF, made by
    `tools/extract_pdfs.py`. Each page starts with `=== PAGE N [text|ocr] ===`.
    `N` is the PDF page number, not the number printed on the page. Read these
@@ -106,6 +108,19 @@ wiki/
    affects. Update `overview.md` if the thesis changes.
 7. Run `python3 tools/build_index.py`, and append to `log.md`.
 8. Run `python3 tools/lint.py` and `python3 tools/check_citations.py`, and fix what your ingest caused.
+
+**A web page** has no PDF, so `tools/extract_pdfs.py` cannot make its capture.
+
+1. Copy the words from the page into `raw/<slug>.txt` with a script. Do not retype
+   them. Leave out menus, ads, and replies by other people.
+2. Start each item with `=== PAGE N [web] ===`, its URL, and its date. An essay is
+   one item. Short posts by one writer share a capture, one item for each post,
+   oldest first. In a citation, `p. N` is the number of the item.
+3. Add a line to `sources.tsv` that ends with `web`, and run
+   `python3 tools/extract_pdfs.py`. Then go on with step 3 above.
+
+A web page can change or disappear, and the script cannot make its capture again.
+Keep a backup.
 
 ## Query (the human asks a question)
 
