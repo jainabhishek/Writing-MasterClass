@@ -19,7 +19,7 @@ tags: [character, childhood, young-readers, dialogue, revision, rejection, censo
 
 Blume opens with a story. A woman had read 47 books on how to write fiction and was getting nowhere. Blume told her that 47 good novels would have served her better (p. 2). That is the spirit of the guide: read, write a lot, and trust your own voice.
 
-Her method starts with a person, not a plot. She writes scenes to find out who the character is and what happens. She draws on a childhood that she still remembers in detail. The assignments lead toward a full draft of a novel (p. 3). The guide also covers editors, rejection, and censorship in a personal way.
+Her method starts with a person, not a plot. She gets to know a character by writing (p. 14). She draws on a childhood that she still remembers in detail. The assignments lead toward a full draft of a novel (p. 3). The guide also covers editors, rejection, and censorship in a personal way.
 
 ## Lessons
 

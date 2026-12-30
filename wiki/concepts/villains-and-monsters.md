@@ -38,7 +38,7 @@ The Brown and Baldacci guides also share staff text here. Both cite Robert McKee
 
 **Must the threat seem possible?**
 
-- For ages 7 to 12, Stine makes the monster clearly unreal. Nobody dies in Goosebumps. For teenagers he does the opposite: they must believe it ([[stine-class-guide]], p. 23).
+- For ages 7 to 12, Stine's guide wants the monster to be clearly unreal. Nobody dies in Goosebumps. For teenagers the guide asks for the opposite: they must believe it ([[stine-class-guide]], p. 23).
 - Atwood allowed nothing into *The Handmaid's Tale* that had not happened somewhere at some time ([[atwood-class-guide]], p. 81).
 - *The wiki's suggestion:* choose by reader and purpose. Unreal danger gives a safe thrill. Real danger gives a warning.
 

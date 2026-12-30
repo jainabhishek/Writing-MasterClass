@@ -13,7 +13,7 @@ tags: [setting, worldbuilding, place, sensory-detail, fantasy, science-fiction]
 ## What the writers agree on
 
 - **Place acts on the story.** Mosley's guide says that the weight of a place can influence the action ([[mosley-class-guide]], p. 9). Baldacci says that a location "can become a character" ([[baldacci-class-workbook]], p. 14). Brown's guide also treats location as a character ([[brown-class-guide]], p. 23). Rhimes thinks of setting as a place with meaning, not as a point on a map ([[rhimes-class-guide]], p. 36).
-- **Show it through a person's senses.** Brown follows the hero's gaze as it moves ([[brown-class-guide]], p. 71). Atwood's guide asks for every sense ([[atwood-class-guide]], p. 44). Stine's guide slows down and uses all five for a scare ([[stine-class-guide]], p. 31).
+- **Show it through a person's senses.** Brown advises you to follow the hero's gaze as it moves ([[brown-class-guide]], p. 71). Atwood's guide asks for every sense ([[atwood-class-guide]], p. 44). Stine's guide slows down and uses all five for a scare ([[stine-class-guide]], p. 31).
 - **Invented worlds need reasons.** Jemisin builds from the planet up, so that each culture has causes ([[jemisin-class-guide]], pp. 12-13). Atwood wants the rules of a world to hold ([[atwood-class-guide]], p. 78).
 
 ## Methods to try

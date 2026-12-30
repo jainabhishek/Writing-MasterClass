@@ -26,7 +26,7 @@ tags: [conflict, stakes, obstacles, antagonists, motivation]
 - **Atwood: move the threat.** She keeps one couple and one house, and changes what interrupts them: an alien, an affair, or a lack of money. The threat can come from outside or from within ([[atwood-class-guide]], p. 10).
 - **Blume's guide: use what you know about the person.** Family, friends, and hopes all give you obstacles ([[blume-class-guide]], p. 23).
 - **Stine: remove the helpers.** In books such as *Goosebumps*, the parents are absent, or they do not believe the kids ([[stine-class-guide]], p. 38).
-- **Show the stakes, and do not explain them.** Brown's guide says to keep reminding the reader. Its example shows how a fight over water touches the hero and his community ([[brown-class-guide]], p. 48). Mamet cuts the "obligatory" scene, in which people stop to explain why they must save the world ([[mamet-class-guide]], p. 35). *This wiki's suggestion:* make each reminder an event with a cost, and not a talk about importance.
+- **Show the stakes, and do not explain them.** Brown's guide says to keep reminding the reader. Its example shows how a fight over water touches the hero and his community ([[brown-class-guide]], p. 48). Mamet's guide tells you to cut the "obligatory" scene, in which people stop to explain why they must save the world ([[mamet-class-guide]], p. 35). *This wiki's suggestion:* make each reminder an event with a cost, and not a talk about importance.
 
 ## Where the writers disagree
 

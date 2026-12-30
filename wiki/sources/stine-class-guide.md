@@ -175,7 +175,7 @@ The guide describes these passages but does not print them.
 ## Distinctive positions
 
 - Writing need not come from deep inside you (p. 6). Compare [[judy-blume]], who tells you to dig deep inside yourself and write what is there ([[blume-class-guide]], p. 34).
-- A detailed outline is necessary (p. 12). Blume writes scene by scene to find out what happens ([[blume-class-guide]], p. 23). Her guide still asks for a plot calendar or an outline, and she used a calendar for *Blubber* ([[blume-class-guide]], p. 26).
+- A detailed outline is necessary (p. 12). Blume often writes one scene at a time ([[blume-class-guide]], p. 23). Her guide still asks for a plot calendar or an outline, and she used a calendar for *Blubber* ([[blume-class-guide]], p. 26).
 - Thin characters are a deliberate choice in middle grade (p. 38), but not in young adult books (p. 40). Blume puts characters above everything ([[blume-class-guide]], p. 14).
 - Fake scares at chapter ends are fair, even if some writers call them cheap (p. 15).
 - Never write a book that needs its own category (p. 50). Blume hates categories, but she still tells you to be aware of your audience ([[blume-class-guide]], p. 34).

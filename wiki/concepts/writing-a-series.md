@@ -13,7 +13,7 @@ tags: [series, television, story-bible, season-design, recurring-characters]
 ## What the writers agree on
 
 - **The first one must work alone.** Stine says to sell the first book, because a new writer is unlikely to sell a whole series ([[stine-class-guide]], p. 46). Baldacci writes each book so that it can stand alone ([[baldacci-class-workbook]], p. 91). Rhimes tells you to make episode two like the pilot again, and to move on only when viewers trust the show ([[rhimes-class-guide]], p. 42).
-- **People come back for people.** Baldacci asks whether you want to spend more time with these characters ([[baldacci-class-workbook]], p. 92). Stine wants readers to love the characters or the world ([[stine-class-guide]], p. 46). Rhimes lets character drive each next step ([[rhimes-class-guide]], p. 42).
+- **People come back for people.** Baldacci asks whether you want to spend more time with these characters ([[baldacci-class-workbook]], p. 92). Stine wants readers to love the characters or the world ([[stine-class-guide]], p. 46). Rhimes tells you to build each plotline on what the character would do next ([[rhimes-class-guide]], p. 42).
 - **The idea must make many stories.** Rhimes asks whether the idea has an ending. If you can easily picture one, the idea may suit film better ([[rhimes-class-guide]], p. 7). Baldacci's workbook recommends subjects that are hard to resolve ([[baldacci-class-workbook]], p. 90).
 - **The world must stay consistent.** Baldacci's workbook tells you to go back to your outlines, or to reread your earlier books ([[baldacci-class-workbook]], p. 91). Stine fixes the world: a normal suburb, or a cursed street with a history ([[stine-class-guide]], p. 46).
 

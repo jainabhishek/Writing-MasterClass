@@ -85,3 +85,14 @@ Append-only. Newest at the bottom.
 - a third reviewer compared about 850 claims. It found no invented quote, no false number, and no false disagreement; its three blockers were in the tools
 - 28 sentences credited a writer with text that MasterClass staff wrote; they now credit the writer's guide or workbook
 - two sentences about the evil twin in Stine's first outline now say when the twin is revealed
+
+## [2026-12-29] schema | Numbers in brackets, whole words, and unknown options
+- check_citations: "(5)", "[5]", "(page 5)", and "([[src]], 5)" are now problems. The entry "Strict page numbers" says that any other form is a problem, but the tool missed these. It still only counts "page 5" outside a bracket.
+- check_citations: each citation in brackets needs its own page number; another citation of the same source is no excuse
+- check_citations: a quotation must start and end at a whole word of the source, so "able to write" no longer matches "unable to write"
+- every tool refuses an unknown option before it writes a file
+
+## [2026-12-29] lint | Review of the whole wiki, round 4
+- a fourth reviewer found no invented quote, no false number, no wrong page number, and no false disagreement. Its three blockers were in check_citations.
+- 19 sentences presented advice in a guide as the writer's own habit; they now say who gives the advice
+- the publishing page now has the exception that Gay's guide allows for self-publishing

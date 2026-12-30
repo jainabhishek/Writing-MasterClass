@@ -9,10 +9,9 @@ A shared passage is a run of 12 or more identical words. The tool ignores the
 reworded, so a pair that is not listed here may still share advice.
 """
 import itertools
-import sys
 
 from check_citations import COPY_RUN, Source, listed_slugs, words
-from wikilib import RAW_DIR, require_layout
+from wikilib import RAW_DIR, options, require_layout
 
 
 def tokens(pages):
@@ -39,6 +38,7 @@ def shared(a, b):
 
 
 def main():
+    show = "--show" in options(__doc__, "--show")
     require_layout()
     guides = {}
     for slug in listed_slugs():
@@ -56,7 +56,7 @@ def main():
         total = sum(len(p.split()) for p, _, _ in runs)
         print(f"{total:>4} words  {a} p. {sorted({x for _, x, _ in runs})}"
               f"  =  {b} p. {sorted({y for _, _, y in runs})}")
-        if "--show" in sys.argv[1:]:
+        if show:
             for p, x, y in runs:
                 print(f"        p. {x} / p. {y}: {p}")
     print(f"{pairs} pair(s) of {len(guides)} guides share a run of {COPY_RUN} words")

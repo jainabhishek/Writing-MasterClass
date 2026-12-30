@@ -28,12 +28,12 @@ lines in captures.tsv.
 import hashlib
 import re
 import subprocess
-import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from check_citations import PAGE_RE
+from wikilib import options
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw"
@@ -126,6 +126,7 @@ def extract(rows):
 
 
 def main() -> int:
+    check = "--check" in options(__doc__, "--check")
     rows, bad = manifest(), []
     listed = {pdf for _, pdf, _, _ in rows}
     bad += [f"not in sources.tsv: {p.name}" for p in sorted(ROOT.iterdir())
@@ -137,12 +138,12 @@ def main() -> int:
         return [r for r in rows if r[3] == how and not (RAW / f"{r[0]}.txt").is_file()]
 
     todo = [r for r in missing("script") if (ROOT / r[1]).is_file()]
-    if todo and "--check" not in sys.argv[1:]:
+    if todo and not check:
         bad += extract(todo)
     bad += [f"no capture: raw/{r[0]}.txt" for r in missing("script")]
     bad += [f"no transcription: raw/{r[0]}.txt. Restore it from a backup, or transcribe "
             f"{r[1]} from page images" for r in missing("hand")]
-    differ, notes = check_captures(rows, record="--check" not in sys.argv[1:])
+    differ, notes = check_captures(rows, record=not check)
     bad += differ
     for line in bad + notes:
         print(line)

@@ -56,6 +56,19 @@ FOLDER_TYPES = {"sources": "source", "entities": "entity", "concepts": "concept"
                 "synthesis": "synthesis", "": "overview"}
 
 
+def options(doc: str, *allowed: str) -> set[str]:
+    """The command-line options. Exit before any work on one that is not in `allowed`."""
+    given = sys.argv[1:]
+    if "-h" in given or "--help" in given:
+        print(doc.strip())
+        raise SystemExit(0)
+    unknown = [a for a in given if a not in allowed]
+    if unknown:
+        print(f"error: unknown option: {' '.join(unknown)}\n\n{doc.strip()}", file=sys.stderr)
+        raise SystemExit(2)
+    return set(given)
+
+
 def require(*paths: Path) -> None:
     """Exit 2 with a message if a path the layout needs does not exist."""
     missing = [p for p in paths if not p.exists()]

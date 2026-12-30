@@ -12,6 +12,8 @@ import re
 import sys
 from pathlib import Path
 
+from wikilib import options
+
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "CLAUDE.md"
 DST = ROOT / "AGENTS.md"
@@ -34,8 +36,9 @@ def render() -> str:
 
 
 def main() -> None:
+    check = "--check" in options(__doc__, "--check")
     want = render()
-    if "--check" in sys.argv[1:]:
+    if check:
         have = DST.read_text() if DST.exists() else ""
         if have != want:
             sys.exit("AGENTS.md is out of date; run python3 tools/sync_agents.py")
