@@ -17,36 +17,36 @@ tags: [crime-fiction, setting, los-angeles, daily-writing, poetry, representatio
 
 ## Summary
 
-The guide has 14 PDF pages: a profile, a book list, a reading list, a timeline, three essays on crime fiction and place, and ten statements by Mosley. It has no labelled exercises. It names four of his techniques: write as a habit, use poetic language, separate plot from story, and turn the setting into a character (p. 3). Only the last one gets a real explanation. If you want his method for plot against story, this source does not contain it.
+The guide has 14 PDF pages: a profile, a book list, a reading list, a timeline, three essays on crime fiction and place, and ten statements by Mosley. It has no labelled exercises. It names four of his techniques: write as a habit, use poetic language, separate plot from story, and turn the setting into a character (p. 3). This wiki finds that only the last one gets a real explanation. If you want his method for plot against story, this source does not contain it.
 
-Its value lies in two ideas. A specific sentence can start a whole career. And a genre can carry the history of people whom fiction left out.
+In this wiki's reading, its value lies in two ideas. A specific sentence can start a whole career. And a genre can carry the history of people whom fiction left out.
 
 ## Lessons
 
 ### Start with one sentence (pp. 2-3, 9)
 
-- In his mid-thirties, as a computer programmer, Mosley typed a sentence about fire ants swarming on hot days in southern Louisiana. It sounded like a book to him, and he began to think that he could be a writer (p. 2).
+- At 34, as a computer programmer, Mosley typed a sentence about fire ants swarming on hot days in southern Louisiana. It sounded like a book to him, and he began to think that he could be a writer (p. 2).
 - The guide says that the sentence works because it is specific. It shows a real, particular place (p. 9).
-- Treat the blank page as an opportunity, not an enemy (p. 3). It does not judge you (p. 12).
+- The guide tells you to treat the blank page as an opportunity, and not as the enemy (p. 3). Mosley says that it does not judge you (p. 12).
 
 ### Learn in company, and reuse rejected work (p. 2)
 
-- He took classes, joined a writers' group, and tried poems and stories. His teacher Edna O'Brien pushed him toward a novel.
+- He took classes, joined a writers' group, and tried poems and stories. His teacher Edna O'Brien encouraged him to write a novel.
 - Fifteen publishers rejected that novel, *Gone Fishin'*. He did not throw away its lead. He moved the character, Easy Rawlins, into a mystery, and the result was *Devil in a Blue Dress*.
 - He was not thinking about genre. He was thinking about the story of a man who moves west.
 - The rejected book was published in 1997, seven years after *Devil in a Blue Dress* (p. 6).
 
 ### Use genre for a larger purpose (pp. 2-3, 8)
 
-- A detective can go anywhere, from the very rich to the very poor. The guide takes this point from the biographer Frank MacShane, not from Mosley. That makes the form a good way to show a whole society (p. 3).
+- A detective can go anywhere, from the very rich to the very poor. The guide takes this point from the biographer Frank MacShane, not from Mosley. The guide adds that crime and detection can show a whole city and its culture (p. 8).
 - *Devil in a Blue Dress* is a mystery and also a record of Black life in Los Angeles after the war (p. 2).
 - Change one basic part of the form. The usual detective is a loner. Easy has friends, a past, and children to protect (pp. 2, 11).
 - Know your line of descent. The guide places him between Raymond Chandler and Chester Himes, and says that he respects their tradition and pushes it into new ground (p. 8).
-- He names Émile Zola as an influence, for the attention to ordinary people with little power (p. 3).
+- The guide names Émile Zola as an influence on him, for the attention to ordinary people with little power (p. 3).
 
 ### Make the setting act (pp. 9-11)
 
-- Setting can work as a character, because the weight of a place changes what people do (p. 9).
+- Setting can work as a character. The weight of a place can change what happens (p. 9).
 - Be exact. The guide points to Joyce's Dublin and Dickens's London (p. 9).
 - A city holds its past and its dead as well as its present (p. 9).
 - Look for the contradiction in a place. Los Angeles makes promises that it does not keep, and that suits crime fiction (p. 10).
@@ -60,7 +60,9 @@ Its value lies in two ideas. A specific sentence can start a whole career. And a
 
 ### Habit and language (p. 12)
 
-- Write every day. New ideas rise overnight from places that you did not know you had.
+These are some of Mosley's ten tips for a novel.
+
+- If you write every day, new ideas rise by the next day from places that you did not know you had.
 - Any day can be the day when the work begins to move.
 - Learn poetry, whatever you want to write.
 - Do not worry much about genre. The words and the grammar are the same.
@@ -79,7 +81,7 @@ The guide sets none. These follow from its essays, and they are this wiki's sugg
 ## Examples worth studying
 
 - *Devil in a Blue Dress* — a genre debut with a social purpose (pp. 2, 8).
-- The Fearless Jones books — a detective story told by his timid bookseller friend (p. 4). A useful model for a narrator beside the hero.
+- The Fearless Jones books — a detective story told by his timid bookseller friend (p. 4). This wiki suggests it as a model for a narrator beside the hero.
 - The Socrates Fortlow books — linked stories about an ex-convict with his own moral code (p. 4).
 - *The Last Days of Ptolemy Gray* — age and memory, after Mosley watched his mother's early dementia (pp. 4-5).
 - His reading list (p. 5) crosses every border: Danticat, Emma Goldman, Morrison, Freud, Camus, García Márquez, Langston Hughes, Eliot, Etheridge Knight, and Marx. He praises Marx for making a new vocabulary, which he sees as a writer's main job.
@@ -88,10 +90,10 @@ The guide sets none. These follow from its essays, and they are this wiki's sugg
 
 ## Distinctive positions
 
-- Write every day (p. 12). [[nk-jemisin]] does not, and says that a bad day is better spent on something else ([[jemisin-class-guide]], p. 9).
+- Writing every day brings ideas (p. 12). [[nk-jemisin]] does not write every day. She says that on a bad day it is better not to write than to write badly ([[jemisin-class-guide]], p. 9).
 - Every writer needs poetry (p. 12).
-- Genre labels matter little, from a writer who has succeeded in several (pp. 4, 12). [[rl-stine]] tells you to fit an existing category ([[stine-class-guide]], p. 50).
-- Fiction is part of the historical record, so leaving people out does real harm (p. 10).
+- Genre labels matter little to the writing itself, because the language is the same in all of them (p. 12). He has published in several (p. 4). [[rl-stine]] gives advice about selling: fit an existing category ([[stine-class-guide]], p. 50). The two can both be true.
+- Fiction is part of the historical record. People who are left out of a country's literature do not exist in it (p. 10).
 
 ## Concepts
 

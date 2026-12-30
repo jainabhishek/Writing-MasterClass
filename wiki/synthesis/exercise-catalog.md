@@ -93,7 +93,7 @@ Concept page: [[journals-and-observation]]. Exercises here: 15.
 
 Concept page: [[memory-and-personal-material]]. Exercises here: 25.
 
-- **Letter from your childhood self** `15 min` — Write as the child whom you once were. Say what you care about, what scares you, and what you want. Then ask whether that child could be a hero (p. 8). Blume ([[blume-class-guide]], pp. 6, 8).
+- **Letter from your childhood self** `15 min` — Write as the child whom you once were. Say what you care about, what scares you, and what you want. Then ask whether that child could be a hero. Blume ([[blume-class-guide]], pp. 6, 8).
 - **A childhood problem** `15 min` — Freewrite about a problem that you had as a child: what it was, how it felt, and what you learned. Blume ([[blume-class-guide]], p. 11).
 - **Places I've been** `15 min` — List places from broad to exact for ten minutes. Then write one feeling beside each place. Gay ([[gay-class-guide]], pp. 10-11).
 - **I wish I would've** `15 min` — List what you wish you had said or done, with the name of each person. Gay ([[gay-class-guide]], p. 11).
@@ -130,7 +130,7 @@ Concept page: [[writing-about-real-people]]. Exercises here: 8.
 - **Subject by surroundings** — Describe your subject in one or two paragraphs through places, friends, and family. Gladwell ([[gladwell-class-guide]], p. 24).
 - **A page on a real hero** — List your real-life heroes and their qualities. Write a page about the one who moves you most. Brown ([[brown-class-guide]], p. 27).
 - **Diary portraits** — Collect details about people for a few weeks. Then write a portrait of a love interest, a best friend, a sibling, and a pet. Sedaris ([[sedaris-class-guide]], p. 24).
-- **The mixed teacher** — Write a scene about a cruel teacher whom you loved, or a kind teacher whom you hated. Sedaris ([[sedaris-class-guide]], p. 24).
+- **The mixed teacher** — Write a scene in which your feeling for a teacher does not fit: love for a cruel one, or hate for a kind one. Sedaris ([[sedaris-class-guide]], p. 24).
 
 ### Character development
 
@@ -148,7 +148,7 @@ Concept page: [[character-development]]. Exercises here: 30.
 - **Backstory questions** `shared` — Answer the profile questions for your hero, sidekick, and villain. They cover family, moods, loves, and the worst moment in life. Baldacci ([[baldacci-class-workbook]], p. 48) and Brown ([[brown-class-guide]], pp. 28, 32-33).
 - **Baggage monologue** — Let your hero talk for one page about the past events that still shape them. Baldacci ([[baldacci-class-workbook]], p. 49).
 - **Character in motion** `shared` — Describe a character through a past event, an odd feature or nickname, a trait in action, or a favorite space. Baldacci ([[baldacci-class-workbook]], p. 49) and Brown ([[brown-class-guide]], p. 33).
-- **Trait list** — Watch people in public, and list traits that you could use. Add traits from books and films. Baldacci ([[baldacci-class-workbook]], p. 49).
+- **Trait list** — Watch people in public, and list traits that you could use. Add traits from books and films. Baldacci ([[baldacci-class-workbook]], pp. 49-50).
 - **First appearances, again** — Rework the scene where a main character first appears. Use an action, other people's views, or a situation that is strange to the character. Baldacci ([[baldacci-class-workbook]], p. 51).
 - **Odd scenes** — Put your hero in a hard scene, such as facing a rifle or meeting a tourist with no shared language. See what the hero does. Baldacci ([[baldacci-class-workbook]], p. 57).
 - **Natural and uncomfortable actions** — List actions that suit your hero and actions that do not. Write a scene that contains both. Baldacci ([[baldacci-class-workbook]], p. 61).
@@ -191,7 +191,7 @@ Concept page: [[dialogue]]. Exercises here: 19.
 - **The fired man** `15 min` — Write a scene in dialogue only. A man hides that he was fired, and his wife hides that her lover is in the bedroom. Patterson ([[patterson-class-guide]], p. 30).
 - **Dialogue rules** `15 min` — Write rules for how one character speaks. Decide how that person would express love. Rhimes ([[rhimes-class-guide]], p. 34).
 - **Page of disagreement** `shared` — Pick a topic, and write one page in which two characters disagree about it. Brown's guide then asks you to add description. Baldacci ([[baldacci-class-workbook]], p. 57) and Brown ([[brown-class-guide]], p. 74).
-- **Two-color check** `shared` — Mark dialogue in one color and exposition in another. Break up any long run of one color. Baldacci ([[baldacci-class-workbook]], p. 58) and Brown ([[brown-class-guide]], p. 74).
+- **Two-color check** — Print a few chapters. Circle dialogue in one color and exposition in another, and break up any long run. Baldacci ([[baldacci-class-workbook]], p. 58). Brown's guide sets a similar check: look for more than three pages of only one kind ([[brown-class-guide]], p. 74).
 - **Overheard talk to scene** — Take talk from your notebook, and shape it into a scene. Polish it, but keep some odd habits of speech. Blume ([[blume-class-guide]], p. 19).
 - **The thing not said** — Write a scene in which a character hides something from the others. Ask readers to guess what it is. Blume ([[blume-class-guide]], p. 19).
 - **Description to dialogue** — Take an important scene that leans on description. Turn it into dialogue. Blume ([[blume-class-guide]], p. 21).
@@ -241,7 +241,7 @@ Concept page: [[voice-and-style]]. Exercises here: 15.
 - **Cut the extras** — Write or choose a descriptive passage. Cut extra adjectives and adverbs, the passive voice, and generic words. Brown ([[brown-class-guide]], p. 64).
 - **Listen to speakers** — Notice which speakers have a good rhythm. Look for the same rhythm in your prose. Gladwell ([[gladwell-class-guide]], p. 28).
 - **One story, five ways** — Write a short vignette. Rewrite it as an email, a set of texts, a letter, and a piece for a pretentious magazine. Gladwell ([[gladwell-class-guide]], p. 31).
-- **Language outline** — List a character's age, place, schooling, emotions, hobbies, and slang. Check your prose against the list. Oates ([[oates-class-workbook]], pp. 54-55).
+- **Language outline** — List a character's age, place, schooling, emotional tone, hobbies, and slang. Check your prose against the list. Oates ([[oates-class-workbook]], pp. 54-55).
 - **Ask for comparisons** — Ask an expert to explain a complex subject. Test your own comparisons until you understand it. Tan ([[tan-class-guide]], p. 26).
 - **Story as a letter** — Write a story as a letter to a friend, to Santa, or to your mother in prison. Sedaris ([[sedaris-class-guide]], p. 14).
 
@@ -268,7 +268,7 @@ Concept page: [[setting-and-worldbuilding]]. Exercises here: 21.
 - **Privileged and marginalized** — Build one character of each kind from the same culture. Decide who gives the better viewpoint. Jemisin ([[jemisin-class-guide]], p. 23).
 - **Two pages that hint** — Set a scene in two pages at most. Choose details that suggest a mystery or a story. Oates ([[oates-class-workbook]], p. 25).
 - **Ten descriptions** — Describe one object or person in a short paragraph, ten times. Compare the last with the first. Oates ([[oates-class-workbook]], p. 30).
-- **Two locations** — Describe two places in four or five sentences each. Patterson ([[patterson-class-guide]], pp. 15-16).
+- **Two locations** — Research two places where your story happens. Describe them in four or five sentences. Patterson ([[patterson-class-guide]], p. 15).
 - **One trip, two people** `wiki` — Write one short trip across a city twice, with two people who are not equally safe there. This wiki, from Mosley ([[mosley-class-guide]], p. 11).
 
 ### Scene construction
@@ -316,7 +316,7 @@ Concept page: [[plot-and-structure]]. Exercises here: 21.
 - **Five answers to a plot hole** `15 min` `wiki` — List five answers to your worst plot hole. Let a character ask the question in the story. This wiki, from Baldacci ([[baldacci-the-innocent-outline]], p. 23).
 - **Clue chart** — Chart the clues that your characters find, and the clues that they do not recognize. Move them until the order feels right. Baldacci ([[baldacci-class-workbook]], p. 42).
 - **Middle on cards** — Write one plot point on each card. Move the cards to find weak and extra points in a slow middle. Baldacci ([[baldacci-class-workbook]], p. 30).
-- **Compress a few scenes** — Apply the workbook's compression techniques to a few scenes. Cut extra language first. Baldacci ([[baldacci-class-workbook]], p. 35).
+- **Compress a few scenes** — Apply the workbook's compression techniques to a few scenes. Pay most attention to extra language. Baldacci ([[baldacci-class-workbook]], p. 35).
 - **Hero's discoveries on cards** — Put each discovery or key step on a card. Look for predictable steps, and rearrange them. Brown ([[brown-class-guide]], p. 56).
 - **Career as tragedy** — Outline a world leader's career as a tragedy: problem, attempts, worse trouble, and recognition. Mamet ([[mamet-class-guide]], p. 9).
 - **Scenes on cards** — Put your scenes on index cards, and rearrange them. Mamet ([[mamet-class-guide]], p. 19).
@@ -343,7 +343,7 @@ Concept page: [[outlining-and-planning]]. Exercises here: 11.
 - **Basics of one idea** — Pick one idea. Rough out the characters, the central conflict, the beginning, the middle, and the end. Stine ([[stine-class-guide]], pp. 13-14).
 - **Fifteen to twenty pages** — Expand your outline to 15 to 20 pages. Get written feedback, and revise it. Stine ([[stine-class-guide]], p. 20).
 - **Copy an outline** — Copy outline pages by hand if you type, or type them if you write by hand. Compare how each way feels. Stine ([[stine-class-guide]], p. 55).
-- **Outline with a lead** — Outline a report with about six main points and a lead. Then list what your theory could be missing (p. 40). Woodward ([[woodward-class-guide]], pp. 39, 40).
+- **Outline with a lead** — Outline a report with about six main points and a lead. Then list what your theory could be missing. Woodward ([[woodward-class-guide]], pp. 39, 40).
 
 ### Openings
 
@@ -423,18 +423,18 @@ Concept page: [[interviewing-and-reporting]]. Exercises here: 19.
 - **Story questions** `15 min` — Name the subject, its conflict, the people to interview, the places to visit, and five big questions. Gladwell ([[gladwell-class-guide]], p. 14).
 - **Guess the question** `15 min` — Take strong quotes from *Outliers* and *What the Dog Saw*. Write the question that may have produced each one. Gladwell ([[gladwell-class-guide]], p. 20).
 - **Jargon glossary** `15 min` — Collect the special terms of your subject. Use them in the draft. Gladwell ([[gladwell-class-guide]], pp. 29, 38).
-- **Comfort-zone inventory** `15 min` — Write down which topics and questions scare you. Look at the list again halfway through the project (p. 24). Woodward ([[woodward-class-guide]], pp. 8-9, 24).
+- **Comfort-zone inventory** `15 min` — Write down which topics and questions scare you. Look at the list again halfway through the project. Woodward ([[woodward-class-guide]], pp. 8-9, 24).
 - **Plan of attack** `15 min` — List whom you will call first, their job titles, and your first questions. Woodward ([[woodward-class-guide]], p. 14).
 - **Daily memo** `15 min` — After each day of reporting, write what you found, your hunches, and your next questions. Woodward ([[woodward-class-guide]], p. 15).
 - **Interview for a novel** — Choose people who know your story's world. Draft open questions for them. Baldacci ([[baldacci-class-workbook]], pp. 22-23).
 - **Personal contact** — When a draft takes you into a subject that you do not know, find a person who knows it. List what to ask. Baldacci ([[baldacci-class-workbook]], p. 23).
 - **Three to five sources** — Interview three to five people with light notes only. Write a small section after each talk. Gladwell ([[gladwell-class-guide]], p. 20).
-- **Interview a relative** — Interview a relative or friend, and record it. Write down what surprised you. The workbook gives 15 questions (p. 31). Oates ([[oates-class-workbook]], pp. 30, 31).
+- **Interview a relative** — Interview a relative or friend, and record it. Write down what surprised you. The workbook gives 15 questions. Oates ([[oates-class-workbook]], pp. 30, 31).
 - **Open questions** — Test open questions on friends. Then find two people to interview for a character. Patterson ([[patterson-class-guide]], p. 15).
 - **Five interviews** — Talk to five sources about your show's world. Then revise the premise, characters, and episodes. Rhimes ([[rhimes-class-guide]], p. 14).
 - **Full investigation** — Investigate a local program, school, business, or event in 3,500 to 4,500 words. Woodward ([[woodward-class-guide]], p. 3).
 - **Reach out** — Send a short email that explains your idea and asks for help. Then call or knock, and plan two hours for each person. Woodward ([[woodward-class-guide]], p. 21).
-- **Meet without a notebook** — Talk informally before the formal interview. Write down gestures and setting afterward (p. 27). Woodward ([[woodward-class-guide]], pp. 23, 27).
+- **Meet without a notebook** — Talk informally before the formal interview. Write down gestures and setting afterward. Woodward ([[woodward-class-guide]], pp. 23, 27).
 - **Ten more sources** — Add ten people to your reporting plan. Woodward ([[woodward-class-guide]], p. 29).
 - **Question list** — Prepare questions on time order, meaning, and specific memories. Include questions that you can already answer. Woodward ([[woodward-class-guide]], p. 33).
 - **The interview** — Hold the interview, and ask who else you should talk to. Note time stamps, and transcribe early. Woodward ([[woodward-class-guide]], p. 35).
@@ -504,7 +504,7 @@ Concept page: [[reading-as-a-writer]]. Exercises here: 12.
 
 Concept page: [[imitation-and-originality]]. Exercises here: 9.
 
-- **Poetic forebears** `15 min` — List poems that spoke to you before you wrote. Then list the poets who appear more than once. Gorman ([[gorman-class-guide]], p. 9).
+- **Poetic forebears** `15 min` — List poems that have already spoken to you. Then list the poets who appear more than once. Gorman ([[gorman-class-guide]], p. 9).
 - **Sound like a published writer** — Imitate a writer whom you admire. Notice which moves you must make. Atwood ([[atwood-class-guide]], p. 48).
 - **Try on a voice** — Type a passage by your favorite writer. Rewrite it in a similar style, or continue the scene. Blume ([[blume-class-guide]], p. 17).
 - **Copy, then mimic** — Copy one admired paragraph by hand. Write your own paragraph with its tone and rhythm. Brown ([[brown-class-guide]], p. 74).
@@ -682,9 +682,10 @@ Concept page: [[writing-a-series]]. Exercises here: 1.
 Concept page: [[writing-for-social-change]]. Exercises here: 1.
 
 - **Three social issues** — List three issues that interest you. Choose one, and invent people whom it touches, including some at an angle to the event. Atwood ([[atwood-class-guide]], p. 79).
+
 ## Count
 
-This catalog lists **466 exercises** in 36 skill groups. Of these, 142 have the `15 min` mark, 25 have the `shared` mark, and 21 have the `wiki` mark. A script counted the entries in the finished page on 2026-12-29.
+This catalog lists **466 exercises** in 36 skill groups. Of these, 142 have the `15 min` mark, 24 have the `shared` mark, and 21 have the `wiki` mark. A script counted the entries in the finished page on 2026-12-29.
 
 The number depends on how tasks are split. A source page may put several tasks in one item, and this catalog lists them separately when you can do them on separate days. It joins tasks into one entry when guides share the text, or when the steps depend on each other. The query letter is one entry because three guides set the same task.
 

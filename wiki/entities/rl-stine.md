@@ -15,7 +15,7 @@ tags: [writer, horror, middle-grade, young-adult, series]
 
 Robert Lawrence Stine grew up near Columbus, Ohio, on old radio shows and monster films. He moved to New York to write humor ([[stine-class-guide]], p. 2). Horror came by chance. A publisher needed a YA horror novel, offered him the title *Blind Date*, and he said yes ([[stine-class-guide]], p. 50). He has since written more than 300 books ([[stine-class-guide]], p. 2).
 
-He works in a fixed order. He gets an idea, often from a title (p. 10). He lists the cast on a cheat sheet (p. 40). He writes a detailed outline by hand, and then drafts 2,000 words a day on a laptop (p. 54, all [[stine-class-guide]]).
+He works in a fixed order. He gets an idea, often from a title ([[stine-class-guide]], p. 10). He lists the cast on a cheat sheet ([[stine-class-guide]], p. 40). He writes a detailed outline by hand, and then drafts 2,000 words a day on a laptop ([[stine-class-guide]], p. 54).
 
 The companion files show this at work. His first outline for *I Am Slappy's Evil Twin* keeps the twin hidden until near the end ([[stine-slappy-outline-original]], pp. 9-10). The accepted version puts both dummies on stage in the first garage scene, and makes one of them seem kind ([[stine-slappy-outline-revised]], pp. 2, 4).
 
@@ -27,13 +27,14 @@ The companion files show this at work. His first outline for *I Am Slappy's Evil
 
 ## Best known for teaching
 
-- [[outlining-and-planning]] and [[suspense-and-pacing]].
-- [[writing-for-young-readers]], with a sharp line between unreal and realistic fear.
-- [[endings]] that are happy, and then twist.
+- [[outlining-and-planning]]: a detailed outline before the draft ([[stine-class-guide]], p. 12).
+- [[suspense-and-pacing]]: cliffhangers at the ends of chapters ([[stine-class-guide]], p. 15).
+- [[writing-for-young-readers]], with a sharp line between unreal and realistic fear ([[stine-class-guide]], p. 23).
+- [[endings]] that are happy, and then twist ([[stine-class-guide]], p. 15).
 
 ## Relationships
 
-- [[judy-blume]] — writes for similar ages with nearly opposite methods ([[blume-class-guide]], pp. 14, 23).
+- [[judy-blume]] — writes for similar ages, but starts from character and works scene by scene ([[blume-class-guide]], pp. 14, 23). Her guide also asks for a plot calendar or an outline ([[blume-class-guide]], p. 26).
 - [[amy-tan]] — *The Kitchen God's Wife* is on his list of 50 favorite books ([[stine-class-guide]], p. 61).
 
 ## Appears in

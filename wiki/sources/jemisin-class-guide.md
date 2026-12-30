@@ -17,18 +17,18 @@ tags: [worldbuilding, speculative-fiction, fantasy, science-fiction, character, 
 
 ## Summary
 
-Jemisin studied psychology and worked as a college career counselor before she wrote full-time (pp. 5, 9). Both show in her method. She asks one question again and again: if this changes, what else changes? (p. 5) A planet's weather shapes a culture. The culture decides who holds power. Power shapes the character.
+Jemisin studied psychology and worked as a college career counselor before she wrote full-time (pp. 5, 9). This wiki sees both in her method. She asks one question again and again: if this changes, what else changes? (p. 5) A planet's weather shapes a culture (p. 13). The culture decides which differences between people matter (p. 13). That power shapes the character (p. 21).
 
-The most useful parts are the five-step map (p. 13), Element X (pp. 10-13), the character pyramid (pp. 21-23), and her own work habits (p. 9).
+In this wiki's reading, the most useful parts are the five-step map (p. 13), Element X (pp. 10-13), the character pyramid (pp. 21-23), and her own work habits (p. 9).
 
-**Read with care.** Staff writers wrote much of this guide. Jemisin's own words appear in quotation marks and on p. 9. The four-step editing method (p. 27) appears almost word for word in the [[tan-class-guide]] (p. 14). The same five tips on writing groups (p. 28) appear there, too (p. 27). Treat those parts as general MasterClass advice, not as her personal method.
+**Read with care.** Staff writers wrote much of this guide. Jemisin's own words appear in quotation marks and on p. 9. The four-step editing method (p. 27) appears almost word for word in the [[tan-class-guide]] (p. 14). The same five ways to find a writing group (p. 28) appear there in other words (p. 27). Treat those parts as general MasterClass advice, not as her personal method.
 
 ## Lessons
 
 ### What speculative fiction is (pp. 6-8)
 
-- It changes a law of nature, history, or the universe, and then follows the results (p. 6).
-- Labels matter less than belief. Fantasy can be set in the future, and much science fiction is really fantasy (p. 6).
+- The guide says that it changes a law of nature, history, or the universe, and then follows the results (p. 6).
+- Jemisin says that what the audience believes matters more than the label. Fantasy can be set in the future, and much science fiction is really fantasy (p. 6).
 - The guide describes 20 subgenres, from fairy tales and urban fantasy to grimdark, fantasy of manners, and wuxia (pp. 6-8). Know them, but do not obey them.
 
 ### How she works (p. 9)
@@ -55,7 +55,7 @@ The most useful parts are the five-step map (p. 13), Element X (pp. 10-13), the 
 4. **Mark an X** for your culture. Ask how the place shapes religion, building, and daily life. Research real cultures in similar places, but do not copy one and rename it.
 5. **Choose Element X.**
 
-Next comes acculturation. She uses this word for the point where a culture decides which differences between people matter (p. 13).
+Next comes acculturation. She uses this word for the point where a culture decides whether small differences between people matter (p. 13).
 
 ### Changing a real place (pp. 14-15)
 
@@ -72,9 +72,10 @@ Next comes acculturation. She uses this word for the point where a culture decid
 
 ### How much to reveal (p. 18)
 
-- The iceberg rule says to show only 10 percent. The guide accepts the danger of dumping information, but it rejects the rule as a law.
+- The iceberg rule says to show only 10 percent. The guide accepts the danger of dumping information, and it says that the rule can help you to focus. But it rejects a fixed percentage.
 - Too little information can shut a reader out as surely as too much.
-- To use more of the iceberg, start with one simple story, and move outward from it. The Broken Earth books do this with appendices, interludes, and chapter codas.
+- To use more of the iceberg, start with one simple story, and move outward from it. The Broken Earth books do this with an appendix, interludes, and chapter codas.
+- Restraint can still be right, above all in a long, complex story with a large cast.
 
 ### Character (pp. 21-23)
 
@@ -84,7 +85,7 @@ Next comes acculturation. She uses this word for the point where a culture decid
   - *Inner life:* goals, fears, and weaknesses that only close people know.
 - Question the "rugged individualist", the tough loner who wins by strength. Many readers want to see people like themselves (p. 21).
 - Try the opposite: a hero who wins by thought, feeling, or teamwork (p. 21). Or turn the loner into the sidekick (p. 22).
-- Use reader habits on purpose. In *The Fifth Season*, a child in danger wins sympathy, a young woman's pairing defeats the love-story assumption, and a heavyset mother in her forties survives (p. 22).
+- Use reader habits on purpose. In *The Fifth Season*, a child in danger wins sympathy, a young woman's pairing defeats the love-story assumption, and a heavyset mother in her forties leads a story from which other novels would drop her (p. 22).
 
 ### Hooks (pp. 24-25)
 
@@ -104,6 +105,8 @@ The guide lists seven tips: treat the title as the first hook, start in the midd
 - Watch for gaps in the market as well as trends (p. 32).
 
 ## Exercises
+
+The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 
 - **Subgenre freewrite:** 30 minutes a day for a week in one subgenre, then turn the results into a scene (p. 8).
 - **World map:** the five steps above (p. 13).
@@ -125,10 +128,10 @@ The guide lists seven tips: treat the title as the first hook, start in the midd
 
 ## Distinctive positions
 
-- You do not have to write every day (p. 9). [[walter-mosley]] credits daily writing with bringing new ideas ([[mosley-class-guide]], p. 12).
+- She does not write every day. She skips a day when she is sick, tired, or stressed (p. 9). [[walter-mosley]] credits daily writing with bringing new ideas ([[mosley-class-guide]], p. 12).
 - The iceberg rule is optional (p. 18).
-- Physical geography comes before people (pp. 12-13). Yet her own best-known book began with a person (p. 17). The guide allows both orders.
-- The lone hero is out of style (pp. 21-22). This is a claim about the market as well as about fairness.
+- She normally starts with the planet, and comes to people later (p. 12). Yet *The Fifth Season* began with a person (p. 17). The guide allows both orders.
+- She says that the "rugged individualist" and other old types are out of style, although you can still include one (p. 22). This wiki reads that as a claim about the market as well as about fairness.
 
 ## Concepts
 
@@ -140,7 +143,7 @@ The guide lists seven tips: treat the title as the first hook, start in the midd
 - [[point-of-view]] — a child's view, and the choice between privileged and marginalized viewpoints.
 - [[outlining-and-planning]] — a five-step outline.
 - [[drafting-and-revision]] — the zeroeth draft and four passes.
-- [[writing-routine]] — no daily rule.
+- [[writing-routine]] — no daily rule, and a warning not to copy a routine.
 - [[research]] — she visited volcanoes in Hawaii and studied survivalists (p. 5).
 - [[writing-for-social-change]] — who gets to be a hero.
 - [[suspense-and-pacing]] — new questions replace old ones.

@@ -41,7 +41,7 @@ This page studies the technique. The statements about the war belong to the spea
 | "But you designed that, as best I can tell." (p. 23) | Obama first calls the option a shared process. Woodward repeats his finding calmly. Obama then says that he was more involved than is typical. |
 | "Did Gates get to a point where he said…" (p. 25) | A precise claim gets a precise denial. Then Obama offers a different Gates story himself (pp. 25-26). |
 
-The pattern is clear. Short questions about one act or one sentence get the most.
+In this wiki's reading, questions about one act or one sentence get the most here, and most of them are short.
 
 **Documents as prompts.** Woodward shows a chart, and says that it "almost looks like no exit" (p. 20). Obama answers with dates and reasons. Woodward has also read the Riedel report (p. 12), and he holds the six-page decision memo (p. 25). A document moves the talk from whether something happened to what it meant.
 
@@ -51,7 +51,7 @@ The pattern is clear. Short questions about one act or one sentence get the most
 
 - **The imagined diary entry (p. 6).** Woodward asks for Obama's private reaction to a secret briefing. Obama will not comment, and gives a policy answer. The same prompt works better on page 10, where it is about a decision and not a secret.
 - **Contingency plans (pp. 7-8).** Obama refuses more than once to discuss them. Woodward says that he has the point from Obama's own staff, and then asks a more general question. That gets a general answer.
-- **The loaded comparison (p. 13).** He asks whether Obama was "picking your Eisenhower". Obama spends his answer on rejecting the comparison.
+- **The loaded comparison (p. 13).** He asks twice about "picking your Eisenhower". The first time, Obama talks about fresh eyes. The second time, he spends much of his answer on rejecting the comparison.
 - **The packed question (p. 23).** One turn holds a feeling, a history, four troop numbers, and a conclusion. Obama broadens the subject, and does not say whether he was disappointed.
 - **Dates for their own sake (pp. 13-14).** Obama says that Woodward already has the timeline, and gives "a broad sense of the arc" in its place. Chronology helps memory, but a subject can tire of confirming it.
 
@@ -61,16 +61,18 @@ The class guide says that students discuss "sitting quietly through awkward mome
 
 You can also see the reverse. Woodward starts "His theory…", gives way, and Obama names what he thinks was most important in the review (p. 11). Yielding the floor paid.
 
-Time runs short. Gibbs gives a ten-minute warning (p. 20). Woodward asks the central question, why 30,000 troops, only near the end (p. 26). He says that he has 30 questions left (p. 26). He then asks two more "last" questions (pp. 27-28), and closes by noting the unanswered ones (p. 29). His own guide advises against a time limit. With a president he had to work inside one.
+Time runs short. Gibbs gives a ten-minute warning (p. 20). Woodward asks why Obama chose 30,000 troops only near the end (p. 26). This wiki sees that as the central question. He jokes that he has 30 questions left (p. 26). He then asks two more "last" questions (pp. 27-28), and closes by noting the unanswered ones (p. 29). With a president he had to work inside a time limit. His own guide advises against one ([[woodward-class-guide]], p. 32).
 
 ## What a writer can copy
+
+These are this wiki's suggestions, drawn from the transcript.
 
 1. Ask for the exact words that each person said. You get a scene and not a summary.
 2. Follow a long answer with two or three words.
 3. State your finding and let the person correct it. If the answer is vague, say it once more.
 4. Bring the document, and ask what it meant.
-5. Put your most important question in the first half when the clock is fixed.
-6. Remove metaphors from your questions. The person will answer the metaphor.
+5. Put your most important question in the first half when the clock is fixed, but not first. Woodward says that he would not start with the big question ([[woodward-class-guide]], p. 30).
+6. Remove loaded comparisons from your questions. The person may answer the comparison.
 
 ## Concepts
 

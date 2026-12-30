@@ -19,7 +19,7 @@ tags: [television, story-bible, season-planning, theme, grey-s-anatomy]
 
 The bible answers a different question from the pitch. The pitch asks a buyer to want the show. The bible shows that the show can run, week after week, and where each person will be at the end of the season.
 
-**It is not simply the step before the pilot.** Its episodes start at 101, and they continue from the pilot's events. Meredith and Derek have already slept together (p. 8). In the first bible episode, she decides not to cross that line again (p. 6). With the pilot, the twelve episodes make the "first 13" that the bible mentions (p. 3). My reading is that Rhimes wrote it after the pilot story existed. The file has no date to confirm this.
+**It is not simply the step before the pilot.** Its episodes start at 101, and they continue from the pilot's events. Meredith and Derek have already slept together (p. 8). In the first bible episode, she decides not to cross that line again (p. 6). With the pilot, the twelve episodes make the "first 13" that the bible mentions (p. 3). This wiki's reading is that Rhimes wrote it after the pilot story existed. The file has no date to confirm this.
 
 ## How the bible is built
 
@@ -30,11 +30,11 @@ The bible answers a different question from the pitch. The pitch asks a buyer to
   2. A funny line of dialogue that proves the voice.
   3. A theme in one word or phrase.
   4. A draft of Meredith's voice-over on that theme.
-  5. Three to six short story paragraphs, each a version of the theme.
+  5. Three to six short story paragraphs, most of them a version of the theme.
 
 ## What a writer can copy
 
-**Use the theme as a sorting tool.** Episode 101 is about boundaries. Two surgeons fight for territory. Two interns fight for a patient. Roommates invade Meredith's home. Derek tests a line that she drew (p. 6). The four stories do not need to share a plot, because they share a question. Other themes include competition (p. 7), intimacy (p. 8), risk (p. 15), loss (p. 16), and karma (p. 19).
+**Use the theme as a sorting tool.** Episode 101 is about boundaries. Two surgeons fight for territory. Two interns fight for a patient. Roommates invade Meredith's home. Derek tests a line that she drew (p. 6). In this wiki's reading, the four stories do not need to share a plot, because they share a question. Other themes include competition (p. 7), intimacy (p. 8), risk (p. 15), loss (p. 16), and karma (p. 19).
 
 **Make episode two the pilot again.** The guide teaches this rule ([[rhimes-class-guide]], p. 42). Episode 101 applies it: rivalry between Meredith and Cristina, a patient in danger, Derek's pull, and the two women on the same side at the end (p. 6).
 
@@ -51,22 +51,22 @@ The bible answers a different question from the pitch. The pitch asks a buyer to
 
 ## What changed from the pitch
 
-| Element | Pitch | Bible |
+| Element | Pitch | Bible (this source) |
 |---|---|---|
-| Title and city | *Surgeons*; Boston, Philadelphia, or New York (pp. 1-2) | *Grey's Anatomy*; Seattle Grace (p. 1) |
-| The leads' rank | Residents (p. 1) | Interns (p. 1) |
-| Derek | An ex-wife he hates, and a teenage daughter (p. 5) | An estranged wife who arrives as a shock; no daughter (pp. 2, 4) |
-| Burke | A trapped husband who makes mistakes (p. 5) | A gifted, private surgeon with no family ties shown (pp. 4-5) |
-| Cristina's love story | A dying patient (p. 4) | Burke (p. 3) |
-| The pregnancy | Izzie (p. 9) | Cristina (p. 3) |
-| George's unlikely partner | Deborah, the chief resident (p. 6) | Izzie (p. 3) |
-| Meredith's mother | Helen (p. 6) | Ellis, who also had an affair with Richard (p. 2) |
+| Title and city | *Surgeons*; Boston, Philadelphia, or New York ([[rhimes-greys-anatomy-pitch]], pp. 1-2) | *Grey's Anatomy*; Seattle Grace (p. 1) |
+| The leads' rank | Residents ([[rhimes-greys-anatomy-pitch]], p. 1) | Interns (p. 1) |
+| Derek | An ex-wife he hates, and a teenage daughter ([[rhimes-greys-anatomy-pitch]], p. 5) | An estranged wife who arrives as a shock; no daughter (pp. 2, 4) |
+| Burke | A trapped husband who makes mistakes ([[rhimes-greys-anatomy-pitch]], p. 5) | A gifted, private surgeon with no family ties shown (pp. 4-5) |
+| Cristina's love story | A dying patient ([[rhimes-greys-anatomy-pitch]], p. 4) | Burke (p. 3) |
+| The pregnancy | Izzie ([[rhimes-greys-anatomy-pitch]], p. 9) | Cristina (p. 3) |
+| George's unlikely partner | Deborah, the chief resident ([[rhimes-greys-anatomy-pitch]], p. 6) | Izzie (p. 3) |
+| Meredith's mother | Helen ([[rhimes-greys-anatomy-pitch]], p. 6) | Ellis, who also had an affair with Richard (p. 2) |
 
-The pattern is useful. **The changes connect people who were separate.** In the pitch, several personal stories depend on outsiders: a dying patient, an ex-wife, a daughter. In the bible, most of the pressure comes from inside the core cast. One event then hurts several characters at once.
+This wiki sees a useful pattern. **The changes connect people who were separate.** In the pitch, several personal stories depend on outsiders: a dying patient, an ex-wife, a daughter. In the bible, most of the pressure comes from inside the core cast. One event then hurts several characters at once.
 
 Some things did not change: Meredith's voice, her mother's Alzheimer's, George's promise as a doctor, the friendship of rivals, and surgeries that carry the theme.
 
-**Good material moves.** The pitch put the public review of George's mistake in the pilot (p. 8). The bible gives it to episode 104, with Burke in Richard's place (p. 9).
+**Good material moves.** The bible puts the public review of George's mistake in episode 104, with Burke as the surgeon who takes the blame (p. 9). The pitch had it in the first episode, with Richard ([[rhimes-greys-anatomy-pitch]], p. 8).
 
 ## Concepts
 

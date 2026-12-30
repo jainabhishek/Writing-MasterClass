@@ -54,3 +54,14 @@ Append-only. Newest at the bottom.
 - tools/check_citations.py: no wrong page numbers. One quote is not in any capture: the title of a poem that gorman-class-guide prints only as an image (p. 12).
 - 24 random claims from concept pages compared by hand with their cited pages: all supported
 - error in the sources: the "magic lantern" remark is credited to Gladwell in one guide and to Woodward in another
+
+## [2026-12-29] schema | Rules about speakers, exceptions, and copies
+- CLAUDE.md: added "Name the real speaker", "Add nothing", the assumption about chapter quotes with no name, the writer's own exception, the limit of 12 copied words, and the `(p. N, image)` mark
+- sources.tsv: a fourth column says how each capture is made
+- tools: rewrote check_citations and extract_pdfs; added shared_text and test_tools; pdf2txt now retries OCR and stops if it fails
+
+## [2026-12-29] lint | Review of the whole wiki, round 1
+- an independent reviewer compared about 900 claims and found eight blockers: staff text and outsiders' ideas credited to the writer, added causes, missing exceptions, and tools that missed what they said they caught
+- every page was then compared with its sources again, for the same kinds of mistake
+- several disagreements were not real, and are gone or corrected
+- all 37 captures made by the script match a new extraction word for word

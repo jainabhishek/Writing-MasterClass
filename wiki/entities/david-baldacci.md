@@ -15,7 +15,7 @@ tags: [novelist, thriller, mystery, series, revision]
 
 When the workbook was made, Baldacci had published 38 adult novels and 7 children's books, with more than 130 million copies sold ([[baldacci-class-workbook]], p. 2). He calls himself a mystery and thriller writer, not only a thriller writer ([[baldacci-class-workbook]], p. 2). Most of his novels belong to a series, such as Camel Club, John Puller, Will Robie, and Amos Decker ([[baldacci-class-workbook]], pp. 4-5).
 
-For years he wrote at night, seven days a week, while he practiced law and raised a family ([[baldacci-class-workbook]], p. 63). That history makes him a useful model for a writer with a job.
+For years he wrote at night, seven days a week, while he practiced law and raised a family ([[baldacci-class-workbook]], p. 63). The workbook offers his experience as help for writers who have other duties ([[baldacci-class-workbook]], p. 63).
 
 ## How he works
 
@@ -46,5 +46,5 @@ See [[suspense-and-pacing]], [[outlining-and-planning]], [[drafting-and-revision
 
 ## Contradictions / open questions
 
-- He says that a writer can work anywhere ([[baldacci-class-workbook]], p. 63). Brown asks for a private place without distractions ([[brown-class-guide]], p. 80).
-- The workbook accepts an outline with no known ending ([[baldacci-class-workbook]], p. 29). It also recommends a sketch of the ending before you reach it ([[baldacci-class-workbook]], p. 97).
+- He says that a writer in the zone can work anywhere ([[baldacci-class-workbook]], p. 63). Brown's guide asks for privacy and no distractions, but not for an ideal room ([[brown-class-guide]], p. 80).
+- The workbook lets you outline before you know the ending, but it asks for some general thoughts about it ([[baldacci-class-workbook]], p. 29). Later it recommends a sketch of the last chapter, which can shape the middle ([[baldacci-class-workbook]], p. 97). This wiki reads the two as stages, not as a contradiction.

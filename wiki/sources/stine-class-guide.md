@@ -19,7 +19,7 @@ tags: [horror, middle-grade, young-adult, outlining, cliffhangers, plot-twists, 
 
 Stine has written more than 300 books for readers aged 7 to 15, among them the Goosebumps and Fear Street series (p. 2). The guide calls him "Bob". It is organized around one class project: an idea, an outline, a character cheat sheet, a first draft, and at least one revision (p. 3).
 
-His method has three parts. Plan so fully that the drafting is fun. Keep the reader close to one frightened character. End almost every chapter on a question. He treats writing as entertainment and as a job, and he says that none of his books came "from his heart" (p. 6).
+This wiki sorts his method into three parts. Plan so fully that the drafting is fun. Keep the reader close to one frightened character. End most chapters on a cliffhanger. He treats writing as entertainment and as a job, and he says that none of his books came "from his heart" (p. 6).
 
 ## Lessons
 
@@ -37,7 +37,7 @@ His method has three parts. Plan so fully that the drafting is fun. Keep the rea
 ### From idea to outline (pp. 12-14)
 
 - Expand the idea with questions. Who is the villain? What is the main conflict? How do the characters get back to safety? (p. 12)
-- Outline in detail before you draft. He disliked outlining too, but now he cannot work without it. The outline does the hardest work early, so the drafting is relaxed (p. 12).
+- Outline in detail before you draft. He does not like outlining either, but now he cannot work without it. The outline does the hardest work early, so the drafting is relaxed (p. 12).
 - For young readers, use short chapters, easy words, humor, speed, and cliffhangers (p. 12).
 - The basic adventure plot: a group of kids is in danger, they need to reach safety, and someone or something blocks them. They win with their wits (p. 12).
 
@@ -71,7 +71,7 @@ His method has three parts. Plan so fully that the drafting is fun. Keep the rea
 
 ### Point of view (pp. 28-29)
 
-- Closeness makes fear. Tell the story from inside the main character, usually in first person (p. 28).
+- Closeness makes fear. Tell the story from inside the main character. First person helps, because it gives thoughts and feelings directly (p. 28).
 - Balance thought, observation, and action. Too much thinking slows the book (p. 28).
 - Switching between first and third person can work, but it may confuse young readers (p. 28).
 
@@ -92,7 +92,7 @@ His method has three parts. Plan so fully that the drafting is fun. Keep the rea
 
 - Dialogue is about two-thirds of his books. Each conversation must reveal something about a character or the plot, or the reader skips it (p. 35).
 - Let kids speak in fragments. Avoid slang and dated references (p. 35).
-- To find a style, write and see what comes, or imitate a writer whom you admire. He spent a summer copying the humorist Max Shulman (p. 35).
+- To find a style, write and see what comes, or imitate a writer whom you admire. He spent a summer writing a novel in the style of the humorist Max Shulman (p. 35).
 
 ### Humor (p. 37)
 
@@ -114,7 +114,7 @@ His method has three parts. Plan so fully that the drafting is fun. Keep the rea
 - He writes in order. An outline also lets you write scenes in any order (p. 42).
 - When you add a twist or a character late, go back and prepare for it early (p. 42).
 - Reread for scenes that drag, names that change, continuity errors, and typos. Make scary scenes slower and more physical (p. 44).
-- Take edits well. He thinks that writers who refuse editing get worse (p. 44).
+- Take edits well. He knows some writers who refuse to be edited, and he thinks that their work has suffered (p. 44).
 
 ### Series and career (pp. 46-55)
 
@@ -124,7 +124,7 @@ His method has three parts. Plan so fully that the drafting is fun. Keep the rea
 - Write something that fits an existing shelf (p. 50).
 - Say yes. An editor offered him the title *Blind Date* over lunch, he had only written comedy, and the book began his horror career (p. 50).
 - Promote through school visits, book fairs, and social media, but mix in jokes and news (p. 52).
-- Prepare well, and you avoid writer's block. Move to another scene if you are stuck (p. 54).
+- Prepare well, and writer's block is harder to get. Move to another scene if you are stuck (p. 54).
 - He writes 2,000 words a day. A Goosebumps book has about 23,000. Stop at your target even in mid-scene, because restarting is then easy (p. 54).
 - He writes outlines by hand on a yellow pad, to slow himself down, and drafts on a laptop (p. 54).
 
@@ -158,7 +158,7 @@ His method has three parts. Plan so fully that the drafting is fun. Keep the rea
 - Write a career profile and a query letter (p. 51). Attend a book fair, build a website, and write a 140-character story (p. 53).
 - Copy outline pages in the other medium, hand or computer. Set a realistic daily goal (p. 55).
 - Pick one of his 20 premises. In 30 minutes, write a title, synopsis, hero, villain, and twist (pp. 56-57).
-- Page 58 collects the short exercises and adds two: list funny horror titles, and turn any object into a monster.
+- Page 58 collects the short exercises and adds a few, such as a list of funny horror titles and an object that becomes a monster.
 
 ## Examples worth studying
 
@@ -174,11 +174,11 @@ The guide describes these passages but does not print them.
 
 ## Distinctive positions
 
-- Writing need not come from deep inside you (p. 6). Compare [[judy-blume]], who says that the best stories come from there ([[blume-class-guide]], p. 5).
-- A detailed outline is necessary (p. 12). Blume writes scene by scene to find out what happens ([[blume-class-guide]], p. 23).
-- Thin characters are a deliberate choice in middle grade (p. 38). Blume puts characters above everything ([[blume-class-guide]], p. 14).
+- Writing need not come from deep inside you (p. 6). Compare [[judy-blume]], who tells you to dig deep inside yourself and write what is there ([[blume-class-guide]], p. 34).
+- A detailed outline is necessary (p. 12). Blume writes scene by scene to find out what happens ([[blume-class-guide]], p. 23). Her guide still asks for a plot calendar or an outline, and she used a calendar for *Blubber* ([[blume-class-guide]], p. 26).
+- Thin characters are a deliberate choice in middle grade (p. 38), but not in young adult books (p. 40). Blume puts characters above everything ([[blume-class-guide]], p. 14).
 - Fake scares at chapter ends are fair, even if some writers call them cheap (p. 15).
-- Never write a book that needs its own category (p. 50). Blume dislikes categories ([[blume-class-guide]], p. 34).
+- Never write a book that needs its own category (p. 50). Blume hates categories, but she still tells you to be aware of your audience ([[blume-class-guide]], p. 34).
 - He ends by saying that all of this is what works for him, and that you must find your own way (p. 54).
 
 ## Concepts

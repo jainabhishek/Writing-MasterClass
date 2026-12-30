@@ -19,7 +19,7 @@ tags: [outline, thriller, chapter-planning, scene-beats, suspense, plot-twists, 
 
 The first premise is a man who wakes in a room with murdered people. Baldacci crosses it out on the same page. He replaces it with Will Robie, a government hitman who is losing interest and perhaps control, and a girl of 14 on a bus that explodes (p. 1). The notes then follow Robie, the girl Julie, and the FBI agent Vance to an attack at the White House.
 
-This is evidence of what he did, not advice. The notes are a plan, so the published novel may differ. The raw file is an LLM transcription of handwriting, and it marks doubtful words. Page 7 is a second scan of page 6. Most items carry a check mark, and some carry an X. I read these as "used" and "dropped", but he never explains them.
+This is evidence of what he did, not advice. The notes are a plan, so the published novel may differ. The raw file is an LLM transcription of handwriting, and it marks doubtful words. Page 7 is a second scan of page 6. Most items carry a check mark, and some carry an X. This wiki reads these as "used" and "dropped", but he never explains them.
 
 ## How the plan moves
 
@@ -32,7 +32,7 @@ This is evidence of what he did, not advice. The notes are a plan, so the publis
 | undated | 23-28 | Bullets for chapters 57 to 76 |
 | 12-5-11 | 29-30 | Chapters 81 to 83 |
 | 12/8/11 | 31-34 | "Remaining plot points" |
-| undated | 35-39 | A 30-step ending, extra points, and an edit list |
+| undated | 35-39 | A 29-step ending, extra points, and an edit list |
 
 The pattern is short-range. He plans a run of chapters, stops to solve a story problem, and then plans the next run. The class workbook describes "mini outlines" that he makes while he writes ([[baldacci-class-workbook]], p. 24). These pages look like them, but the source does not label them.
 
@@ -42,7 +42,7 @@ The pattern is short-range. He plans a run of chapters, stops to solve a story p
 
 The new idea has a person with a problem, not only a puzzle. Robie is the best, and he is slipping (p. 1). Eight numbered notes then mix events with questions: where are the girl's parents, who wants her dead, what will his employer do (p. 2)?
 
-He also asks a structural question. Does he need another normal hit before Robie fails to shoot? The margin says yes, maybe two (p. 2). The reader must see the rule before the exception.
+He also asks a structural question. Does he need another normal hit before Robie fails to shoot? The margin says yes, maybe two (p. 2). In this wiki's reading, the reader must see the rule before the exception.
 
 ### Break a set piece into beats
 
@@ -63,7 +63,7 @@ For the escape he sketches the building in red, with the alley, the front, the s
 
 ### Write chapters as short bullets
 
-A chapter entry is a list of small steps, often under ten. Chapter 37 has eight, and ends on a line of dialogue: "You can trust me." (p. 15). Chapter 53 is almost all questions: who, why, enemies (p. 19). Some headings stay empty, such as chapter 24 (p. 9). Numbers change too: 48 becomes 51 (p. 18), and one block moves below chapter 71 with an arrow (p. 26).
+A chapter entry is a list of small steps, often under ten. Chapter 37 has eight, and ends on a line of dialogue: "You can trust me." (p. 15). Chapter 53 gives two events and then only questions: who, why, enemies (p. 19). Some headings stay empty, such as chapter 24 (p. 9). Numbers change too: 48 becomes 51 (p. 18), and one block moves below chapter 71 with an arrow (p. 26).
 
 **Copy this:** plan only the next few chapters. Use a bullet for each step, and leave blanks where you do not know.
 
@@ -90,17 +90,17 @@ He also tests the villain. Could Robie simply find the photo at the family's hou
 
 "Remaining plot points" states each need as a task: Robie has to discover, deduce, stop, figure out (pp. 31-32). Under one task, a), b), and c) are blank (p. 32). He knows that Robie must identify the assassin, but not how.
 
-The next list turns the tasks into 30 steps (pp. 35-36). One small event does the work. Robie loses sight of Lambert for a few seconds, and she has changed her top. That makes him think again about the prince and the "fat pack" (p. 35). A four-line list, which includes "Access to weapons" and "Willing to die" (p. 37), closely matches a phrase that Robie recalls at the climax (p. 35).
+The next list turns the tasks into 29 steps (pp. 35-36). The numbers run to 30, but there is no 23. One small event does the work. Robie loses sight of Lambert for a few seconds, and she has changed her top. That makes him think again about the prince and the "fat pack" (p. 35). A four-line list, which includes "Access to weapons" and "Willing to die" (p. 37), closely matches a phrase that Robie recalls at the climax (p. 35).
 
 He also cuts. A subplot about compromising photos is crossed out (p. 33).
 
 ### Edit for debts and meaning
 
-The edit list pays debts: explain an attack, say what happened to Gabe Siegel, account for a character's money (p. 39). Its fifth item answers the title. As I read it, Robie is not innocent, but he can protect those who are, "however few they may be" (p. 39). The theme gets its plainest statement at the end of the process.
+The edit list pays debts: explain an attack, say what happened to Gabe Siegel, account for a character's money (p. 39). Its fifth item answers the title. In this wiki's reading, Robie is not innocent, but he can protect those who are, "however few they may be" (p. 39). The theme gets its plainest statement at the end of the process.
 
 ## Exercises
 
-The source sets no exercises. These are mine, drawn from the method.
+The source sets no exercises. This wiki made these from the method.
 
 1. Write a set piece as 12 beats. Put a warning detail before the hard choice (from p. 4).
 2. Sketch the place. Mark each exit, and note what each side expects (from p. 5).
@@ -117,7 +117,7 @@ The source sets no exercises. These are mine, drawn from the method.
 
 - [[outlining-and-planning]] — rolling, short-range chapter plans.
 - [[scene-construction]] — a set piece in 12 beats, and chapters as bullets.
-- [[plot-and-structure]] — two plots joined on purpose, after 28 planned chapters.
+- [[plot-and-structure]] — two plots joined on purpose, after the bullets for chapter 28.
 - [[suspense-and-pacing]] — the normal hits that set up the failed one, and subtle clues.
 - [[endings]] — an ending built from what the hero must learn.
 - [[character-development]] — a skilled killer who starts to slip.

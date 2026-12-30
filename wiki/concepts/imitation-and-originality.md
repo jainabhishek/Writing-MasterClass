@@ -17,9 +17,9 @@ This page reports writers' views. It is not legal advice.
 **Nobody writes alone.**
 - Billy Collins says, "Your voice is in the voices of other poets" ([[collins-class-workbook]], p. 15).
 - Joy Harjo says that no poem exists alone. She speaks of poetry ancestors ([[harjo-class-guide]], p. 10).
-- Margaret Atwood describes literature as a long conversation ([[atwood-class-guide]], p. 11).
+- Margaret Atwood's guide describes literature as a long conversation ([[atwood-class-guide]], p. 11).
 - R. L. Stine calls himself "a big borrower" ([[stine-class-guide]], p. 48).
-- Malcolm Gladwell sees art as pieces from many places that make something new ([[gladwell-class-guide]], p. 34).
+- Malcolm Gladwell's guide sees art as a new thing that the artist builds from borrowed parts ([[gladwell-class-guide]], p. 34).
 
 **Old stories can be told again.** Stine turned *A Christmas Carol* into a story about a 12-year-old bully ([[stine-class-guide]], p. 48). Atwood built *The Robber Bride* from a Grimm tale ([[atwood-class-guide]], p. 36). Salman Rushdie retold the myth of Orpheus ([[rushdie-class-guide]], p. 5).
 
@@ -27,11 +27,11 @@ This page reports writers' views. It is not legal advice.
 
 ## Methods to try
 
-- **Follow the path (Collins).** Read one poem many times. Note how it moves from stage to stage. Write a new poem that moves in the same way ([[collins-class-workbook]], p. 15).
-- **Copy, then change (Dan Brown).** Copy out a paragraph that you admire. Then write your own paragraph in that tone, with your own people and problem ([[brown-class-guide]], p. 74).
+- **Follow the path (Collins's workbook).** Read one poem many times. Note how it moves from stage to stage. Write a new poem that moves in the same way ([[collins-class-workbook]], p. 15).
+- **Copy, then change (Dan Brown's guide).** Copy out a paragraph that you admire. Then write your own paragraph in that tone, with your own people and problem ([[brown-class-guide]], p. 74).
 - **Borrow three things (Stine).** For each major influence, list three qualities to try ([[stine-class-guide]], p. 49).
 - **Take a form from elsewhere (Joyce Carol Oates).** She used music as a model for "Heat". Another story copies the contributor notes in a magazine ([[oates-class-workbook]], p. 23).
-- **Know the original (Atwood).** Learn the source well before you retell it ([[atwood-class-guide]], p. 11).
+- **Know the original (Atwood's guide).** Learn the source well before you retell it ([[atwood-class-guide]], p. 11).
 - **Do not copy a culture and change its name (N. K. Jemisin).** Study several real societies in similar conditions, and then build your own ([[jemisin-class-guide]], p. 13).
 
 ## Where the writers disagree
@@ -39,9 +39,9 @@ This page reports writers' views. It is not legal advice.
 ### Is imitation good practice?
 
 - **Yes.** Stine spent a summer writing in the manner of a favorite humorist ([[stine-class-guide]], p. 35). Judy Blume ([[blume-class-guide]], p. 17) and Atwood ([[atwood-class-guide]], p. 48) both set imitation as an exercise.
-- **Be careful.** Amy Tan's guide says that it is always better to develop your own style than to imitate your favorites ([[tan-class-guide]], p. 24). The guide does not mark this line as Tan's own words. It also recommends close study of other writers.
+- **Be careful.** Amy Tan's guide says that your own style is always a better goal than a copy of your favorites ([[tan-class-guide]], p. 24). The guide does not mark this line as Tan's own words. It also recommends close study of other writers.
 
-The gap is small. One side speaks about practice, and the other speaks about finished work.
+*This wiki's reading:* the gap is small. One side speaks about practice, and the other speaks about finished work.
 
 **When each suits you (the wiki's suggestion).** Imitate in the notebook for a short time, and change models often. Stop when you can name what you learned.
 
@@ -49,7 +49,7 @@ The gap is small. One side speaks about practice, and the other speaks about fin
 
 The best case here is Gladwell's article "Something Borrowed". The playwright Bryony Lavery used material from his profile of the psychiatrist Dorothy Lewis in her play *Frozen*. The article reports about 675 words in twelve near-identical passages ([[gladwell-class-guide]], p. 55).
 
-- **Gladwell's first view.** He wrote to Lavery that borrowing without approval "is theft" ([[gladwell-class-guide]], p. 56).
+- **Gladwell's first view.** He wrote to Lavery that borrowing without approval "is theft". He added that he would have been glad to give permission ([[gladwell-class-guide]], p. 56).
 - **Gladwell's later view.** He asks whether the borrower made something new. "Old words in the service of a new idea aren't the problem" ([[gladwell-class-guide]], p. 60).
 - **Lewis's view.** She felt robbed of her own life, not only of words ([[gladwell-class-guide]], p. 55).
 - **Lavery's view.** She had credited another source. She thought that Gladwell's material was news, and so she did not credit it ([[gladwell-class-guide]], p. 59).

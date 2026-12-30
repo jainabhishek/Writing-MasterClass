@@ -14,49 +14,49 @@ Two writers speak at length here: [[judy-blume]], who writes realistic novels, a
 
 ## What the writers agree on
 
-- **Go back to your own childhood.** Blume draws on her memory of being a child ([[blume-class-guide]], p. 9). Stine goes back to what scared him ([[stine-class-guide]], p. 31).
-- **Hook them at once.** Blume says that adults may give a book 100 pages, but children will not ([[blume-class-guide]], p. 9). Stine uses short, fast chapters that end on cliffhangers ([[stine-class-guide]], p. 12).
-- **Do not teach a lesson.** Blume does not plan themes; readers find their own meaning ([[blume-class-guide]], p. 9). Stine says that a children's book may exist only to entertain ([[stine-class-guide]], p. 21).
-- **Listen to real children.** Both send you out to hear how they talk ([[blume-class-guide]], p. 7; [[stine-class-guide]], p. 21).
+- **Go back to your own childhood.** Blume draws on her memory of being a child ([[blume-class-guide]], p. 9). Stine goes back to what scared him ([[stine-class-guide]], p. 7).
+- **Hook them at once.** Blume's guide says that adults may give a book 100 pages, but children will not ([[blume-class-guide]], p. 9). Stine uses short, fast chapters that end on cliffhangers ([[stine-class-guide]], p. 12).
+- **Do not teach a lesson.** Blume stays away from themes, and her guide leaves the meaning to readers ([[blume-class-guide]], p. 9). Stine's guide says that a children's book may exist only to entertain ([[stine-class-guide]], p. 21).
+- **Listen to real children.** Blume listened to her daughter and her daughter's classmates for *Blubber* ([[blume-class-guide]], p. 7). Stine's guide sends you out to hear how children talk ([[stine-class-guide]], pp. 7, 36).
 - **Keep slang out.** It dates the book ([[blume-class-guide]], p. 18; [[stine-class-guide]], p. 35).
 
 ## Methods to try
 
 **Blume: begin on the day that is different.** Open when something changes in the child's life ([[blume-class-guide]], p. 23).
 
-**Blume: test difficult material.** Keep it if it shows character or moves the story. Leave the censor outside your room while you write ([[blume-class-guide]], p. 36).
+**Blume: test difficult material.** Keep it if it shows character or moves the story, or if you truly want to explore it. Leave the censor outside your room while you write ([[blume-class-guide]], p. 36).
 
 **Stine: set the level of fear**
 
 1. For MG, make the danger clearly unreal. Nobody dies, and there are no guns ([[stine-class-guide]], p. 23).
-2. Use words that a fifth-grade reader knows (p. 23).
-3. For YA, make the world feel real (p. 23). Decide your limits on language, violence, and sex before you start (p. 24).
-4. Make the hero a little older than the reader (p. 21).
+2. Use words that a fifth-grade reader knows ([[stine-class-guide]], p. 23).
+3. For YA, make the world feel real ([[stine-class-guide]], p. 23). Decide your limits on language, violence, and sex before you start (p. 24).
+4. Make the hero a little older than the reader ([[stine-class-guide]], p. 21).
 
 **Stine: remove the easy help**
 
 1. Take away the parents, or make them refuse to believe ([[stine-class-guide]], p. 38).
-2. Take away the phones (p. 17).
-3. Let the children win by their own wits (p. 12).
-4. Give a happy ending, and then one small last twist (p. 15).
+2. Take away the phones ([[stine-class-guide]], p. 17).
+3. Let the children win by their own wits ([[stine-class-guide]], p. 12).
+4. Give a happy ending, and then one small last twist ([[stine-class-guide]], p. 15).
 
 ## Where the writers disagree
 
 The "When each suits you" lines are this wiki's own suggestions.
 
-**Real life, or a safe fantasy?** Blume says that children want to deal with reality ([[blume-class-guide]], p. 9). Stine keeps real terrors mostly out of MG horror, so that the reader knows it is a fantasy ([[stine-class-guide]], p. 23).
+**Real life, or a safe fantasy?** Blume's guide says that children want to deal with reality ([[blume-class-guide]], p. 9). Stine keeps real terrors mostly out of MG horror, so that the reader knows it is a fantasy ([[stine-class-guide]], p. 23).
 *When each suits you:* the two serve different promises. If the book promises truth, do not soften it. If it promises a ride, keep the exit in sight.
 
 **How deep is the hero?** Blume puts nothing above character ([[blume-class-guide]], p. 14). Stine keeps MG heroes light on purpose, so that readers can step into them ([[stine-class-guide]], p. 38). He wants more depth in YA (p. 40), so the gap is about MG.
 *When each suits you:* go light when the event is the attraction. Go deep when the child's change is the story.
 
-**Does it come from the heart?** Blume says that the best stories come from deep inside ([[blume-class-guide]], p. 5). Stine says that none of his 300 or so books came from his heart ([[stine-class-guide]], p. 6).
+**Does it come from the heart?** Blume's guide says that the best stories come from what moves you deep inside ([[blume-class-guide]], p. 5). She says, "Always dig deep inside yourself" (p. 34). Stine says that none of his 300 or so books came from his heart ([[stine-class-guide]], p. 6).
 *When each suits you:* start from feeling if you have a story that will not leave you alone. Start from a title or a scare if you want to write often.
 
-**Do age categories help?** Blume dislikes them, although she tells you to know your audience ([[blume-class-guide]], p. 34). Stine builds his rules on them ([[stine-class-guide]], pp. 21-26).
+**Do age categories help?** Blume dislikes them, although her guide tells you to know your audience ([[blume-class-guide]], p. 34). Stine builds his rules on them ([[stine-class-guide]], pp. 21-26).
 *When each suits you:* ignore the category in a first realistic draft. Decide it early in genre fiction, because it sets the limits.
 
-**How should it end?** Stine wants it happy ([[stine-class-guide]], p. 15). Blume prefers an open ending with hope in it ([[blume-class-guide]], p. 26).
+**How should it end?** Stine wants it happy ([[stine-class-guide]], p. 15). Blume's own endings are open, with hope in them ([[blume-class-guide]], p. 26).
 *When each suits you:* close the danger in a scary book. In a realistic one, leave the child able to go on.
 
 ## Seen in the drafts
@@ -92,4 +92,4 @@ Stine's two outlines for *I Am Slappy's Evil Twin* show the MG limits at work. T
 - [[suspense-and-pacing]] — cliffhangers and false scares.
 - [[villains-and-monsters]] — monsters that children like.
 - [[outlining-and-planning]] — Stine plans everything; Blume finds the story as she goes.
-- [[titles]] — Stine starts there.
+- [[titles]] — Stine often starts there.

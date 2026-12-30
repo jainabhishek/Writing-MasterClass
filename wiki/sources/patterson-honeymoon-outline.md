@@ -19,11 +19,11 @@ tags: [outline, thriller, suspense, chapter-endings, plot-twists, planting, co-w
 
 Nora Sinclair, an interior decorator, kills rich lovers and takes their hidden money. An insurance man named Craig Reynolds investigates her. He is really FBI agent John O'Hara, and he falls for her. Each page footer carries the date July 7, 2002.
 
-Patterson's guide tells students to keep this outline beside them ([[patterson-class-guide]], p. 18). This page treats it as evidence of what he and Roughan did.
+Patterson's guide tells students to review this outline and to refer to it throughout the class ([[patterson-class-guide]], p. 18). This page treats it as evidence of what he and Roughan did.
 
 ## The shape
 
-The figures are my count of the capture.
+This wiki counted the figures from the capture.
 
 | Part | Chapters | Pages | What it does |
 |---|---|---|---|
@@ -34,7 +34,7 @@ The figures are my count of the capture.
 
 - The entries total about 7,400 words. The average is 88 words, and the median is 83.
 - The longest entry has 187 words: the bath and the childhood memory (ch. 6, p. 4). The shortest has 19: a phone call (ch. 59, p. 20).
-- The entries shrink near the climax. Chapters 69 to 73 at the cabin average about 45 words (p. 23). Short entries promise short chapters and speed.
+- The entries shrink while the danger builds. Chapters 69 to 73 at the cabin average about 45 words (p. 23). The gunfight that follows returns to 71 to 99 words an entry (ch. 74-76, p. 24). This wiki reads the short entries as a plan for short, fast chapters.
 
 ## What one entry holds
 
@@ -42,7 +42,7 @@ Most entries give a place, one action, one or two lines of speech, and a closing
 
 - **Speech appears where the line does a job.** Craig tells Nora that she is the only beneficiary (ch. 22, p. 9). Setting gets a few words.
 - **The writers note what the reader should feel.** "We like them" (p. 2). Nora's care for her mother helps the reader to understand her (p. 9). Late on, the reader half wants her to escape, and the outline asks where to go with that (p. 23).
-- **The outline hides its own twists.** It calls him Craig Reynolds until chapter 44 (pp. 15-16). It lets us think that Mrs. O'Hara is his wife until chapter 78 (p. 25), and names Susan only as his boss until chapter 81 (p. 26). It reads as a rehearsal of the reader's experience, not as a private plan.
+- **The outline hides its own twists.** It calls him Craig Reynolds until chapter 44 (pp. 15-16). It lets us think that Mrs. O'Hara is his wife until chapter 78 (p. 25), and names Susan only as his boss until chapter 81 (p. 26). This wiki reads the outline as a rehearsal of the reader's experience, not as a private plan.
 
 ## How the chapters end
 
@@ -60,7 +60,7 @@ One event is often split over several chapters. The first murder and its cover-u
 ## Planting and repetition
 
 - **The blue box.** Nora's mother takes a gun from it (ch. 6, p. 4). Nora opens it (ch. 66, p. 22). She fires the same gun at O'Hara (ch. 75, p. 24).
-- **The omelet.** Early meals are burgers (pp. 2-3). Omelets come before both murders (pp. 6, 13). When she cooks omelets at the cabin, we know what they mean and O'Hara does not (p. 23).
+- **The omelet.** Early meals are burgers (pp. 2-3). Omelets come before both murders (pp. 6, 13). When she cooks omelets at the cabin, the reader knows what they mean, and O'Hara eats them (p. 23).
 - **Chicago or Hartford.** Craig says that the home office is in Chicago (ch. 24, p. 10). Nora uses this to catch the receptionist (ch. 64, p. 21).
 - **Nurse Barrows.** She has a small part on page 8, and she returns (pp. 15, 22). She then supplies the break in the case (ch. 82, p. 26).
 - **Susan as a voice on the phone.** The outline jokes that she is the best "voice-over-only character in a decade" (p. 19). That hides who she is.
@@ -70,36 +70,38 @@ One event is often split over several chapters. The first murder and its cover-u
 **It follows the guide here:**
 
 - Story comes before sentences, and scenes drive forward ([[patterson-class-guide]], p. 18).
-- The opponents are equal. O'Hara is "one hell of an actor too" (p. 16), and Nora fools the police (p. 6).
+- The hero and the villain are both complex, which the guide lists as two lessons ([[patterson-class-guide]], p. 23). In the outline each is a good actor: O'Hara poses as an insurance man (ch. 44), and Nora fools the police (ch. 13).
 - The reader always holds an open question ([[patterson-class-guide]], p. 39).
 
 **It departs here:**
 
-- The guide says that each chapter is a scene (p. 18). Some entries are summaries of several events: a day of following Craig (ch. 28, p. 11), or client, shopping, and phone call (ch. 39, p. 14).
+- The guide says that each chapter in this outline is a scene ([[patterson-class-guide]], p. 18). Some entries are summaries of several events: a day of following Craig (ch. 28), or client, shopping, and phone call (ch. 39).
 - Some entries do not push. The shopping trip shows only that Nora knows her trade (ch. 9, p. 5). Chapter 43 arranges a meeting (p. 15).
-- The guide allows TBD for unsolved scenes (p. 19). This version has none. It is probably a late pass, but the document does not say so.
-- The guide says not to think about sentences (p. 18). The writers still polish jokes and last lines, because the last line *is* the hook.
+- The guide allows TBD for unsolved scenes ([[patterson-class-guide]], p. 19). This version has none. It is probably a late pass, but the document does not say so.
+- Patterson says not to think about the sentences ([[patterson-class-guide]], p. 18). The writers still polish jokes and last lines. In this wiki's reading, that is because the last line is the hook.
 
 **It is not fully clean.** Chapter 38 says that Gordon cheated the tax office, where the scene is about Jeffrey (p. 14). An outline can carry small errors.
 
 ## From outline to book
 
-The guide prints the finished version of the scrapbook chapter ([[patterson-class-guide]], p. 36). Compare chapter 8 here (p. 5):
+The guide prints the finished version of the scrapbook chapter ([[patterson-class-guide]], p. 36). Compare chapter 8 of the outline:
 
 - Gordon has become Connor, and Dr. Richard Hollis has become Dr. Tom Hollis.
 - One headline has become three.
 - In the outline Nora has decided, and the entry says so. In the book she is still choosing, and the last beat is a question followed by one word, "First."
 
-The idea of the hook was fixed in the outline. Its timing came in the draft. The parking garage that the guide quotes from the novel (p. 15) is not in this outline at all, so drafting added scenes too.
+So the outline already had the idea of the hook, and its timing came later. The guide also quotes a parking garage from the novel ([[patterson-class-guide]], p. 15). No parking garage is in this outline, so that scene or setting came later too.
 
 ## What a writer can copy
+
+These are this wiki's suggestions, drawn from the outline.
 
 1. Write 80 to 100 words for each chapter: place, action, key line, and last beat.
 2. Write the last beat first. If you have none, join the chapter to the next one.
 3. Note what the reader should feel or suspect.
 4. Give one object three appearances.
 5. Repeat a harmless ritual until it becomes a warning.
-6. Shorten the entries as danger rises.
+6. Shorten the entries as the danger builds.
 
 ## Concepts
 

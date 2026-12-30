@@ -21,18 +21,18 @@ The press has named Olivia as the President's mistress. Her father, Rowan, tries
 
 ## Act structure
 
-This script has **six** acts, not the five in the guide's model. Page numbers are PDF pages.
+This script has **six** acts, not the five in the guide's model ([[rhimes-class-guide]], p. 23). Page numbers are PDF pages.
 
 | Act | Pages | Main events | How it ends |
 |---|---|---|---|
-| One | 4-16 | Photo montage; the hangar; Cyrus asks Olivia to stay | Olivia leaves her father, with a cutting line about her mother |
+| One | 4-16 | Photo montage; the hangar; Cyrus asks Olivia to stay | Olivia leaves her father, with a line that her mother used to say about him |
 | Two | 17-38 | The firm is under siege; clients leave; Fitz wins Sally over | A video links the President to Olivia's building |
 | Three | 39-45 | A file against Olivia; Rowan in the garage; the emergency call | Olivia and Fitz are alone in a bunker |
 | Four | 46-57 | The three agree on a story | Olivia cries for a moment, warns Fitz, and leaves |
 | Five | 58-66 | The secret plan works; Jeannine is exposed | Olivia asks her team what they did |
 | Six | 67-77 | Fitz is the leaker; Jeannine becomes a client | Rowan shows Cyrus a secret file |
 
-Pages 78-81 hold extra lines for news broadcasts that play in the background.
+Pages 78-81 hold extra lines for two news reports and a press briefing.
 
 ## The hangar scene (pp. 5-8)
 
@@ -40,10 +40,10 @@ The guide uses this scene to teach dialogue ([[rhimes-class-guide]], p. 44).
 
 - **Line length shows power.** Rowan speaks in long blocks. Olivia gets "No." twice, and then two sentences that he cuts off (p. 6).
 - **He speaks her language.** Rowan describes how the White House will destroy her, and reminds her that she wrote that plan (p. 6). He uses her own skill against her.
-- **He makes her recite.** She must finish the family rule, "Twice as good", and then repeat it louder (p. 7). One exchange gives us her whole childhood.
+- **He makes her recite.** She must finish the family rule, "Twice as good", and then repeat it louder (p. 7). In this wiki's reading, one exchange suggests her whole childhood.
 - **The insult is specific.** He is not angry only about the affair. He is angry that she aimed so low (p. 8).
-- **The action line gives the result.** Olivia seems to get smaller (p. 8). In the pilot she stood calm in front of armed men.
-- **The answer comes later.** She refuses quietly after the call with Cyrus, and repeats her mother's warning about Rowan (pp. 15-16). Because she was silent before, a short line is enough.
+- **The action line gives the result.** Olivia seems to get smaller (p. 8). In the pilot she stays calm in front of two mobsters, one with a gun ([[rhimes-scandal-pilot-final]], pp. 11-12).
+- **The answer comes later.** She refuses quietly after the call with Cyrus, and repeats her mother's warning about Rowan (pp. 15-16). In this wiki's reading, a short line is enough because she was almost silent before.
 
 ## Other craft to copy
 
@@ -52,8 +52,8 @@ The guide uses this scene to teach dialogue ([[rhimes-class-guide]], p. 44).
 - **Let a speech plant evidence.** Fitz says that they should look for a way through (p. 52). Mellie later quotes this to prove his guilt (p. 70).
 - **Use negotiation to cause pain.** The three choose a number of nights to admit. Mellie then recites the details of the first one, and they realize how much she knew (pp. 54-55).
 - **Give an enemy a wound.** Sally hints at trouble in her own marriage. For a moment we pity her (p. 59).
-- **Cut between two silent plans.** Olivia loses clients on the phone while her team sneaks from office to office (pp. 28-29).
-- **Repeat the pilot with a new meaning.** In the pilot, Olivia ruined an aide for the President. Here her team ruins one for her. She is furious, because she no longer works that way (p. 67).
+- **Cut between an open defeat and a secret plan.** Olivia loses clients on the phone while her team sneaks from office to office (pp. 28-29).
+- **Repeat the pilot with a new meaning.** Here Olivia's team ruins an aide to protect her. She is furious, because she no longer works that way (p. 67). In the pilot she did the same to an aide for the President ([[rhimes-scandal-pilot-final]], pp. 50-51).
 
 ## Concepts
 

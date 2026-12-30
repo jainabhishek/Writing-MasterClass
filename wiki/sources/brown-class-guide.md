@@ -17,9 +17,9 @@ tags: [thriller, suspense, plot, research, point-of-view, writing-process]
 
 ## Summary
 
-[[dan-brown]] treats suspense as a series of promises to the reader. The writer raises a question, answers it on time, and raises a new one. The class builds a novel in this order: choose a world, find a moral gray area, create the villain and the hero, write the ending, then fill the middle with harder and harder obstacles.
+[[dan-brown]] treats suspense as a series of promises to the reader. The writer raises a question, answers it on time, and raises a new one. The class builds a novel in this order: choose a world, find a moral gray area, create the villain and the hero, write the ending, then fill the middle with harder and harder obstacles (pp. 19, 47).
 
-The text is a guide to Brown's video lessons. Advice marked "the guide" below comes from its general or "Learn More" text, and may not be Brown's own.
+MasterClass staff wrote the text as a guide to Brown's video lessons. A sentence below that names Brown reports him. The rest is the guide's advice, and may not be Brown's own.
 
 ## Lessons
 
@@ -28,7 +28,7 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 - **Contract:** the promise about what the reader will know by the end. Keep every promise, even a trivial one (p. 8).
 - **Clock:** time pressure that pushes characters into conflict. It does not need to be original (p. 8).
 - **Crucible:** a box with no exit. Each task must be harder than the last, or readers lose interest (p. 8).
-- Stakes must be high for the protagonist, not for the world. Saving a restaurant can be enough (p. 8).
+- Stakes must be high for the protagonist. They do not need to threaten the world. Saving a restaurant can be enough (p. 8).
 - When Brown resolves one promise, he makes another. Short chapters and tight scenes help (p. 8).
 - Answer small questions fast and the biggest ones slowly. That pace makes a thriller (p. 9).
 - Study how your favorite novels are built (p. 9).
@@ -36,9 +36,9 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 ### Finding the idea (pp. 19-20)
 
 - Ask what you *want* to know, not only what you know. Curiosity gives you energy for a long project (p. 19).
-- Choose the world first. It suggests the characters, the places, and the action (p. 19).
+- Choose the world first. It suggests the characters, the places, and the action (p. 19). Sometimes a moral dilemma comes first instead. The guide says that *Digital Fortress* began that way (p. 20).
 - State the **sole dramatic question**: the one question that holds the highest stakes. For *Inferno*, it is whether Langdon will find the virus and save the world (p. 19).
-- Look for a **moral gray area**, an argument with good reasons on both sides. *Digital Fortress* grew from privacy against security (p. 19).
+- Look for a **moral gray area**, an argument with good reasons on both sides. The example from *Digital Fortress* is privacy against security (p. 19).
 - The "how" matters more than the "what". The Bond novels repeat one story with new details (pp. 19-20).
 - To choose between ideas, write an opening or jacket copy for each (p. 20).
 
@@ -73,13 +73,13 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 - Visit a place twice. On the first visit, carry nothing and absorb it. On the second, take notes and photographs (p. 39).
 - About 90 percent of Brown's research stays out of the novel. If a fact does not serve the story, leave it out (p. 43).
 - Change real facts rarely, because readers may know the place (p. 43).
-- Research can become procrastination. Start writing as soon as you can (p. 43).
+- Research can become procrastination. Start writing as soon as you can, and go on with the research while you write (p. 43).
 
 ### Building the story (pp. 47-49)
 
 - The opening must introduce the hero, the villain, the world, and the sole dramatic question (p. 47).
 - Brown uses very short prologues. They show the villain, or a violent act that starts the story (p. 47).
-- **Write the ending first.** A known climax keeps you on course through the "middle muddle". The sole dramatic question already contains it (p. 47).
+- **Write the ending first.** A known climax keeps you on course through the "middle muddle". The sole dramatic question already contains it. This first ending may have faults, and you are free to change it afterward (p. 47).
 - In the middle, add new characters, problems, difficult histories, obstacles, and reminders of the stakes. Keep the hero moving between places (p. 48).
 - The hero should earn the win, and the punishment should fit the crime (p. 48).
 - The guide leaves outlining open. It says to follow your characters when they break the plan (pp. 48-49).
@@ -88,7 +88,7 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 
 - Suspense is control of information: how much, when, and how (p. 54).
 - Brown's tools include parallel plots, worried internal monologue, a promise in every chapter, puzzles, physical danger, secret histories, an unseen character, dangerous places, delay, and dramatic irony (pp. 54-55).
-- Action is not the main tool. Action is the payoff for a promise (p. 55).
+- Action is not the main tool. It is usually the payoff for a promise (p. 55).
 - Compress time. Brown keeps his novels under 24 hours. If your story takes two weeks, try one (p. 55).
 - In one kind of suspense, the reader knows more than the hero. In the other, the reader knows the same or less (p. 55).
 - Withhold for a believable reason. Characters must have no easy way to get the information (p. 58).
@@ -133,9 +133,9 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 - Do not stop to research. Mark the gap and continue (p. 80).
 - Brown ends each day by "setting the table for breakfast", which is a note about what to write next (p. 80).
 - Allow bad ideas, and move your body often (p. 80).
-- Brown wrote three novels before his breakthrough. Find an agent and an editor who are passionate about your work (p. 83).
-- For a traditional publisher, you need an agent. The query letter should run to three paragraphs at most and be as tense as the novel. An agent should never ask for payment up front (pp. 83-84).
-- Even after success, Brown doubted himself. Return to the ritual, because you control the ritual (p. 87).
+- Brown wrote three novels before his breakthrough. Look for an agent and an editor who love the work (p. 83).
+- For most traditional publishers, you need an agent (p. 83). The query letter should run to three paragraphs at most and be as tense as the novel. An agent should never ask for payment up front (pp. 83-84).
+- Even after success, Brown doubted himself. When you doubt yourself, go back to your writing rituals. Attention to the process gives you progress on the things that you can control (p. 87).
 
 ## Exercises
 
@@ -176,8 +176,8 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 
 ## Examples worth studying
 
-- ***Inferno*, chapters 1-2 (pp. 11-17).** Langdon wakes with no memory of recent events, and learns that he is in Florence, that days have passed, and that someone shot him. Each answer raises a worse question. An assassin's short section at the end of chapter 1 (p. 14) tells the reader what Langdon does not know.
-- ***Origin* flashback (p. 75).** Past perfect opens it, simple past carries it, and the word "now" closes it.
+- ***Inferno*, chapters 1-2 (pp. 11-17).** Langdon wakes with no memory of recent events, and learns that he is in Florence, that days have passed, and that someone shot him. This wiki's reading is that each answer raises a worse question. An assassin's short section at the end of chapter 1 (p. 14) tells the reader what Langdon does not know.
+- ***Origin* flashback (p. 75).** Past perfect opens it, simple past carries it, and the word "now" closes it. The guide explains the method (p. 74).
 - ***The Da Vinci Code* pulse (p. 59).** Sophie's phone rings while she and Langdon plan their escape.
 - **The vintner story (p. 48).** A legal fight over water becomes a thriller.
 - ***The Prisoner of Azkaban* (p. 36).** The guide's model of a fair red herring.
@@ -185,11 +185,11 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 ## Distinctive positions
 
 - Write what you *want* to know (p. 19).
-- Create the villain before the hero (p. 26), and write the finale before the middle (p. 47). Writers who discover the story as they draft may dispute this.
+- Create the villain before the hero (p. 26), and write the finale before the middle (p. 47). The ending can still change later (p. 47). The guide also points to authors who draft with no plan, such as Lee Child (p. 49).
 - Action is not a main source of suspense (p. 55).
 - Familiar devices, such as a ticking bomb, are acceptable (p. 8).
 - Measure hours, not pages (p. 80). [[david-baldacci]]'s workbook asks for daily goals and offers word or page counts as examples ([[baldacci-class-workbook]], pp. 63, 65).
-- Protect a private, distraction-free space (p. 80). Baldacci says that you can write anywhere ([[baldacci-class-workbook]], p. 63).
+- Protect a private space with no email, internet, or phone. The space does not have to be beautiful (p. 80). Baldacci's workbook is looser: the space need not be private ([[baldacci-class-workbook]], p. 64).
 
 ## Concepts
 
@@ -213,7 +213,7 @@ The text is a guide to Brown's video lessons. Advice marked "the guide" below co
 ## Connections
 
 - [[dan-brown]] — the teacher.
-- [[baldacci-class-workbook]] — the closest companion. It shares many tools and suggested books, and differs on writing space, goals, and openings.
+- [[baldacci-class-workbook]] — the closest companion. It shares many tools and suggested books, and differs on how private the writing space must be.
 - [[patterson-class-guide]] — James Patterson's own class. Brown's guide names him as a model of short chapters (p. 73).
 - [[mosley-class-guide]] — the guide lists Walter Mosley's *Devil in a Blue Dress* as a style to study (p. 73).
 

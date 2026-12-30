@@ -15,14 +15,14 @@ tags: [journalist, investigative-reporting, interviewing, nonfiction]
 
 Woodward joined the *Washington Post* in 1971. He shared two Pulitzer Prizes, for Watergate with Carl Bernstein and for coverage of the September 11 attacks. When his class guide was written, he had 18 books ([[woodward-class-guide]], p. 2).
 
-He began in the navy. The *Post* first rejected him after a two-week tryout, and he learned the work at the *Montgomery County Sentinel* ([[woodward-class-guide]], p. 38).
+He began in the navy. The *Post* first rejected him after a two-week tryout, and he took a job at the *Montgomery County Sentinel*. His editor there, Roger Farquhar, taught him that the truth does not always make people happy ([[woodward-class-guide]], p. 38).
 
 ## How he works
 
 - He sends long, specific question lists ahead ([[woodward-class-guide]], p. 32). Both transcripts show this ([[woodward-obama-interview]], p. 1; [[woodward-trump-interview]], p. 17).
-- He asks where the "movie" starts, and then moves through events in order ([[woodward-obama-interview]], p. 1; [[woodward-trump-interview]], p. 1).
+- He opens both interviews by asking where the "movie" starts ([[woodward-obama-interview]], p. 1; [[woodward-trump-interview]], p. 1). The guide tells you to move through events in order, with some exceptions ([[woodward-class-guide]], p. 34).
 - He gathers notes and memos first, and asks the subject to respond ([[woodward-obama-interview]], pp. 17-18).
-- He asks what each person said, which gives him scenes ([[woodward-trump-interview]], p. 5).
+- He asks what each person said ([[woodward-trump-interview]], p. 5). In this wiki's reading, the answers give him scenes.
 - He writes a "premature" draft to find the holes ([[woodward-class-guide]], p. 41).
 
 ## Known for teaching

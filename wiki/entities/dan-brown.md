@@ -13,9 +13,9 @@ tags: [novelist, thriller, suspense, research]
 
 ## Overview
 
-Brown's novels appear in 56 languages, with more than 200 million copies in print ([[brown-class-guide]], p. 2). His books mix old-world history with new science, because both subjects interest him ([[brown-class-guide]], p. 20). He grew up on a prep school campus as the son of a mathematics teacher and a church organist. That home gave him a lasting interest in science and religion ([[brown-class-guide]], p. 2).
+Brown's novels appear in 56 languages, with more than 200 million copies in print ([[brown-class-guide]], p. 2). His books mix old-world history with new science, because both subjects interest him ([[brown-class-guide]], p. 20). One of his parents taught mathematics, and the other played the organ in a church. He grew up at a prep school. There he became fascinated by the tension between science and religion ([[brown-class-guide]], p. 2).
 
-His career helps writers who feel late or slow. He taught English before he wrote full time ([[brown-class-guide]], p. 2). He wrote three novels before *The Da Vinci Code* made him famous ([[brown-class-guide]], p. 83). After that success, he worried that the next book would disappoint readers ([[brown-class-guide]], p. 87).
+He taught English before he wrote full time ([[brown-class-guide]], p. 2). He wrote three novels before *The Da Vinci Code* made him famous ([[brown-class-guide]], p. 83). After that success, he worried that the next book would disappoint readers ([[brown-class-guide]], p. 87).
 
 ## How he works
 
@@ -31,7 +31,7 @@ His career helps writers who feel late or slow. He taught English before he wrot
 
 - The three C's: contract, clock, and crucible ([[brown-class-guide]], p. 8).
 - The sole dramatic question and the moral gray area ([[brown-class-guide]], p. 19).
-- The villain before the hero ([[brown-class-guide]], p. 26), and the ending before the middle ([[brown-class-guide]], p. 47).
+- The villain before the hero ([[brown-class-guide]], p. 26), and the ending before the middle, although the ending can change later ([[brown-class-guide]], p. 47).
 
 See [[suspense-and-pacing]], [[plot-and-structure]], and [[research]].
 
@@ -47,5 +47,5 @@ See [[suspense-and-pacing]], [[plot-and-structure]], and [[research]].
 
 ## Contradictions / open questions
 
-- Brown wants a private space with no distractions ([[brown-class-guide]], p. 80). Baldacci says that a writer in the zone can write anywhere ([[baldacci-class-workbook]], p. 63).
+- Brown's guide asks for privacy and no distractions, but not for an ideal room ([[brown-class-guide]], p. 80). Baldacci says that a writer in the zone can write anywhere ([[baldacci-class-workbook]], p. 63). His workbook adds that the space need not be private ([[baldacci-class-workbook]], p. 64).
 - The guide describes a private project, the "Secret of Secrets", that carried Brown through self-doubt. It does not say what the project is ([[brown-class-guide]], p. 87).

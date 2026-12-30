@@ -17,7 +17,7 @@ tags: [journalism, reporting, interviewing, sources, documents, nonfiction, revi
 
 ## Summary
 
-Woodward says that a reporter looks for the "best obtainable version of the truth" (p. 5). The method has three parts: human sources, documents, and time. He gives more space to earning trust and asking questions than to writing sentences. The writing advice comes late and is short: draft before you are ready, find six strong elements, use concrete detail, and remove opinion.
+Woodward says that a reporter looks for the "best obtainable version of the truth" (p. 5). This wiki sees three parts in the method: human sources, documents, and time. The guide gives more space to earning trust and asking questions than to writing sentences. The writing advice comes late and is short: draft before you are ready, find six strong elements, use concrete detail, and remove opinion.
 
 The chapter reviews report what Woodward teaches. The MasterClass team wrote the workbook as a supplement (p. 3), so the assignments and reading lists may be the team's and not his. The latest items it names date from 2017 (p. 49).
 
@@ -46,7 +46,7 @@ The chapter reviews report what Woodward teaches. The MasterClass team wrote the
 
 ### Documents (p. 18)
 
-- Assume that a document exists for every significant story.
+- Assume that a document exists. Woodward has rarely found a significant story without one.
 - Freedom of Information requests are slow, so ask people for the document directly. Do not leave without a copy.
 - You usually need a person to reach a document. Build both methods together.
 - Keep and file everything. You must be able to prove what you print.
@@ -56,7 +56,7 @@ The chapter reviews report what Woodward teaches. The MasterClass team wrote the
 - People talk because they want their side heard (p. 20). List every witness and participant. Call five or six times if you must (p. 20).
 - Weigh a source: where do they work, and how do they know this? (p. 22)
 - Agree on ground rules first: on the record, background, deep background, or off the record. On deep background, you may use the information but cite no source, named or unnamed (p. 22). Do not let a source change the rules afterward (p. 26).
-- Start with junior people. A mayor's aide may tell you more than the mayor (p. 22).
+- Start with junior people. A mayor's aide will probably talk more willingly, and may tell you as much as the mayor or more (p. 22).
 - Share what you already know. A person who sees that the story is incomplete may help you complete it (p. 22).
 - Say "I need your help." Woodward calls these the four most potent words in journalism (p. 22).
 - "Expediting intimacy" means earning trust quickly by being sincere and giving people time. You are still a journalist and not a friend, and the source must know it from the start (p. 26).
@@ -75,10 +75,10 @@ The chapter reviews report what Woodward teaches. The MasterClass team wrote the
 
 - Do not open with the big question. Start with facts: what happened, and what was the process (p. 30).
 - Assume that the person will talk about anything (p. 34).
-- Move through events in order. This helps memory and shows your homework (p. 34).
+- Move through events in order, with some exceptions. This helps memory and shows your homework (p. 34).
 - Ask about emotion. Be direct, but not hostile (p. 34).
 - Keep a still, encouraging face (p. 34).
-- Use silence. Let it "suck out" the truth (p. 34).
+- Use silence. Sometimes it is the best way to "suck out" the truth (p. 34).
 - Follow up: ask why, ask for clarity, and ask why again (p. 34).
 - When someone says something false, do not call it a lie. Say that you have contradictory information, and continue (p. 36).
 - Watch for charm. After an interview with Bill Clinton, Woodward felt that he had something important. The tapes held nothing new (p. 36).
@@ -149,8 +149,8 @@ The chapter reviews report what Woodward teaches. The MasterClass team wrote the
 - **Send your questions ahead.** Woodward knows that others value surprise. He rejects it (p. 32).
 - **An interview is for understanding, not for "gotcha"** (p. 12).
 - **Aim for neutrality in life as well as on the page.** He does not vote for president (p. 7).
-- **Draft before you are ready** (p. 41). Compare the long outline stage in [[patterson-class-guide]].
-- **Human sources come before the internet** (p. 20).
+- **Draft before you are ready** (p. 41). This does not mean that you skip the outline. The workbook asks for a detailed outline first (p. 39).
+- **Human sources come before the internet.** He still calls the internet an important and useful tool (p. 20).
 - **A doubtful credit.** The remark that the internet is no "magic lantern" appears here under Woodward's name (p. 20), and in [[gladwell-class-guide]] under Gladwell's (p. 17). It fits this chapter, which has a lesson on that exact point.
 
 ## Concepts
@@ -172,6 +172,6 @@ The chapter reviews report what Woodward teaches. The MasterClass team wrote the
 ## Connections
 
 - [[bob-woodward]] — the teacher.
-- [[woodward-obama-interview]] — a transcript that the class studies (p. 30). It shows homework, documents, and short follow-ups.
-- [[woodward-trump-interview]] — the other transcript that the class studies (p. 12). It shows persistence and picking up the subject's own words.
-- [[mamet-class-guide]] — Mamet says that drama is not information. Woodward's whole method is the pursuit of information.
+- [[woodward-obama-interview]] — a transcript that the class studies (p. 30). In this wiki's reading, it shows homework, documents, and short follow-ups ([[woodward-obama-interview]], pp. 17-18).
+- [[woodward-trump-interview]] — the other transcript that the class studies (p. 12). In this wiki's reading, it shows persistence and picking up the subject's own words ([[woodward-trump-interview]], pp. 1, 5).
+- [[mamet-class-guide]] — a contrast. Mamet says that drama is not information ([[mamet-class-guide]], p. 32). Woodward's method is the pursuit of information.

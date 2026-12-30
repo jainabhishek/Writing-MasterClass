@@ -35,13 +35,13 @@ The story text here matches [[skillen-labor-day-revision]] word for word. The fu
 - Where the pug leaves the room, the note suggests that Bianca wanted to follow and wondered what he was doing (PDF p. 7). The original line only said that she did not follow ([[skillen-labor-day-original]], p. 8). The idea turns a throwaway line into character.
 - Beside the actress who greets her, the note says "too much?" (PDF p. 12). The words about wanting to cry are gone from that line.
 
-The highlights also show how much text a note covers. The note that calls the opening flat, expository, and chatty sits beside the background on p. 3, and the two paragraphs about Cliff's work are highlighted there. The "purpose?" note covers the fake shootout as well as the actress (PDF p. 12).
+The highlights also show how much text a note covers. One note calls the background on p. 3 flat, expository, and chatty. Two whole paragraphs, about Cliff's acting and his job, are highlighted for it. The "purpose?" note covers the fake gunshots as well as the actress (PDF p. 12).
 
 ## What the page layout teaches
 
-- **New text arrives in small amounts.** Most of the red words fall in four places: the first page (p. 1), Cliff's greeting (pp. 7-8), the pizza (p. 17), and the tarot reading (p. 19). Most of the edit is cutting.
+- **New text arrives in small amounts.** Most of the red words fall in five places: the first page (p. 1), Cliff's greeting (pp. 7-8), the plan for a new scene (p. 12), the pizza (p. 17), and the tarot reading (p. 19). Most of the edit is cutting.
 - **Plans sit inside the story.** Two lines about a taco truck and a revealing conversation stand where the new scene would go (p. 12). The writer can keep reading in order and still see the gap.
-- **Unfinished joins stay visible.** Two sentences run together where a cut removed the full stop (pp. 12, 19). A first pass can be rough.
+- **Unfinished joins stay visible.** In three places, two sentences run together where a cut removed the full stop (pp. 8, 12, 19). A first pass can be rough.
 
 ## What a writer can copy
 

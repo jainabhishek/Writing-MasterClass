@@ -15,7 +15,7 @@ tags: [writer, young-readers, character, childhood, censorship]
 
 Blume describes two sides of herself as a child: a fearful one, and a performer with an active imagination ([[blume-class-guide]], p. 4). As an adult she lacked a creative outlet, and that led her to write ([[blume-class-guide]], p. 38). The editor Dick Jackson saw promise in her first book, *Iggie's House*. She still asks herself the questions that he used to ask ([[blume-class-guide]], p. 31).
 
-She calls herself an intuitive writer, not an analytical one ([[blume-class-guide]], p. 40). She writes scenes, sometimes out of order, to learn who a character is and what happens (pp. 14, 23). She keeps notebooks and idea files, and she walks every morning (pp. 5, 12). She admits that plot is her weak point (p. 23, all [[blume-class-guide]]).
+She calls herself an intuitive writer, not an analytical one ([[blume-class-guide]], p. 40). She writes scenes, sometimes out of order, to learn who a character is and what happens ([[blume-class-guide]], pp. 14, 23). She keeps notebooks and idea files, and she walks every morning ([[blume-class-guide]], pp. 5, 12). She admits that she struggles with plot ([[blume-class-guide]], p. 23).
 
 ## Key facts
 
@@ -27,15 +27,15 @@ She calls herself an intuitive writer, not an analytical one ([[blume-class-guid
 
 ## Best known for teaching
 
-- [[character-development]] through letters, inner life, and outsiders.
-- [[writing-for-young-readers]] with respect and no preaching.
-- [[dialogue]] that leaves things unsaid.
-- Courage about difficult subjects, and persistence after rejection: [[self-doubt-and-writers-block]].
+- [[character-development]] through letters, inner life, and outsiders ([[blume-class-guide]], p. 14).
+- [[writing-for-young-readers]] with respect and no preaching ([[blume-class-guide]], p. 9).
+- [[dialogue]] that leaves things unsaid ([[blume-class-guide]], p. 18).
+- Courage about difficult subjects, and persistence after rejection ([[blume-class-guide]], pp. 33, 36). See [[self-doubt-and-writers-block]].
 
 ## Relationships
 
-- [[rl-stine]] — the clearest contrast. He plans the plot first and keeps his heroes lightly drawn ([[stine-class-guide]], pp. 12, 38).
-- [[amy-tan]] — also starts from personal memory, and changes the facts ([[tan-class-guide]], pp. 6, 10).
+- [[rl-stine]] — a contrast. He outlines in detail before the draft, and keeps his middle-grade heroes lightly drawn ([[stine-class-guide]], pp. 12, 38).
+- [[amy-tan]] — also starts from personal memory, and uses its emotion more than its facts ([[tan-class-guide]], pp. 6, 10).
 
 ## Appears in
 

@@ -4,7 +4,7 @@ type: source
 kind: class-guide
 created: 2026-12-29
 updated: 2026-12-29
-author: Joyce Carol Oates
+author: Joyce Carol Oates (guide text by MasterClass)
 date: "2019 (inferred: p. 43 calls a 2019 book new this year)"
 source_path: raw/oates-class-workbook.txt
 source_pdf: "jco_complete_workbook.pdf"
@@ -17,11 +17,11 @@ tags: [short-story, workshop, revision, journaling, monologue, form, taboo-subje
 
 ## Summary
 
-The workbook follows the course that Oates gives to undergraduates at Princeton (p. 2). It treats the short story as a small theater. Few people, one place, and one important moment are enough. The first draft should be fast and hot. Revision is long and cold.
+The class borrows the format that Oates uses with undergraduates at Princeton (p. 2). It treats the short story as a small theater. Few people, one place, and one important moment are enough. The first draft should be fast and hot. Revision takes far longer.
 
 The middle chapters study short works closely: a story by William Carlos Williams, a story by Hemingway, and two pieces by Oates. Chapters 12 and 13 then workshop two student stories, [[skillen-labor-day-original]] and [[arnold-near-death]]. The drafts are in this collection, so you can check the advice against the pages.
 
-MasterClass staff wrote the text. It names Oates when a point is hers. The "Learn More" boxes are general background.
+The text speaks of Oates in the third person, so this wiki treats it as staff prose. It names Oates when a point is hers. The "Learn More" boxes are general background.
 
 ## Lessons
 
@@ -30,19 +30,19 @@ MasterClass staff wrote the text. It names Oates when a point is hers. The "Lear
 - **Stay curious like a child.** Children live among adults whom they do not understand. Keep that sense of mystery (p. 3).
 - **Pay your actors.** Treat each character as an actor on your payroll. Cut anyone who does not earn the money, or merge that person's job into another character (p. 4).
 - **Choose one pivotal event to stand for many.** Oates calls this the art of synecdoche. In *Blonde* she shows one miscarriage and one foster home, not all of them (p. 4).
-- **Keep time short.** Most of her stories show people at one important time. A story should suit one sitting (p. 5). The guide links this to Aristotle's unities and to Poe's unity of effect (p. 5).
+- **Keep time short.** Most of her stories show people at one important time. The workbook notes that Tolstoy and Chekhov also wrote short stories that cover many years. A story should suit one sitting (p. 5). The guide links this to Aristotle's unities and to Poe's unity of effect (p. 5).
 - **Burn through the first draft.** Write it as fast as you can, in one sitting if possible. You then have weeks to revise (pp. 5-6).
 - **Revise in parts.** Reread only the beginning, many times, and change it as you go. As you read faster, you read more like your audience. Look for "sketchy" parts that need more scene, description, or dialogue (p. 6).
 - **Decide how much the language itself tells the story.** Orwell wants clear glass. Oates wants the language to add its own layer (p. 6).
 - **Protect your time.** Interruption is the worst thing for writing, and we often interrupt ourselves. She works in the quiet of morning and night (p. 7).
 - **Get at least one outside reader.** You do not have to accept the advice. You learn how the story lands (pp. 7-8).
-- **Finish things.** A finished story gives a surge of energy. That is why new writers should start with stories and not a novel (p. 8).
+- **Finish things.** A finished story gives a surge of energy. That is one reason why Oates suggests that new writers start with stories and not a novel (p. 8).
 - **Use rejection as a chance to revise** with "colder and crueler eyes" (p. 8).
 
 ### Journals (chapter 3)
 
 - **Record the world, not only your feelings.** Describe places, people, smells, and food. Write down overheard talk (p. 10). You cannot predict which note will matter in 20 years, so keep them all (p. 11).
-- **Write at odd hours and in odd states.** Limit yourself to 40 minutes. Write when you are tired, busy, or feverish, then look for something new in the result (p. 11).
+- **Write at odd hours and in odd states.** A schedule matters too. Limit yourself to 40 minutes. Write when you are tired, busy, or feverish, then look for something new in the result (p. 11).
 - **Walk, daydream, and take notes.** A few days of this can give you a rough outline (p. 11). Running does the same for Oates (p. 11).
 - **Make a checklist of details.** For a novel set in the 19th century, she listed furniture and objects, then ticked off the ones that she used. She did not use all of them (p. 13).
 - **Let the journal voice into the fiction.** Woolf's diary is sharper and funnier than her novels, and Oates prefers it (p. 14).
@@ -60,12 +60,12 @@ MasterClass staff wrote the text. It names Oates when a point is hers. The "Lear
 - **Try a strange container.** Options include questions and answers, answers with no questions, several memories of one event, or a nameless "we" (pp. 22-23). Her own "Notes on Contributors" tells a story through author biographies (p. 23).
 - **Borrow from other arts.** "Heat" uses short, separate paragraphs, like the broken piano sound of Henry Cowell. Memory is not chronological, so the form fits (pp. 23-24).
 - **Let the page look like the content.** In "The Maze" the type shrinks toward the center of the page (p. 24).
-- **Know the cost.** One endless paragraph will lose readers, because people like things to end (p. 24).
+- **Know the cost.** One endless paragraph will probably lose readers, because people like things to end (p. 24).
 
 ### The familiar (chapter 6)
 
 - **Go back to the books that you loved as a child.** For Oates it was *Alice in Wonderland* (pp. 26-27).
-- **Interview someone whom you think you know.** The formal setting lets people say new things. Her mother spoke about being given away as a baby, and two novels followed (p. 28).
+- **Interview someone whom you think you know.** The formal setting lets people say new things. Her mother spoke about being given away as a baby, and that gave Oates ideas for two novels (p. 28).
 - **Disguise real people.** Do not write to settle scores. Keep the essential traits and change the obvious ones (p. 29).
 - **Circle an unsolved mystery.** Literary fiction can approach closure without giving an answer (p. 29).
 
@@ -74,7 +74,7 @@ MasterClass staff wrote the text. It names Oates when a point is hers. The "Lear
 - **Shorter is better,** if you can manage it (p. 32).
 - **Filter the dialogue through the narrator.** Williams drops many quotation marks and keeps only the essential talk. The pace rises (p. 33).
 - **Move toward the ending by degrees.** Go from point A to a different point B without melodrama (p. 34).
-- **Give a monologue an emotional arc.** It moves by change of feeling, or by what the listener comes to understand, and not by plot (p. 37).
+- **Give a monologue an emotional arc.** It moves by change of feeling, or by what the listener comes to understand, and rarely by plot (p. 37).
 - **Write people who are unlike you,** across age, gender, and morals. Distance frees you (pp. 37-38).
 
 ### Oates on her own famous story (chapter 9)
@@ -107,7 +107,7 @@ For the results, see [[skillen-labor-day-revision]].
 
 Oates and Skillen discuss Arnold's story. Their points:
 
-1. **Rules can be broken with good reason.** Workshops warn against dreams, but the visions are the best part (p. 62).
+1. **Rules can be broken with good reason.** Workshops warn against dreams, but the visions are among the strongest parts of this story (pp. 62-63).
 2. **A title should add a layer.** This one clarifies the ending (p. 63).
 3. **The therapist lowers the stakes.** Help is present, so the reader worries less. He also reads as a convention. Merge or cut him, or let the narrator lie to him (pp. 63-64).
 4. **The Gadarene allusion goes by too fast.** Oates was lost there. Slow the scene (p. 64).
@@ -157,11 +157,11 @@ Oates and Skillen discuss Arnold's story. Their points:
 
 ## Distinctive positions
 
-- **Start with stories, not a novel** (p. 8). [[atwood-class-guide]] starts with the novel.
-- **Interruption destroys imagination** (pp. 3, 7). [[margaret-atwood]] says to expect it and adapt.
+- **Start with stories, not a novel** (p. 8). Atwood's guide is about the novel ([[atwood-class-guide]], p. 5).
+- **Interruption destroys imagination** (pp. 3, 7). Atwood's guide tells you to expect interruptions and to be flexible ([[atwood-class-guide]], p. 38).
 - **Tiredness and fever can help** (p. 11).
-- **Vanishing backstory is a strength** (p. 54).
-- **Workshop rules are there to be broken,** if the reader stays interested (pp. 61-63).
+- **Missing backstory can be a strength.** Oates finds it compelling in Hemingway's fiction (p. 54).
+- **Some workshop rules are there to be broken,** for a good reason and if the reader stays interested (pp. 61-63).
 
 ## Concepts
 

@@ -9,17 +9,17 @@ tags: [short-story, novelist, teacher, workshop, literary-fiction]
 
 # Joyce Carol Oates
 
-> American novelist, short-story writer, and Princeton teacher who drafts at speed, revises without limit, and teaches through the workshop.
+> American novelist, short-story writer, and Princeton teacher who drafts at speed, rewrites many times, and teaches through the workshop.
 
 ## Overview
 
-Oates teaches the short story to undergraduates at Princeton, and her class follows that course ([[oates-class-workbook]], p. 2). She burns through a first draft in one sitting if she can, then rewrites it countless times ([[oates-class-workbook]], pp. 5-6).
+Oates teaches the short story to undergraduates at Princeton, and her class borrows the format of that course ([[oates-class-workbook]], p. 2). She advises a fast first draft, in one sitting if possible. She rewrites her own work again and again ([[oates-class-workbook]], pp. 5-6).
 
 She has kept a journal since she was 21 ([[oates-class-workbook]], p. 10). She runs, walks, and daydreams to find stories ([[oates-class-workbook]], p. 11). She works in the quiet hours, near a window that looks onto nature ([[oates-class-workbook]], pp. 7, 65).
 
-Dark subjects are central to her work. She traces her fiction about domestic violence to a family next door in her childhood ([[oates-class-workbook]], p. 19). Early reviewers were hostile to a woman who wrote about large political subjects, and she continued ([[oates-class-workbook]], p. 18).
+She traces her fiction about domestic violence to a family next door in her childhood ([[oates-class-workbook]], p. 19). Some early critics were hostile to a woman who wrote about large political subjects, and she continued ([[oates-class-workbook]], p. 18).
 
-As a workshop leader she is concrete. She asks for fewer characters, higher stakes, and an earlier ending. She also suggests that a cut scene can feed a later story ([[oates-class-workbook]], pp. 57-59).
+In the workshop she asks for fewer characters, higher stakes, and an earlier ending. She also suggests that a cut scene can feed a later story ([[oates-class-workbook]], pp. 57-59).
 
 ## Key facts
 
@@ -32,7 +32,7 @@ As a workshop leader she is concrete. She asks for fewer characters, higher stak
 
 - Lindsey Skillen — student in the class workshop — ([[skillen-labor-day-original]]).
 - Corey Arnold — student in the class workshop — ([[arnold-near-death]]).
-- [[margaret-atwood]] — shares the fast draft, and differs on interruption — ([[atwood-class-guide]], p. 38).
+- [[margaret-atwood]] — a contrast on interruption. Atwood's guide tells you to expect it — ([[atwood-class-guide]], p. 38).
 
 ## Appears in
 

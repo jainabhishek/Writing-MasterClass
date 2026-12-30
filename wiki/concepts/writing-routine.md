@@ -14,7 +14,7 @@ tags: [habit, daily-writing, schedule, workspace, goals]
 
 - **Do not wait for the mood.** Patterson tells you to force yourself ([[patterson-class-guide]], p. 5). Blume treats writing as a job ([[blume-class-guide]], p. 27). Gay makes appointments with herself, and keeps them ([[gay-class-guide]], p. 25).
 - **A day job and a writing life can share a week.** Baldacci wrote at night while he practiced law ([[baldacci-class-workbook]], p. 63). Patterson wrote before work ([[patterson-class-guide]], p. 5). Jemisin wrote on her days off ([[jemisin-class-guide]], p. 9).
-- **No routine suits everyone.** Jemisin warns that copying another author's routine raises anxiety ([[jemisin-class-guide]], p. 9). Rhimes ([[rhimes-class-guide]], p. 28), Stine ([[stine-class-guide]], p. 54), and Atwood ([[atwood-class-guide]], p. 7) also tell you to find your own.
+- **No routine suits everyone.** Jemisin warns that copying another author's routine raises anxiety ([[jemisin-class-guide]], p. 9). Rhimes ([[rhimes-class-guide]], p. 28), Stine ([[stine-class-guide]], p. 54), and Atwood ([[atwood-class-guide]], pp. 7-8) also tell you to find your own.
 
 **What they report**
 
@@ -31,8 +31,8 @@ tags: [habit, daily-writing, schedule, workspace, goals]
 - **Patterson: start small.** Write 500 words a day, then 1,000, and then work to a clock. His aim is an hour a day ([[patterson-class-guide]], p. 5).
 - **Stine: stop in the middle.** When you reach your target, stop, even inside a scene. The next start is then easy ([[stine-class-guide]], p. 54).
 - **Brown: set the table for breakfast.** End each session with a note about what comes next ([[brown-class-guide]], p. 80).
-- **Baldacci: begin with yesterday.** Edit the last session's pages to get back into the story ([[baldacci-class-workbook]], p. 64).
-- **Rhimes: mark a calendar.** Cross off each day that you write. Give yourself a treat after seven days in a row ([[rhimes-class-guide]], p. 54).
+- **Baldacci's workbook: begin with yesterday.** Edit the last session's pages to get back into the story ([[baldacci-class-workbook]], p. 64).
+- **Rhimes's guide: mark a calendar.** Cross off each day that you write. Give yourself a treat after seven days in a row ([[rhimes-class-guide]], p. 54).
 - **Tan: owe pages to someone.** Her editor made her promise 15 loose pages a week by email. They became a memoir ([[tan-class-guide]], p. 13).
 - **Mamet: two actions a day.** Do one thing for your art and one for your business ([[mamet-class-guide]], p. 50).
 
@@ -40,12 +40,12 @@ tags: [habit, daily-writing, schedule, workspace, goals]
 
 **Must you write every day?**
 
-- *Yes.* Rhimes's guide puts it flatly: "A writer writes every day. Period." ([[rhimes-class-guide]], p. 54). Sedaris wrote daily for 15 years before his first book ([[sedaris-class-guide]], p. 5). Mosley finds that new ideas arrive overnight if you write each day ([[mosley-class-guide]], p. 12). Gorman says that even 15 minutes works ([[gorman-class-guide]], p. 26).
+- *Yes.* Rhimes's guide puts it flatly: "A writer writes every day. Period." ([[rhimes-class-guide]], p. 54). Sedaris wrote daily for 15 years before his first book ([[sedaris-class-guide]], p. 5). Mosley finds that new ideas arrive overnight if you write each day ([[mosley-class-guide]], p. 12). Gorman's guide says that even 15 minutes a day works ([[gorman-class-guide]], p. 26).
 - *No.* Jemisin says "I do not write every day." If she is sick, tired, or stressed, bad pages cost her more time than they save ([[jemisin-class-guide]], p. 9). Gay's guide says that you do not have to produce pages daily ([[gay-class-guide]], p. 25).
 
-*Why they differ:* they count different things. Sedaris counts a diary. Gorman counts a freewrite. Jemisin means pages of a novel, and she counts a day of rereading as a good day.
+*Why they differ (this wiki's reading):* they count different things. Gorman's guide counts a session of 15 minutes. Jemisin means pages of a novel, and she counts a day of rereading as a good day.
 
-**Is interruption fatal?** Oates calls interruption the worst thing for writing. Go into a room and close the door ([[oates-class-workbook]], p. 7). Atwood's guide says to expect it. Few writers have unlimited time, so learn to fit writing into the gaps ([[atwood-class-guide]], p. 38).
+**Is interruption fatal?** Oates's workbook calls interruption the worst thing for writing. Go into a room and close the door ([[oates-class-workbook]], p. 7). Atwood's guide says to expect it. Few writers have unlimited time, so learn to fit writing into the gaps ([[atwood-class-guide]], p. 38).
 
 **Do you need a private place?** Brown's guide says that privacy matters more than a fine desk ([[brown-class-guide]], p. 80). Baldacci's perfect place is "in your head", so any place will do ([[baldacci-class-workbook]], pp. 63-64). Collins sends you somewhere busy, and lets the distractions into the poem ([[collins-class-workbook]], p. 9).
 

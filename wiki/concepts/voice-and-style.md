@@ -12,16 +12,16 @@ tags: [voice, style, prose, clarity, explanation, data, jargon, rhythm]
 
 ## What the writers agree on
 
-- **Listen to it.** Atwood reads prose aloud to hear its sound ([[atwood-class-guide]], p. 47). Gladwell reads aloud too ([[gladwell-class-guide]], p. 27). Sedaris catches repeated words that way ([[sedaris-class-guide]], p. 25). Blume reads later drafts aloud ([[blume-class-guide]], p. 27).
-- **Concrete beats abstract.** Harjo explains that "beautiful meadow" tells us about an experience, but does not give it ([[harjo-class-guide]], pp. 19-20). Atwood builds on exact, significant detail ([[atwood-class-guide]], p. 44). Woodward asks for concrete facts and active verbs ([[woodward-class-guide]], p. 43).
-- **Refuse the ready-made phrase.** Tan calls a cliché somebody else's association ([[tan-class-guide]], p. 26). Rhimes drops anything that she has already seen on screen ([[rhimes-class-guide]], p. 36).
+- **Listen to it.** Sedaris catches repeated words when he reads aloud ([[sedaris-class-guide]], p. 25). Three guides tell you to read your own work aloud: Atwood's ([[atwood-class-guide]], p. 47), Gladwell's ([[gladwell-class-guide]], p. 27), and Blume's ([[blume-class-guide]], p. 27).
+- **Concrete beats abstract.** Harjo's guide explains that "beautiful meadow" tells us about an experience, but does not give it ([[harjo-class-guide]], p. 19). Atwood's guide asks for exact detail that carries meaning ([[atwood-class-guide]], p. 44). Woodward asks for concrete facts and active verbs ([[woodward-class-guide]], p. 43).
+- **Refuse the ready-made phrase.** Tan calls a cliché somebody else's association ([[tan-class-guide]], p. 26). Rhimes tells you not to use what you have already seen or heard ([[rhimes-class-guide]], p. 36).
 
 ## Methods to try
 
 - **Gladwell's sentence rhythm.** A test put his writing at an eighth- and ninth-grade level, and he was delighted. He writes short sentences, and then gives one long one as a reward ([[gladwell-class-guide]], p. 27).
-- **Harjo's inventory.** List the parts of speech in a draft, and see where the weight falls ([[harjo-class-guide]], pp. 19-20).
-- **Collins's ragged voice.** Write in your natural speaking voice, and do not show your best self ([[collins-class-workbook]], p. 15).
-- **Oates's language outline.** For one character, list the home place, age, education, emotional register, passions, and slang. Check the story's words against the list ([[oates-class-workbook]], pp. 54-55).
+- **Inventory from Harjo's guide.** Mark the part of speech of each word in a poem. Look at the adjectives and adverbs, and ask where an image would do more ([[harjo-class-guide]], p. 20).
+- **Ragged voice, from Collins's workbook.** Write a poem in your natural speaking voice. It does not have to show you at your best ([[collins-class-workbook]], p. 15).
+- **Language outline, from Oates's workbook.** For one character, list the home place, age, education, emotional register, passions, and slang. Check the story's words against the list ([[oates-class-workbook]], pp. 54-55).
 
 ## Explaining complex ideas and data
 
@@ -30,10 +30,10 @@ tags: [voice, style, prose, clarity, explanation, data, jargon, rhythm]
 3. **Replace the graph with an image.** His magazine rarely prints graphs, so comparison must do the work ([[gladwell-class-guide]], p. 8).
 4. **Use one round example.** He explains stock options with one company, one price, and "you" ([[gladwell-class-guide]], p. 50).
 5. **Explain a term once, and then use it.** The reader enjoys having learned it ([[gladwell-class-guide]], p. 29).
-6. **Check your comparison with an expert.** Tan listens to the explanation, and then asks, "Is it like this?" ([[tan-class-guide]], p. 26).
+6. **Check your comparison with an expert.** Tan recommends this exercise. Ask an expert to explain a hard subject, and test your comparisons with "Is it like this?" ([[tan-class-guide]], p. 26).
 7. **In fiction, add a listener who is lost.** Baldacci pairs the expert with someone uninformed, and leaves some of it unexplained ([[baldacci-class-workbook]], p. 54).
 8. **Change a total into a rate.** Trump speaks of clearing $19 trillion of debt in eight years. Woodward answers that this is $2 trillion a year ([[woodward-trump-interview]], p. 28).
-9. **Say what you do not know.** Gladwell treats this as part of an honest tone ([[gladwell-class-guide]], p. 30).
+9. **Say what you do not know.** Gladwell's guide says that you do not have to pose as the expert, and that you can admit a mistake ([[gladwell-class-guide]], p. 30).
 
 ## Where the writers disagree
 
@@ -46,22 +46,22 @@ tags: [voice, style, prose, clarity, explanation, data, jargon, rhythm]
 
 **Should the reader notice the prose?**
 
-- *No.* Brown wants language so smooth that the reader forgets it ([[brown-class-guide]], p. 72). Gladwell says that writing must not defeat the reader ([[gladwell-class-guide]], p. 27).
+- *No.* Brown's guide wants language so smooth that the reader does not notice it ([[brown-class-guide]], p. 72). Gladwell says that writing must not defeat the reader ([[gladwell-class-guide]], p. 27).
 - *Yes.* Oates treats language as another layer of the work, and contrasts this with Orwell ([[oates-class-workbook]], p. 6).
-- *It is a range.* Atwood sets plainsong at one end and baroque at the other. Neither is wrong ([[atwood-class-guide]], p. 47).
-- *Why they differ.* Brown and Gladwell carry plots and ideas. Oates's stories live in mood and perception.
+- *It is a range.* Atwood sets plainsong at one end and baroque at the other. Her guide does not rank them ([[atwood-class-guide]], p. 47).
+- *Why they differ (this wiki's reading).* Brown and Gladwell carry plots and ideas. Oates's stories live in mood and perception.
 - *The wiki's suggestion:* be plain when the content is hard. Be rich when the content is simple and the feeling is not.
 
 **Are side stories allowed?**
 
-- One guide pulls both ways. Gladwell offers "candy", small treats that readers repeat to friends ([[gladwell-class-guide]], p. 7). He also rejects digressions without substance (p. 30).
-- The test that joins them: does the treat help the reader to hold the main idea?
+- One guide pulls both ways. Gladwell offers "candy", small treats that readers repeat to friends ([[gladwell-class-guide]], p. 7). His guide also asks whether you have digressions that add no substance (p. 30).
+- This wiki's test to join them: does the treat help the reader to hold the main idea?
 
 ## Seen in the drafts
 
-- **Short, then long.** In Gladwell's article on traders, brief sentences set up a long one that walks through a working day ([[gladwell-class-guide]], p. 49).
-- **Similes removed.** Atwood's rejected page compares its peonies to ferns, satin, and licked skin, and the light to rain ([[atwood-class-guide]], p. 29). The published page keeps the satin, and drops the other three (p. 28).
-- **Flat statement as style.** Baldacci opens a chapter with "Robie slept soundly after killing five men." His pen then cuts the travel detail around it ([[baldacci-class-workbook]], pp. 71-72).
+- **Short, then long.** In Gladwell's article on traders, two brief sentences about a bar fight come just before a long one about a colleague whom Taleb calls lazy ([[gladwell-class-guide]], p. 49).
+- **Similes removed, and one added.** Atwood's rejected page compares its peonies to ferns, satin, and licked skin, and the light to rain ([[atwood-class-guide]], p. 29). The published page keeps the satin, and drops the other three. It adds a new simile: the buds are "like snails' eyes" (p. 28).
+- **Flat statement as style.** A marked page by Baldacci opens with "Robie slept soundly after killing five men." His pen then cuts the lines that ask how Robie feels about it, and much of the travel detail ([[baldacci-class-workbook]], pp. 71-72, image).
 
 ## Exercises
 

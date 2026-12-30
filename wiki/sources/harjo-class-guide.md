@@ -17,7 +17,7 @@ tags: [poetry, imagery, metaphor, form, ancestry, inspiration]
 
 ## Summary
 
-Harjo teaches that poetry starts with listening: to your life, to the earth, and to the ties between people (p. 4). The guide moves from ancestry and personal story to imagery, form, and inspiration. It ends with community and her work as United States Poet Laureate. The strongest practical parts are the imagery checklist (p. 20), the metaphor assignment (p. 21), and the form experiment (p. 24).
+Harjo teaches that poetry starts with listening: to your life, to the earth, and to the ties between people (p. 4). The guide moves from ancestry and personal story to imagery, form, and inspiration. It ends with community and her work as United States Poet Laureate. In this wiki's reading, the strongest practical parts are the imagery checklist (p. 20), the metaphor assignment (p. 21), and the form experiment (p. 24).
 
 MasterClass staff wrote most of the text around short quotes from Harjo. Where this page says "the guide", the words may not be hers.
 
@@ -26,13 +26,13 @@ MasterClass staff wrote most of the text around short quotes from Harjo. Where t
 ### Find your poetry ancestors
 
 - **No poem stands alone.** Every work comes from a historical, family, and cultural line (p. 10).
-- **Say "ancestors", not "influences".** Harjo thinks that "influence" does not describe the relationship well. In Mvskoke culture, people made relatives of those who came into the community (p. 10).
-- **Your line can cross art forms, eras, and oceans.** Hers runs from the journalist Alexander Posey to the Ugandan poet Okot p'Bitek and Bob Dylan (p. 10). The chart also names Whitman, Dickinson, Lorde, Rukeyser, Coltrane, and others (p. 10-12).
+- **Say "ancestors", not "influence".** Harjo thinks that "influence" does not describe the relationship well. In Mvskoke culture, people made relatives of those who came into the community (p. 10).
+- **Your line can cross art forms, eras, and oceans.** Hers runs from the journalist Alexander Posey to the Ugandan poet Okot p'Bitek and Bob Dylan (p. 10). The chart also names Whitman, Dickinson, Neruda, Lorde, Coltrane, and others (p. 10-12).
 
 ### Honor your story
 
 - **Think of a poem as a map.** It marks places, links, borders, and relationships (p. 16).
-- **Make lists before you make poems.** A list does not ask for a conclusion, so it is a safe way to explore. Make one list for "boundaries" and one for "points of connection" (p. 16).
+- **Make lists before you make poems.** A list does not demand a conclusion, so it leaves you free to explore. Make one list for "boundaries" and one for "points of connection" (p. 16).
 - **Allow contradiction.** Harjo calls each person a "complex, contradictory story" (p. 16). Untidy lists are fine.
 - **Return to the lists when you compare yourself with other writers.** Look for what only you can tell (p. 16).
 - **Be specific.** The guide says that strength lies in specificity (p. 16).
@@ -42,7 +42,7 @@ MasterClass staff wrote most of the text around short quotes from Harjo. Where t
 - **Go past the visual.** Use sound, touch, smell, and taste too, so that the reader lives the poem and does not only understand it (p. 19).
 - **Know the two kinds of image.** A literal image depicts a thing exactly. A figurative image shows what the thing is like. Simile, metaphor, and personification are figurative (p. 19).
 - **Do not announce beauty.** The phrase "beautiful meadow" asks the reader to believe you, but it gives no experience. Supply the experience (p. 19).
-- **Use metaphor to transform and simile to be economical.** Both work best when the link surprises (p. 19).
+- **Use metaphor to transform and simile to be economical.** A strong simile makes a link that surprises the reader (p. 19).
 
 The guide then gives a three-part revision pass (p. 20):
 
@@ -72,20 +72,22 @@ The guide then gives a three-part revision pass (p. 20):
 
 ### Use poetry to change a narrative
 
-Harjo writes that Native people are rarely found in America's story about itself (p. 30). Her laureate project, *Living Nations, Living Words*, maps the country through Native poets (p. 30). The craft lesson is that editing, gathering, and mapping other voices is also a writer's work.
+Harjo writes that Native people are rarely found in America's story about itself (p. 30). Her laureate project, *Living Nations, Living Words*, maps the country through Native poets (p. 30). This wiki's lesson from it: to edit, gather, and map other voices is also a writer's work.
 
 ## Exercises
+
+The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 
 - **Plot your creative lineage** (p. 13). Name the poem, song, or story that made you want to write. Research who inspired it. Then find whom it inspired, and see how you connect to them. Trains reading and belonging.
 - **Two lists** (p. 16). Free-associate on "boundaries" and "points of connection". Trains personal subject matter.
 - **Explore a personal artifact** (p. 17). Choose an object at home. Describe its shape, feel, and history. Then write the memory that it triggers, with places, people, and sensations. Ask who you are in relation to it. Finish with a freewrite. Trains concrete detail and memory.
-- **Construct a visceral metaphor** (p. 21). This is the most demanding exercise in the guide.
+- **Construct a visceral metaphor** (p. 21). This wiki finds it the most demanding exercise in the guide.
   1. List images for five abstract words: anger, comfort, patience, clarity, and confusion.
   2. Keep the five images with the most charge.
   3. Add concrete detail for at least one sense, until the abstract word is not needed.
   4. Add a second layer for each: an era, place, object, person, or animal that is very unlike the image.
   5. Take your favorite, and use metaphor to turn it into the opposite state.
-  The result may be strange. It should make sense to the body before the mind.
+  The result may be strange. It should make sense to the body, and not to the rational mind.
 - **Discover function in form** (p. 24).
   1. Read the poem aloud, and break lines where your ear wants them.
   2. If it has several stanzas, make it one. If it has one, break it up. Ask what you gain or lose.
@@ -104,10 +106,10 @@ Harjo writes that Native people are rarely found in America's story about itself
 
 ## Distinctive positions
 
-- Influence is kinship (p. 10). [[billy-collins]] also builds a voice from other poets, but he calls it stealing ([[collins-class-workbook]], p. 15).
-- Silence at the desk can be useful, because you may still have more to learn (p. 27). [[amanda-gorman]] treats block mainly as fear, and answers it with quantity ([[gorman-class-guide]], p. 26).
-- Nobody else can write your poem (p. 16). This is the guide's answer to envy and self-doubt.
-- A poem should make sense in the "sensory body" before the rational mind (p. 21).
+- Influence is kinship (p. 10). [[billy-collins]] also says that your voice comes from other poets, but he uses the word "steal" for what you learn from them ([[collins-class-workbook]], p. 15).
+- Silence at the desk can be useful, because you may still have more to learn (p. 27). [[gorman-class-guide]] treats block mainly as fear, and answers it with quantity and daily practice (p. 26). The two guides agree on the next step: go out, notice things, and write them down (this guide, p. 27; [[gorman-class-guide]], p. 27).
+- Nobody else can write your poem (p. 16). This is the guide's answer when you feel small beside other writers.
+- In the metaphor exercise, the result should make sense in the "sensory body", and not in the rational mind (p. 21).
 
 ## Concepts
 

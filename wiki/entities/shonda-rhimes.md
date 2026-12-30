@@ -13,22 +13,22 @@ tags: [television, screenwriting, showrunner, pilot, character]
 
 ## Overview
 
-Rhimes was born in 1970 and grew up in Chicago. She first wanted to write novels. She studied English and film at Dartmouth, and then took a Master of Fine Arts at USC ([[rhimes-class-guide]], p. 2). She wrote films before television. Her first pilot, about war correspondents, was not picked up ([[rhimes-class-guide]], p. 56).
+Rhimes was born in 1970 and grew up in Chicago. She first wanted to write novels. She studied English and film at Dartmouth, and then took a Master of Fine Arts at USC ([[rhimes-class-guide]], p. 2). She wrote several film scripts before she got the chance to write for television. Her first pilot, about war correspondents, was not picked up ([[rhimes-class-guide]], p. 56).
 
-She teaches from character outward. Understand the people, and the structure becomes easier to find ([[rhimes-class-guide]], p. 10).
+For her, the characters drive everything. Understand the people, and the structure becomes easier to find ([[rhimes-class-guide]], p. 10).
 
 ## How she works
 
-- She lets an idea incubate, and then writes a beat sheet, an outline, and the script in order. She pictures the last scene first ([[rhimes-class-guide]], pp. 26, 28).
-- She plans a season by theme. Each episode has one theme that every story tests ([[rhimes-greys-anatomy-story-bible]], pp. 6-19).
-- She writes several openings and picks one ([[rhimes-scandal-alternative-openings]]).
-- She keeps strong act endings and revises the scenes between them ([[rhimes-scandal-pilot-final]], pp. 5-81).
+- She recommends a beat sheet and an outline before the script. She pictures the last scene to help her structure an episode ([[rhimes-class-guide]], p. 26). She writes the episode in order ([[rhimes-class-guide]], p. 28).
+- In her *Grey's Anatomy* bible, each episode has one named theme. This wiki reads the stories in an episode as versions of that theme ([[rhimes-greys-anatomy-story-bible]], pp. 6-19).
+- She wrote three alternative openings for the *Scandal* pilot ([[rhimes-class-guide]], p. 30). The three survive in one file ([[rhimes-scandal-alternative-openings]], pp. 1-18).
+- She kept the five acts of the *Scandal* pilot, and revised scenes inside them. Compare the early draft ([[rhimes-scandal-pilot-early-draft]], pp. 2-65) with the final draft ([[rhimes-scandal-pilot-final]], pp. 5-81).
 
 ## Key facts
 
-- **Known for teaching:** the ending test for TV ideas ([[rhimes-class-guide]], p. 7), five-act structure (p. 23), the audience's guide (p. 30), and episode two as a second pilot (p. 42).
-- **On the page:** fast talk, repeated slogans, long speeches set against silence, and secrets held to the end of an act ([[rhimes-scandal-301-script]], pp. 5-8).
-- **Practice differs from the rule.** Episode 301 has six acts ([[rhimes-scandal-301-script]], pp. 4-77).
+- **Main lessons in her class:** the ending test for TV ideas ([[rhimes-class-guide]], p. 7), five-act structure ([[rhimes-class-guide]], p. 23), the audience's guide ([[rhimes-class-guide]], p. 30), and episode two as a second pilot ([[rhimes-class-guide]], p. 42).
+- **On the page:** in the hangar scene, Rowan's long speeches stand against Olivia's silence. She must repeat a family rule, "Twice as good" ([[rhimes-scandal-301-script]], pp. 5-8).
+- **Practice varies.** The guide calls about five acts typical for a network hour ([[rhimes-class-guide]], p. 23). Episode 301 has six ([[rhimes-scandal-301-script]], pp. 4-77).
 
 ## Appears in
 
@@ -43,5 +43,5 @@ She teaches from character outward. Understand the people, and the structure bec
 
 ## Contradictions / open questions
 
-- The order of the *Scandal* alternative openings and the early draft is not stated. The text suggests that two of the openings came first ([[rhimes-scandal-alternative-openings]], pp. 7, 13).
-- The *Grey's Anatomy* bible continues from the pilot's story, so it may be later than the first pilot draft ([[rhimes-greys-anatomy-story-bible]], pp. 6, 8).
+- The order of the *Scandal* alternative openings and the early draft is not stated. This wiki's reading is that two of the openings came first ([[rhimes-scandal-alternative-openings]], pp. 7, 13).
+- The *Grey's Anatomy* bible continues from the pilot's story, so this wiki thinks that it may be later than the first pilot draft ([[rhimes-greys-anatomy-story-bible]], pp. 6, 8).

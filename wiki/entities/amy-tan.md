@@ -9,13 +9,13 @@ tags: [writer, memory, fiction, memoir, adaptation]
 
 # Amy Tan
 
-> The author of *The Joy Luck Club*, who teaches writers to use the emotion of memory to reach the truth in fiction.
+> The author of *The Joy Luck Club*, who teaches writers to use the emotion of memory to reach the truth in fiction ([[tan-class-guide]], pp. 5-6).
 
 ## Overview
 
 Tan was born in Oakland, California, in 1952, to Chinese parents ([[tan-class-guide]], p. 5). Her mother was troubled and at times violent. Her father and older brother died within six months, while she was in high school. Later, she had to identify the body of a murdered roommate ([[tan-class-guide]], pp. 5-6). She draws on the feelings from these events and does not retell them directly ([[tan-class-guide]], p. 6).
 
-She was a busy freelance business writer when she began fiction on the side, in her early thirties. She pinned up her rejection letters to get used to them ([[tan-class-guide]], p. 5). She planned *The Joy Luck Club* as a story collection, not a novel ([[tan-class-guide]], p. 15).
+She was a busy freelance business writer when she began fiction on the side, in her early thirties. She pinned up her rejection letters to harden herself against rejection ([[tan-class-guide]], p. 5). She planned *The Joy Luck Club* as a story collection, not a novel ([[tan-class-guide]], p. 15).
 
 She draws and keeps a nature journal, partly to train her eye ([[tan-class-guide]], pp. 16-17, 21).
 
@@ -35,7 +35,7 @@ She draws and keeps a nature journal, partly to train her eye ([[tan-class-guide
 
 ## Relationships
 
-- [[judy-blume]] — also turns personal memory into fiction ([[blume-class-guide]], pp. 5, 9).
+- [[judy-blume]] — also uses the feelings of her own past in fiction ([[blume-class-guide]], pp. 5, 9).
 - [[salman-rushdie]] — she recommends *Midnight's Children* for characters who mirror history ([[tan-class-guide]], p. 24).
 - [[joyce-carol-oates]] — the guide lists her among the writers who shaped the short story ([[tan-class-guide]], p. 15).
 - [[david-sedaris]] — he also has a species named after him ([[tan-class-guide]], p. 22).

@@ -19,7 +19,7 @@ tags: [drama, plot, scenes, dialogue, screenwriting, playwriting, structure, aud
 
 Mamet builds on Aristotle's *Poetics*. A hero wants one thing. An event starts the hunt for it. Each attempt fails and makes things worse, until the opening question is answered. Everything that does not move the story toward that answer goes out: backstory, setting, narration, exposition, and favorite scenes.
 
-He is as strict about the writer's life. You learn by writing plays, showing them to a paying audience, and being embarrassed.
+He is as strict about the writer's life. You learn by writing plays, showing them to an audience, and being embarrassed.
 
 The guide has chapter reviews, optional activities, and assignments. It recommends reading *American Buffalo*, *Glengarry Glen Ross*, and *Oleanna* first (p. 3).
 
@@ -43,14 +43,14 @@ The guide has chapter reviews, optional activities, and assignments. It recommen
 
 ### Ideas (p. 11)
 
-- Daydreams are story ideas. Your own life is like other lives, but different enough to interest people.
+- Daydreams are story ideas. Mamet finds his own life like other lives, but different enough to interest people.
 - *American Buffalo* came from poker games with shady locals. *Oleanna* came from campus tension over sexual harassment.
 - He does not insert themes on purpose. They come from his life.
 - Writing a drama is like analyzing a dream in reverse. Trust that the story is there.
 
 ### Character (p. 14)
 
-- Character is **habitual action**. There is nothing more to a character than what they do.
+- Mamet cites Aristotle: character is **habitual action**. There is nothing more to a character than what they do.
 - Give each one an objective. Even their speech is an attempt to get something.
 - Backstory is a way to put off writing.
 - Do not force a character to change. That manipulates the audience.
@@ -68,15 +68,15 @@ The guide has chapter reviews, optional activities, and assignments. It recommen
 ### Case study: *American Buffalo* (pp. 21-23)
 
 - Donny runs a junk shop, and wants to teach young Bobby to be a man. Teach, the antagonist, plays on Donny's worry to push Bobby out of a robbery (pp. 21-22).
-- The premise is "I have to teach my son". The end is that the lesson nearly kills him (p. 22).
+- The premise is "I have to teach my son". The end is that the best way to teach him is to kill him (p. 22).
 - The coin works like the knife. It triggers the plan, then becomes the reason to drop Bobby, and then becomes Bobby's attempt to make amends (p. 23).
 - In tragedy, people with mostly good intentions ruin each other. The end is surprising and inevitable (p. 21).
 
 ### Case study: *Glengarry Glen Ross* (pp. 25-26)
 
 - He starts a scene in the middle of a talk. Eavesdropping on something unclear makes people listen (p. 25).
-- Ricky Roma's speech hides its purpose until the last lines, when he introduces himself as a salesman (p. 25).
-- Tragedy brings reversal, recognition, fear, and pity. Drama, in his narrower sense, shows a slice of life, and only some things change (p. 25).
+- Ricky Roma's speech hides its purpose until the end, when he says that he is talking about investing in land. Only then does he give his name (p. 25).
+- Tragedy brings reversal, recognition, fear, and pity. Drama, in his narrower sense, shows a slice of life, and things change somewhat (p. 25).
 - A **gang drama** has many protagonists, usually in one profession (p. 26).
 - He uses no narration. The audience works out from the talk why the sales leads matter (p. 26).
 
@@ -91,7 +91,7 @@ The guide has chapter reviews, optional activities, and assignments. It recommen
 ### Narration and exposition (p. 32)
 
 - Your job is to be interesting, not informative.
-- If you narrate, people may understand, but they stop caring.
+- Narration can make a story clear, but it costs you the audience's interest.
 - Two characters who discuss an event offstage are "the death of drama".
 - A good play works on the radio, so setting needs few words.
 - Fix problems on day one. Do not write what you do not intend to shoot.
@@ -107,7 +107,7 @@ Answer three questions for every scene:
 
 - Ask whether the *audience* would miss the scene. Whether you would miss it does not matter.
 - Cut the "obligatory" scene, in which people explain why the goal matters.
-- If a scene bores you, actors, director, and designer will all try to rescue it, and make it worse.
+- If a scene bores you, actors, director, and designer will all try to do more with it, and you do not want that.
 
 ### Process (p. 38)
 
@@ -121,20 +121,20 @@ Answer three questions for every scene:
 
 ### The audience and the truth (pp. 41-45)
 
-- An audience is never stupid as a group. You can force an ovation, but not a laugh or a gasp (p. 41).
+- Mamet says that he has never met an audience that was unintelligent as a group. You can force an ovation, but not a laugh or a gasp (p. 41).
 - Do not flatter people (p. 41).
-- You have two teachers: the audience, which speaks, and the blank page, which is silent (p. 41).
+- You have two teachers: the audience, which speaks, and the blank page, which is silent. Mamet adapts this from a lesson in the Quran about two teachers (p. 41).
 - Writing feels more like discovery than creation (p. 41).
 - All drama is about something hidden. In *American Buffalo*, Teach's lie is that only he can show Donny the truth (p. 44).
 
 ### Actors (p. 47)
 
-- An actor should hit the mark, look the other person in the eye, and tell the truth.
+- Mamet takes his test for actors from Jimmy Cagney: hit the mark, look the other person in the eye, and tell the truth.
 - When you cast, ask the actor to do an action, and see if they can.
 
 ### The life (p. 50)
 
-- Put on your own play in the garage. Nobody will come to mentor you.
+- Put on your own play in the garage. Nobody will be your mentor, though many people will offer.
 - If you have something to fall back on, show business does not want you.
 - Do one thing for your art and one for your business every day.
 - Doubt stays for the whole career.
@@ -165,7 +165,7 @@ Answer three questions for every scene:
 ## Examples worth studying
 
 - *Oedipus Rex*: the hero hunts for the cause of the plague and finds that he is the cause (p. 16).
-- *Othello*: Iago as the model for Teach (p. 23).
+- *Othello*: Mamet compares the way Teach manipulates Donny with the way Iago plays Othello (p. 23).
 - Buster Keaton's gags: each ending is inevitable and surprising (p. 32).
 - *Spartan* (2004): Mamet's own film without narration (p. 32).
 - *Munich* (2005): the staircase talk is his example of a useless obligatory scene (p. 35).
@@ -173,12 +173,12 @@ Answer three questions for every scene:
 
 ## Distinctive positions
 
-- **There is no such thing as character** apart from action, and backstory is delay (p. 14). [[patterson-class-guide]] asks for a list of 20 traits (p. 23).
+- **There is no such thing as character** apart from action, and backstory is delay (p. 14). [[patterson-class-guide]] asks for a list of 20 traits, and then tells you to discard 17 (p. 23).
 - **Drama must not teach** (p. 5). Compare writers who write for social change, such as [[roxane-gay]].
 - **Plot is all that there is** (p. 16).
-- **Dialogue is optional** (p. 29). This comes from a writer who is famous for it (p. 2).
-- **Endless outlining is avoidance, but a failed outline dooms the work** (p. 38). The limit is one page.
-- **Only a paying audience can teach you** (p. 32). [[patterson-class-guide]] sends drafts to honest friends (p. 12).
+- **A gift for dialogue is optional** (p. 29). This comes from a writer who is famous for it (p. 2).
+- **Endless outlining is avoidance, but a failed outline dooms the work** (p. 38). His own test is a plot that fits fifteen lines on one page (p. 16).
+- **You cannot learn drama without an audience** (p. 41), and a paying audience is the only cure for exposition (p. 32). [[patterson-class-guide]] sends drafts to honest friends (p. 12).
 
 ## Concepts
 
@@ -187,7 +187,7 @@ Answer three questions for every scene:
 - [[character-development]] — character as habitual action.
 - [[dialogue]] — speech as an attempt to get something.
 - [[conflict-and-stakes]] — the second scene question: what failure costs.
-- [[writing-for-stage-and-screen]] — no narration, little setting, and trust in the actor.
+- [[writing-for-stage-and-screen]] — no narration, little setting, and a simple test for actors.
 - [[outlining-and-planning]] — fifteen lines, index cards, and the three-minute pitch.
 - [[finding-ideas]] — daydreams, and situations without solutions.
 - [[endings]] — surprising and inevitable.
@@ -203,5 +203,5 @@ Answer three questions for every scene:
 
 - [[david-mamet]] — the teacher.
 - [[rhimes-class-guide]] — another guide to writing for the screen.
-- [[patterson-honeymoon-outline]] — the gun in the blue box works much like the knife. It returns with a new meaning.
+- [[patterson-honeymoon-outline]] — this wiki's comparison: the gun in the blue box returns late in the story, much like the knife ([[patterson-honeymoon-outline]], pp. 4, 24).
 - [[woodward-class-guide]] — Woodward collects facts. Mamet says that drama has nothing to do with information (p. 32).

@@ -17,9 +17,9 @@ tags: [television, pilot, pitching, structure, character, dialogue, revision, ca
 
 ## Summary
 
-The guide follows one project through every stage: idea, premise, story bible, research, characters, pitch, beat sheet, outline, pilot, edit, and series. One belief runs through all of it. Character decides plot, structure, and dialogue (pp. 10, 16, 42).
+The guide follows one project through every stage: idea, premise, story bible, research, characters, pitch, beat sheet, outline, pilot, edit, and series. For Rhimes, the characters drive everything (p. 10). The guide returns to this in its advice on structure, plot, and dialogue (pp. 10, 33, 42).
 
-The guide summarizes video lessons. Each chapter also lists subchapter titles, and the text does not explain all of them. Examples are "Killing a Character" (p. 18) and "Sex Scenes" (p. 50). Twenty-eight of the 64 pages are blank note pages.
+MasterClass staff wrote the guide as a summary of video lessons. Where a sentence below names Rhimes, the guide reports her. The other advice is the guide's. Each chapter also lists subchapter titles, and the text does not explain all of them. Examples are "Killing a Character" (p. 18) and "Sex Scenes" (p. 50). Twenty-eight of the 64 pages are blank note pages.
 
 Seven companion documents show the method in use: see Connections.
 
@@ -44,7 +44,7 @@ Seven companion documents show the method in use: see Connections.
 - An **idea** is a subject: a show about surgical interns. A **premise** names whose story it is and what it is about: female interns, Meredith Grey at the center, friendship, competition, and living up to potential.
 - State the premise in a few sentences. A listener must then understand the show.
 - Understand the characters and their journeys first. The structure becomes easier to find.
-- Use the time before production to put workable episode ideas in the story bible.
+- Use the time that you have now to put workable episode ideas in the story bible.
 - Do not get stuck on titles or names.
 
 ### Research (p. 13)
@@ -60,9 +60,9 @@ Seven companion documents show the method in use: see Connections.
 - Be specific. Specific details define a character.
 - Check how you write people of another gender, and adjust.
 - Build the ensemble together. Ask how each person relates to, or affects, the main character.
-- Make characters act and decide, for better or worse. Do not let them only react.
+- Where possible, make characters decide their own fate, for better or worse. Do not let them only react.
 - Let change come naturally. Ask what the next natural step is, what the person wants, and what the person needs.
-- Use visual markers to show a character. Rhimes uses what people drink.
+- Use visual markers to show a character. Rhimes uses alcohol in this way.
 
 ### Pitch (p. 20)
 
@@ -81,7 +81,7 @@ Seven companion documents show the method in use: see Connections.
 
 ### Structure (p. 23)
 
-A network hour has about five acts of about 11 pages each:
+A network hour typically has about five acts of about 11 pages each. Rhimes gives each act a job:
 
 | Act | Job |
 |---|---|
@@ -98,10 +98,10 @@ A network hour has about five acts of about 11 pages each:
 
 - Let the idea incubate. Then write a **beat sheet** (the key moments in each act), then an **outline** (the scenes in each act), then the script.
 - A detailed outline makes the script easier.
-- Rhimes pictures the last scene first. It tells her what each act must do.
+- Rhimes pictures the last scene first. It helps her to decide what each act must do.
 - A theme can hold an episode together. It shaped early *Grey's Anatomy* episodes.
 - Write every day, as a runner trains. Find rituals that help you start.
-- Keep two projects open. When one stops, work on the other.
+- If you are often blocked, keep two projects open. When one stops, work on the other.
 - Rhimes writes an episode in order. You may jump between scenes. Progress is what matters.
 
 ### The pilot (pp. 30, 36)
@@ -109,7 +109,7 @@ A network hour has about five acts of about 11 pages each:
 - Give the audience a guide, so that exposition stays hidden. The interns do this in *Grey's Anatomy*, and Quinn does it in *Scandal*.
 - The opening must grab the viewer and say something important about the show. Rhimes wrote three alternative openings for *Scandal*.
 - Think of setting as a meaningful place, not a location on a map. *Grey's Anatomy* starts in Meredith's mother's house.
-- Find the most extreme thing that can happen to your characters. Make it happen, and continue from there.
+- Imagine the furthest that events could push your characters. Put that event in the script, and let the story grow from it.
 - An audience accepts a lot when character motivates it.
 - Avoid anything that you have seen or heard before.
 - People who share a past must not talk like strangers.
@@ -122,7 +122,7 @@ A network hour has about five acts of about 11 pages each:
 - People rarely say exactly what they mean. Do not write the subtext as dialogue.
 - Real speakers leave sentences unfinished and interrupt. Listen for this.
 - Give each character a separate speech pattern. Compare Cristina and George.
-- Silence is dialogue too. In episode 301, Olivia cannot finish a sentence while her father scolds her. That shows both respect and fear.
+- Silence is dialogue too. In episode 301, Olivia cannot get a sentence out while her father scolds her. Rhimes says that the silence shows Olivia's lack of power, and both respect and fear.
 
 ### Edit (p. 40)
 
@@ -143,7 +143,7 @@ A network hour has about five acts of about 11 pages each:
 - Your best asset is your own original writing. Nobody has to hire you first (p. 46).
 - In a writers' room, talk. If you are unsure, volunteer to write on the whiteboard. Pitch the character's natural next step, not an exciting event (p. 48).
 - Write clear action lines for the crew. Learn budgets and schedules from the line producer. Check actors carefully before you hire them (p. 50).
-- A showrunner has final creative and management authority. The main task is still a good story in each episode (p. 52).
+- A showrunner has overall creative and management authority. The main task is still a good story in each episode (p. 52).
 - Celebrate good moments. Reject "work/life balance". If you are in the room, you belong there (p. 54).
 - Rhimes's first pilot, about war correspondents, was not picked up. She continued (p. 56).
 
@@ -182,7 +182,7 @@ The "Take It Further" boxes add more study. Compare *Orange Is the New Black* wi
 - Use every idea this season (p. 42).
 - "Work/Life Balance Does Not Exist" is a subchapter heading (p. 54).
 - The subchapter list ranks a job above film school (p. 46).
-- Daily writing defines a writer (p. 54). This is a strict test, and other teachers may reject it.
+- Daily writing defines a writer. The daily amount can be small, and need not be good (p. 54). The guide is less strict in an earlier chapter: it accepts a schedule of one long weekend of writing (p. 28).
 
 ## Concepts
 

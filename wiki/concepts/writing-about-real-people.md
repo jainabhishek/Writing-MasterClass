@@ -26,7 +26,7 @@ This page reports writers' views and practice. It is not legal advice.
 - **Show the piece first (Sedaris).** Give it to the family member. Ask what to change or remove. Leave guarded secrets alone ([[sedaris-class-guide]], p. 22).
 - **Be harder on yourself (Sedaris).** Make the narrator the main target of the joke ([[sedaris-class-guide]], pp. 7, 20).
 - **Change the obvious (Oates).** Keep the elements that matter to the story. Alter the details that identify the person ([[oates-class-workbook]], p. 29).
-- **Describe sparingly (Gladwell).** Elaborate description can show your bias ([[gladwell-class-guide]], p. 35).
+- **Describe sparingly (Gladwell's guide).** Elaborate description can show your bias ([[gladwell-class-guide]], p. 35).
 - **Set terms early (Bob Woodward).** Make clear that you are a journalist and not a friend ([[woodward-class-guide]], p. 26). Then honor the ground rules (p. 22).
 - **Ask the critics (Woodward).** Seek comment from people who are likely to object ([[woodward-class-guide]], p. 16).
 - **Expect a response (N. K. Jemisin).** Her guide says that people affected by a real war may answer you. Do your best to avoid insensitivity, but do not let the risk stop you ([[jemisin-class-guide]], p. 32).
@@ -46,7 +46,7 @@ As the wiki reads them, the reasons differ. Sedaris protects a relationship. Woo
 ### Name them, or disguise them?
 
 - Oates favors a deep disguise ([[oates-class-workbook]], p. 29). In her story based on a real murderer, she moved the focus from the killer to the victim ([[oates-class-workbook]], pp. 40, 43).
-- Sedaris names his family ([[sedaris-class-guide]], p. 22), and Woodward names public figures ([[woodward-class-guide]], p. 47).
+- Sedaris names his sisters ([[sedaris-class-guide]], p. 37), and Woodward names public figures ([[woodward-class-guide]], p. 47).
 
 **When each suits you (the wiki's suggestion).** Name people if truth is the point and you can support each claim. Otherwise, disguise them fully.
 
@@ -59,7 +59,7 @@ As the wiki reads them, the reasons differ. Sedaris protects a relationship. Woo
 
 Both views appear in one article. That makes it a good test for your own rule.
 
-**The narrator shares the blame.** At the end of "The Spirit World", Sedaris shuts a door on his sister Tiffany. He does not excuse himself ([[sedaris-class-guide]], p. 37).
+**The narrator shares the blame.** At the end of "The Spirit World", Sedaris tells a guard to shut a door on his sister Tiffany. His family tells him not to be hard on himself, and he doubts their comfort ([[sedaris-class-guide]], p. 37).
 
 **Terms are discussed aloud.** In the Obama interview, Woodward and the president talk about how the quotes may be used ([[woodward-obama-interview]], p. 18). Woodward also says that it is unfair to hold material and not ask him about it (p. 20).
 

@@ -12,9 +12,9 @@ tags: [suspense, pacing, clues, misdirection, red-herrings, cliffhangers, chapte
 
 ## What the writers agree on
 
-- **Suspense comes from questions.** Patterson calls questions that readers must have answered one of the biggest secrets ([[patterson-class-guide]], p. 39). Atwood wants the reader to keep asking what will happen to these people ([[atwood-class-guide]], p. 69). Brown treats each question as a promise ([[brown-class-guide]], p. 54).
-- **You control when the reader knows.** Brown defines suspense as control of information ([[brown-class-guide]], p. 54). Gladwell says of a sad fact that *when* you tell it makes the difference ([[gladwell-class-guide]], p. 25).
-- **End on a push.** Patterson says that something must propel you into the next chapter ([[patterson-class-guide]], p. 36). Stine ends most chapters on a cliffhanger ([[stine-class-guide]], p. 15). Atwood uses small cliffhangers to carry readers through the middle ([[atwood-class-guide]], p. 69).
+- **Suspense comes from questions.** Patterson calls questions that readers must have answered one of the biggest secrets ([[patterson-class-guide]], p. 39). Atwood's guide tells you to keep readers asking what comes next for the characters ([[atwood-class-guide]], p. 69). Brown's guide treats each question as a promise ([[brown-class-guide]], p. 54).
+- **You control when the reader knows.** Brown's guide defines suspense as control of information ([[brown-class-guide]], p. 54). Gladwell says of a sad fact that *when* you tell it makes the difference ([[gladwell-class-guide]], p. 25).
+- **End on a push.** Patterson says that at the end "something has to propel you into the next chapter" ([[patterson-class-guide]], p. 36). Stine ends most chapters on a cliffhanger ([[stine-class-guide]], p. 15). Atwood's guide suggests small cliffhangers to carry readers through the middle ([[atwood-class-guide]], p. 69).
 
 ## Methods to try
 
@@ -23,12 +23,12 @@ tags: [suspense, pacing, clues, misdirection, red-herrings, cliffhangers, chapte
 - **Baldacci: think "anticipation".** He tells writers to drop the words tension and suspense ([[baldacci-class-workbook]], p. 37). His roller coaster climbs slowly, waits at the top, and then drops (p. 40).
 - **Brown: three C's.** Use a contract, a clock, and a crucible, which is a box with no exit ([[brown-class-guide]], p. 8). If the story takes two weeks, try one (p. 55).
 - **Brown: the pulse.** During a calm talk, add one short line that recalls the danger ([[brown-class-guide]], p. 59).
-- **Gladwell: use both tools.** In suspense, readers know that something is coming, but not when. In surprise, they did not know that it was coming ([[gladwell-class-guide]], p. 9).
+- **Gladwell's guide: use both tools.** In suspense, readers know that something is coming, but not when. In surprise, they did not know that it was coming ([[gladwell-class-guide]], p. 9).
 
 **Clues and misdirection**
 
-- **Baldacci: hide clues in plain sight.** At the end, the reader must be able to look back and find them ([[baldacci-class-workbook]], p. 39).
-- **His workbook: misdirect in three steps.** Raise a question, suggest a wrong answer through a character, and then reveal the truth and its cost ([[baldacci-class-workbook]], p. 43).
+- **Baldacci's workbook: hide clues in plain sight.** A reader who looks back from the end should be able to find them ([[baldacci-class-workbook]], p. 39).
+- **The same workbook: misdirect in three steps.** Raise a question, suggest a wrong answer through a character, and then reveal the truth and its cost ([[baldacci-class-workbook]], p. 43).
 - **Stine: plant three false leads,** and find a way to take away the phone ([[stine-class-guide]], pp. 17-18).
 
 **Chapter hooks**
@@ -41,25 +41,25 @@ tags: [suspense, pacing, clues, misdirection, red-herrings, cliffhangers, chapte
 
 **Should the reader know more than the hero?**
 
-- *Know less.* Stine says that the secret to suspense is the unknown. Stay inside one frightened head ([[stine-class-guide]], p. 31).
-- *Know more.* Atwood's example is *Dracula*, where we wait for a character to learn what we know ([[atwood-class-guide]], p. 21). Brown's guide says that thrillers usually do this, and that most mysteries do not ([[brown-class-guide]], p. 55).
+- *Know less.* Stine's guide builds suspense on what the character does not know. Stay inside one frightened head ([[stine-class-guide]], p. 31).
+- *Know more.* Atwood's guide gives *Dracula* as an example: we wait for a character to learn what we know. It adds that you can turn this around, as Agatha Christie did ([[atwood-class-guide]], p. 21). Brown's guide says that thrillers usually do this, and that most mysteries do not ([[brown-class-guide]], p. 55).
 
 *This wiki's suggestion:* hide the danger when you want fear or curiosity. Show it when you want dread. Brown's guide says that one novel may use both, page by page ([[brown-class-guide]], p. 55).
 
 **Does danger need speed or slowness?**
 
 - *Speed.* Patterson's guide praises the "rapid-fire pace" of his outline ([[patterson-class-guide]], p. 18). Brown compresses time ([[brown-class-guide]], p. 55).
-- *Slowness.* Stine slows the action when something bad is about to happen ([[stine-class-guide]], p. 31). Baldacci slows down at the peak of an action scene ([[baldacci-class-workbook]], p. 61).
+- *Slowness.* Stine's guide slows the action when something bad is about to happen ([[stine-class-guide]], p. 31). Baldacci slows down at the peak of an action scene ([[baldacci-class-workbook]], p. 61).
 
 These fit together if you separate two levels. *This wiki's suggestion:* go fast between events, with short chapters and little time. Go slow inside the one moment that the reader fears.
 
-**Is a false scare fair?** Stine defends it. He has ended hundreds of chapters with a hero who is grabbed from behind by a friend, and he knows that some writers call it cheap ([[stine-class-guide]], p. 15). Brown's guide warns that readers lose faith if you do not deliver ([[brown-class-guide]], pp. 59-60). *This wiki's suggestion:* a false scare must change something, or soon be followed by a real one.
+**Is a false scare fair?** Stine defends it. He has ended hundreds of chapters with a hero who is grabbed from behind by a friend, and he says that it is worth it, because children keep reading. His guide admits that some writers may call cliffhangers a cheap trick ([[stine-class-guide]], p. 15). Brown's guide warns that readers lose faith if you do not deliver ([[brown-class-guide]], pp. 59-60). *This wiki's suggestion:* a false scare must change something, or soon be followed by a real one.
 
 ## Seen in the drafts
 
 - **Six ways to end a chapter.** The *Honeymoon* outline ends entries on a question ([[patterson-honeymoon-outline]], p. 3), a reveal (p. 5), an interruption (p. 13), a cut in mid-scene (p. 10), an ironic line (p. 11), and a threat (p. 24).
 - **One event, several chapters.** The first murder and its cover-up fill four entries ([[patterson-honeymoon-outline]], pp. 6-7).
-- **A ritual becomes a warning.** Nora cooks omelets before each murder ([[patterson-honeymoon-outline]], pp. 6, 13). When she cooks them for O'Hara, only the reader worries (p. 23).
+- **A ritual becomes a warning.** Nora cooks omelets before each murder ([[patterson-honeymoon-outline]], pp. 6, 13). When she cooks them for O'Hara, the reader knows what may follow (p. 23).
 - **Cry wolf.** Katie's first emergency call is false ([[rhimes-greys-anatomy-pilot]], pp. 22-23). At the next one Meredith walks slowly, and it is real (p. 26).
 - **Red herrings are planned as such.** Baldacci marks one on the first page of his notes for *The Fix* ([[baldacci-the-fix-outline]], p. 1). Later he lists nine clues to return to (p. 30).
 - **Your discarded idea can mislead the reader.** In his first note the woman is the shooter ([[baldacci-the-fix-outline]], p. 1). In the book, we watch the woman, and the man fires ([[baldacci-class-workbook]], p. 37).

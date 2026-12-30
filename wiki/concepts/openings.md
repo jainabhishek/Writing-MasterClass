@@ -12,34 +12,34 @@ tags: [openings, first-lines, hooks, prologue, revision]
 
 ## What the writers agree on
 
-- **Raise a question at once.** Atwood wants a first page that makes the reader want to know more ([[atwood-class-guide]], p. 53). Patterson says to involve the reader quickly ([[patterson-class-guide]], p. 27). Rhimes wants an opening that grabs the viewer ([[rhimes-class-guide]], p. 30).
-- **Make the opening fit the story that follows.** For Rhimes, it must say something important about the show ([[rhimes-class-guide]], p. 30). Rushdie's guide calls a first line a contract for a certain kind of story ([[rushdie-class-guide]], p. 6).
-- **Go lightly on explanation.** Atwood warns against overloading the reader ([[atwood-class-guide]], p. 53). Rhimes gives the audience a guide figure, so that facts arrive without a lecture ([[rhimes-class-guide]], p. 30).
-- **Write several.** Atwood asks for seven opening lines ([[atwood-class-guide]], p. 54), Patterson for five ([[patterson-class-guide]], p. 27), and Rhimes for four scenes ([[rhimes-class-guide]], p. 31).
+- **Raise a question at once.** Atwood's guide wants a first page that makes the reader curious ([[atwood-class-guide]], p. 53). One of Patterson's lesson titles is "Involve the Reader Quickly" ([[patterson-class-guide]], p. 27). Rhimes's guide wants an opening that grabs the viewer ([[rhimes-class-guide]], p. 30).
+- **Make the opening fit the story that follows.** Rhimes's guide says that it must tell viewers something important about the show ([[rhimes-class-guide]], p. 30). Rushdie's guide calls a first line a contract for a certain kind of story ([[rushdie-class-guide]], p. 6).
+- **Go lightly on explanation.** Atwood's guide warns against overloading the reader ([[atwood-class-guide]], p. 53). Rhimes gives the audience a guide figure, so that facts arrive without a lecture ([[rhimes-class-guide]], p. 30).
+- **Write several.** Atwood's guide asks for seven opening lines ([[atwood-class-guide]], p. 54), Patterson's for five ([[patterson-class-guide]], p. 27), and Rhimes's for four scenes ([[rhimes-class-guide]], p. 31).
 
 ## Methods to try
 
-- **Baldacci: the Big Pop.** Open on an event that is out of the ordinary for the character. You can mislead the reader, but do not confuse the reader ([[baldacci-class-workbook]], p. 31). He likes to open with a loss, because the reader then expects a response (p. 36).
+- **Baldacci: the Big Pop.** His workbook says to open on an event that is unusual for the character. The reader may follow a false trail, but must not feel lost ([[baldacci-class-workbook]], p. 31). Baldacci likes to open with a loss. The workbook says that the reader then expects revenge (p. 36).
 - **Blume: the different day.** Start on the day when something changes ([[blume-class-guide]], p. 23).
-- **Mamet: the overheard talk.** Start in the middle of a conversation. People listen harder to what they do not yet understand ([[mamet-class-guide]], p. 25).
+- **Mamet: the overheard talk.** He starts a scene of *Glengarry Glen Ross* in the middle of a conversation. His guide says that we listen harder when we are not sure what we hear ([[mamet-class-guide]], p. 25).
 - **Patterson: the odd confession.** Several of his favorite first lines let a voice admit something strange before it explains anything ([[patterson-class-guide]], p. 27).
 - **Brown: the short prologue.** Show the villain, or the violent act that starts the story ([[brown-class-guide]], p. 47). The workbook for Baldacci's class suggests a prologue when the story starts slowly ([[baldacci-class-workbook]], p. 32).
 - **Jemisin's guide: hook with feeling.** If you have no action, open on a strong emotion ([[jemisin-class-guide]], p. 25).
-- **Woodward: choose by form.** The first paragraph of a news story tells the reader what is coming. A book can open inside a pivotal moment and then go back ([[woodward-class-guide]], p. 41).
+- **Woodward's guide: choose by form.** The first paragraph of a news story tells the reader what is coming. A book can open inside a pivotal moment and then go back ([[woodward-class-guide]], p. 41).
 
 ## Where the writers disagree
 
 **How much must the opening establish?**
 
-- *A lot.* Stine's first chapter introduces the main characters, the place, the time, an activity, and the problem ([[stine-class-guide]], p. 30). Brown's beginning must introduce the hero, the villain, the world, and the main question ([[brown-class-guide]], p. 47).
-- *Little.* Atwood wants the reader to want more without a load of information ([[atwood-class-guide]], p. 53). Jemisin's guide says to leave some questions unanswered ([[jemisin-class-guide]], p. 25).
+- *A lot.* Stine's guide says that a *Goosebumps* opener shows most of the main characters and sets up the problem ([[stine-class-guide]], p. 30). Brown's guide says that the beginning must introduce the hero, the villain, the world, and the main question ([[brown-class-guide]], p. 47).
+- *Little.* Atwood's guide wants a curious reader, and not a load of information ([[atwood-class-guide]], p. 53). Jemisin's guide says to leave some questions open. It also says to answer a few of them early, so that the reader is not frustrated ([[jemisin-class-guide]], p. 25).
 
-*Why they differ:* Stine writes for children, who must quickly see what the book is about. *This wiki's suggestion:* establish more when the plot is the attraction. Establish less when the voice is the attraction.
+*Why they differ:* Stine's guide says that his openers establish more than books for adults do. A child then knows what the book is about ([[stine-class-guide]], p. 30). *This wiki's suggestion:* establish more when the plot is the attraction. Establish less when the voice is the attraction.
 
 **When do you write the real opening?**
 
-- *Early.* Baldacci says that if the Big Pop is not right, nothing after it matters ([[baldacci-class-workbook]], p. 31). His workbook puts the first chapter almost above the last (p. 35).
-- *Late.* Atwood expects the true beginning to arrive after you know the book ([[atwood-class-guide]], p. 53). Gladwell says that writers think too much about how to start, and too little about how to end ([[gladwell-class-guide]], p. 37).
+- *Early.* Baldacci says that nobody finishes a book if its Big Pop is wrong ([[baldacci-class-workbook]], p. 31). He ranks the first chapter almost above the last (p. 35).
+- *Late.* Atwood drafts to discover her true beginning, which often differs from the first one that she writes ([[atwood-class-guide]], p. 53). Gladwell's guide says that writers think too much about how to start, and too little about how to end ([[gladwell-class-guide]], p. 37).
 
 The gap is smaller than it looks, because Baldacci's workbook also says to keep returning to the opening ([[baldacci-class-workbook]], p. 32). *This wiki's suggestion:* write a working opening in one sitting. Go on. Judge it when the draft is complete.
 
