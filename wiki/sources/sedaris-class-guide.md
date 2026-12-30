@@ -13,16 +13,16 @@ tags: [humor, personal-essay, diary, memoir, revision, reading-aloud, nonfiction
 
 # David Sedaris Teaches Storytelling and Humor
 
-> A guide to turning daily diary notes into funny, honest personal essays. Its best part follows one essay from a diary entry through several drafts to print.
+> A guide to turning daily diary notes into funny, honest personal essays. It follows one essay from a diary entry through several drafts to print.
 
 ## Summary
 
-Sedaris treats writing as a daily habit and the world as his workplace. The method has five steps:
+Sedaris treats writing as a daily habit and the world as his workplace. This wiki sorts the method into five steps:
 
 1. Go out, talk to strangers, and notice things (pp. 12-14).
 2. Write them in a diary every day (p. 9).
 3. Join a small incident to something larger in your life (pp. 17-19).
-4. Rewrite 12 to 18 times before an editor sees the essay (p. 11).
+4. Rewrite many times. Sedaris writes 12 to 18 drafts before an editor sees the essay (p. 11).
 5. Read it aloud to an audience, mark the reactions, and rewrite again (p. 25).
 
 Two values guide the work. Be harder on yourself than on anyone else (p. 7). Let sorrow sit beside the jokes (p. 36).
@@ -52,7 +52,7 @@ The guide also prints diary entries, the full text of "Active Shooter" (pp. 28-3
 
 - **Take the piece as far as you can alone.** Then give it to an editor, and rewrite it again.
 - **Do not fear breaking it.** A rewrite will probably improve the piece.
-- **Look for order before new material.** The parts are often there. Move them, go deeper, and change the speed.
+- **Look for order before new material.** The parts are often there. Sometimes you only need to move them, go deeper, or change the speed.
 
 ### Finding material (pp. 12-14)
 
@@ -70,8 +70,8 @@ The guide also prints diary entries, the full text of "Active Shooter" (pp. 28-3
 ### From diary entry to essay (pp. 17-19)
 
 - **Know a moment from a story.** A moment gets a laugh. A story has a struggle, several emotions, and closure (p. 17).
-- **Some entries should stay short.** The haunted-house line on p. 18 works alone on stage.
-- **Detail alone does not make an essay.** An entry about an angry airline passenger became "A House Divided" only when it moved toward his sister's death (p. 19).
+- **Some entries can stand alone for now.** The haunted-house line works alone on stage, and it could join something larger later (p. 18).
+- **Detail alone does not make an essay.** An entry about an angry airline passenger became "A House Divided" when it moved to the family beach house and then to his sister's suicide (p. 19).
 - **Wait and reflect.** Links between separate moments appear later (p. 19).
 
 ### Honesty (pp. 20-21)
@@ -100,13 +100,13 @@ The guide also prints diary entries, the full text of "Active Shooter" (pp. 28-3
 ### Endings (pp. 36-37)
 
 - **End, do not stop.** His warning is about work that "just stops instead of something that ends" (p. 36).
-- **Choose truth over sentimentality.** Sentimentality uses ready-made words for a feeling that the piece has not earned (p. 36).
-- **Mix comedy and tragedy.** He learned this from Whoopi Goldberg's 1985 Broadway show, which made people laugh and then turned painful (p. 36).
+- **Choose truth over sentimentality.** The guide says that sentimentality uses easy, familiar words that move nobody. It quotes James Joyce, who called sentimentality unearned emotion (p. 36).
+- **Mix comedy and tragedy.** He found inspiration for this in Whoopi Goldberg's 1985 Broadway show, which made people laugh and then turned painful (p. 36).
 
 ## Exercises
 
 1. **The cheap stranger.** Use one humor tool to show how you quickly learn that a stranger is cheap. Trains comic detail. (p. 8)
-2. **Tell it slant.** Rewrite a short piece as what you wish had happened, or as what you want others to believe. You can also turn an absence into a presence, or the reverse. (p. 11)
+2. **Tell it slant.** The phrase is Emily Dickinson's. Rewrite a short piece as what you wish had happened, or as what you want others to believe. You can also turn an absence into a presence, or the reverse. (p. 11)
 3. **Protected time.** Set a period for writing only, and lengthen it. Start a diary. (p. 11)
 4. **Five postcards.** Write to five people, some close and some long lost. Ask odd, specific questions, and make each card different. (p. 13)
 5. **Questions for strangers.** Try a set of questions through the day. Watch faces, and record the best answers. (p. 14)
@@ -119,7 +119,7 @@ The guide also prints diary entries, the full text of "Active Shooter" (pp. 28-3
 12. **Diary portraits.** Collect details about people for a few weeks. Then write portraits of a love interest, a best friend, a sibling, and a pet. (p. 24)
 13. **The gaze.** Describe a person through what they cannot stop looking at. (p. 24)
 14. **The kidney.** Say who would get your kidney and who would not, and defend it. (p. 24)
-15. **The mixed teacher.** Write a scene with a cruel teacher whom you loved, or a kind one whom you hated. (p. 24)
+15. **The mixed teacher.** Write about a teacher who earned the wrong feeling: harsh but adored, or gentle but despised. (p. 24)
 16. **100 words, then six.** Write about a new thing that surprised you. Cut it to exactly 100 words, then to six. Trains priorities. (p. 32)
 17. **Watch an audience.** At a reading or open mic, note who looks at a phone and what gets laughs. (p. 35)
 18. **Four endings.** Write one ending that contains the word "oh", one that repeats a word three times, one that closes on dialogue, and one that repeats your first line. (p. 37)
@@ -161,10 +161,10 @@ The guide names 21 books, including works by Flannery O'Connor, Lorrie Moore, To
 
 ## Distinctive positions
 
-- **Compulsion comes before talent or subject.** You write because you cannot stop (p. 5).
-- **Put the notebook away during the best moments.** A reporter who needs exact quotes may disagree (p. 14).
-- **Exaggeration is a tool, even in nonfiction** (p. 6). The guide also demands honesty, which it defines as emotional honesty (p. 20). It does not say how far facts may stretch.
-- **The writer exploits and celebrates people.** He says that writers are "sort of exploiting" everyone they meet (p. 17). He also says that he tries to celebrate the people he knows (p. 22). His working answer is to show them the piece first.
+- **Compulsion comes before an unusual life.** You write because you cannot stop (p. 5).
+- **Put the notebook away during the best moments.** He does this so that he stays present (p. 14). This wiki's note: a reporter who needs exact quotes may disagree.
+- **Exaggeration is a tool, even in nonfiction** (p. 6). The guide also demands honesty, which it describes first as emotional honesty (p. 20). It does not say how far facts may stretch.
+- **The writer exploits and celebrates people.** He says that writers are "sort of exploiting" everyone they meet (p. 17). He also says that he tries to celebrate the people he knows (p. 22). When he writes about a relative, he shows that person the piece first (p. 22).
 - **An audience is part of the edit.** Laughs and coughs are data (p. 25).
 - **Refuse the joke that flatters the crowd** (p. 21).
 
@@ -190,6 +190,6 @@ The guide names 21 books, including works by Flannery O'Connor, Lorrie Moore, To
 ## Connections
 
 - [[david-sedaris]] — the writer.
-- [[gladwell-class-guide]] — nonfiction that warns against the first person, and that also tells writers not to announce a joke.
+- [[gladwell-class-guide]] — nonfiction that warns against the first person ([[gladwell-class-guide]], p. 14), and that tells writers not to announce a joke ([[gladwell-class-guide]], p. 32).
 - [[gay-class-guide]] — a class by Roxane Gay, whose *Hunger* is on his reading list (p. 15).
 - [[oates-class-workbook]] — a class by Joyce Carol Oates, whom this guide names as a fellow diarist (p. 9).

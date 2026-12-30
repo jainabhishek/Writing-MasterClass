@@ -17,18 +17,18 @@ tags: [nonfiction, journalism, magazine-writing, structure, interviewing, resear
 
 ## Summary
 
-The guide has two parts. Pages 4-47 review the 24 class chapters, with assignments. Pages 48-75 reprint four articles by Gladwell. The MasterClass team wrote the reviews (p. 3), so most of the advice is a report of what Gladwell says. The short pull quotes are his words.
+The guide has two parts. Pages 4-47 review the 24 class chapters, with assignments. Pages 48-75 reprint four articles by Gladwell. The MasterClass team wrote the guide (p. 3). Where a sentence below names Gladwell, the guide reports him. The other advice is the guide's. The short pull quotes are his words.
 
 The class project is a reported article of 7,000-8,000 words in the New Yorker style. You choose a subject, interview people, do research, write, edit, and pitch the article (p. 3).
 
 Four ideas hold the guide together:
 
 1. **Interest is the test.** The question behind every choice is what you and other people find interesting (p. 5).
-2. **Control what the reader knows, and when.** Structure, suspense, and late reveals matter as much as the facts (pp. 5, 9, 25).
+2. **Control what the reader knows, and when.** The guide teaches this through structure, suspense, and late reveals (pp. 5, 9, 25).
 3. **Show a person through the world around them.** Rooms, friends, and family tell more than a face does (pp. 21-23).
 4. **Nonfiction is an act of empathy.** The writer gives readers access to another mind (p. 47).
 
-On this page, "Lessons" holds the advice. "Examples worth studying" holds the evidence from the articles. Comments marked "Wiki note" are this wiki's reading, not Gladwell's claim.
+On this page, "Lessons" holds the advice. "Examples worth studying" holds the evidence from the articles. The craft comments there are this wiki's reading of the articles, unless they cite the guide (pp. 4-47). So are the comments marked "Wiki note".
 
 ## Lessons
 
@@ -152,7 +152,7 @@ On this page, "Lessons" holds the advice. "Examples worth studying" holds the ev
 ### 22-24. Reading and empathy (pp. 43-47)
 
 - **Read for intent.** Ask what the writer tried to do, and whether it worked. Liking is a separate question (p. 43).
-- **Explain why something succeeds.** That is harder than finding faults (p. 43).
+- **Explain why something succeeds.** Gladwell finds this more interesting than a search for flaws. It is also harder (p. 43).
 - **Read in context.** He wrote about broken windows policing in 1999, when the public worry was too little policing. The worry later became too much. A writer may move on (p. 43).
 - **Report the other mind accurately.** If a subject cannot recognize themselves in the profile, he has failed (p. 47).
 
@@ -208,7 +208,7 @@ On this page, "Lessons" holds the advice. "Examples worth studying" holds the ev
 **"True Colors", 1999 (pp. 61-67).** Two hair-dye slogans tell a history of American women after the war.
 
 - *A small object for a large subject.* The article asks whether histories of women left out hair (p. 62).
-- *Named sections, each led by one person.* Shirley Polykoff, Ilon Specht, and Herta Herzog each open a section (pp. 61, 63, 65).
+- *Named sections, each led by one person.* Shirley Polykoff, Ilon Specht, and Herta Herzog each have a section named after them (pp. 61, 63, 65).
 - *Person against place.* The all-white Tinker penthouse comes first (p. 65). Herzog then appears in an Alpine cottage, among German and English books (p. 66).
 - *Plant and payoff.* An early fan letter to Clairol seems too good to be true (p. 62). In the last line, Polykoff admits that she wrote it (p. 67).
 
@@ -224,7 +224,7 @@ On this page, "Lessons" holds the advice. "Examples worth studying" holds the ev
 ### What the articles add to the advice
 
 - **He does describe faces.** Taleb, Lewis, Herzog, and Popeil each get a line or more on their looks (pp. 49, 55, 66, 68). Rooms, habits, and speech then do most of the work.
-- **He does use "I".** "Something Borrowed" depends on it, because he is a party to the case. In "The Pitchman" he is a brief witness to a demonstration (pp. 71-72). His warning is against making yourself the subject without a reason.
+- **He does use "I".** "Something Borrowed" depends on it, because he is a party to the case. In "The Pitchman" he is a brief witness to a demonstration (pp. 71-72). This wiki reads his warning as one against making yourself the subject without a reason.
 - **The class quotes are loose.** The Taleb sentences quoted on p. 27 differ from the printed article (p. 49). Use the article for sentence study.
 
 ### Writers whom he recommends (pp. 44-46)
@@ -237,14 +237,16 @@ On this page, "Lessons" holds the advice. "Examples worth studying" holds the ev
 
 ## Distinctive positions
 
+The notes on who may disagree are this wiki's suggestions.
+
 - **Do not finish the puzzle** (p. 5). Leave a question open. A mystery writer who must solve the case may disagree.
 - **Avoid the first person** (p. 14). Memoir and personal essay rest on the opposite choice. Compare [[sedaris-class-guide]].
 - **Choose subjects whom you like, and hope that they are glad** (p. 25). Reporters who must confront a subject may need another rule.
 - **Write before the research is done** (p. 37). A writer who wants the full picture first may disagree.
 - **Keep jargon, and explain it** (p. 29). An editor who wants plain words only may cut it.
-- **Copying can be legitimate.** He calls strict plagiarism rules extreme, and defends old words used for a new idea (pp. 58, 60). Editors and publishers may not accept this view, so credit your sources.
+- **Copying can be legitimate.** He calls strict plagiarism rules extreme, and defends old words used for a new idea (pp. 58, 60). He sets a limit: borrowing crosses the line when the new work is only derivative (p. 60). Editors and publishers may not accept this view, so credit your sources.
 - **Two tensions inside the guide.** It praises digressions as candy (p. 7), and warns against digressions with no substance (p. 30). It advises short interviews (p. 19), and also welcomes talks that last for hours (p. 20).
-- **A doubtful credit.** The guide credits a remark that the internet is no "magic lantern" to Gladwell (p. 17). [[woodward-class-guide]] prints the same remark under Woodward's name (p. 20). Woodward is the likelier speaker, because his chapter has a lesson on that exact point. Do not quote the remark as Gladwell's.
+- **A doubtful credit.** The guide credits a remark that the internet is no "magic lantern" to Gladwell (p. 17). Woodward's guide prints the same remark under his name ([[woodward-class-guide]], p. 20). This wiki thinks that Woodward is the likelier speaker, because his chapter has a lesson on that exact point. Do not quote the remark as Gladwell's.
 
 ## Concepts
 

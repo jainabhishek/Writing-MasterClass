@@ -1,6 +1,6 @@
 """Shared loaders for the wiki tools. Pure stdlib, no dependencies.
 
-`search.py`, `dedup.py`, and `lint.py` import this module. It knows the
+Most of the tools import this module. It knows the
 repository layout from `CLAUDE.md` and nothing about the wiki's subject:
 
     raw/              immutable source documents; raw/assets/ is skipped
@@ -9,8 +9,8 @@ repository layout from `CLAUDE.md` and nothing about the wiki's subject:
     dedup-ignore.txt  optional; page pairs a human judged "not duplicates"
 
 Every path is resolved from this file's location, so a copy of `tools/` works
-in any wiki that uses the same layout. `search.py`, `dedup.py`, and `lint.py`
-call `require_layout()` first: a missing `raw/`, `wiki/`, or `index.md` is an
+in any wiki that uses the same layout. A tool that reads the wiki calls
+`require_layout()` first: a missing `raw/`, `wiki/`, or `index.md` is an
 error (exit 2), never an empty result.
 
 Line numbers: the tools split text on "\\n" only. Python's `splitlines()` also
@@ -54,6 +54,19 @@ LIST_ITEM_RE = re.compile(r"^\s*-\s+(.*)$")
 # The page type that each wiki/ folder holds; "" is wiki/ itself.
 FOLDER_TYPES = {"sources": "source", "entities": "entity", "concepts": "concept",
                 "synthesis": "synthesis", "": "overview"}
+
+
+def options(doc: str, *allowed: str) -> set[str]:
+    """The command-line options. Exit before any work on one that is not in `allowed`."""
+    given = sys.argv[1:]
+    if "-h" in given or "--help" in given:
+        print(doc.strip())
+        raise SystemExit(0)
+    unknown = [a for a in given if a not in allowed]
+    if unknown:
+        print(f"error: unknown option: {' '.join(unknown)}\n\n{doc.strip()}", file=sys.stderr)
+        raise SystemExit(2)
+    return set(given)
 
 
 def require(*paths: Path) -> None:

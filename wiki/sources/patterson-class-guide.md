@@ -17,7 +17,9 @@ tags: [thriller, outlining, suspense, commercial-fiction, plot, chapters, market
 
 ## Summary
 
-Patterson's method puts the story before the sentences. Condense the plot, outline every chapter as a scene, add suspense in each pass, and then draft fast without stopping. Every chapter must push the reader into the next one.
+Patterson's method puts the story before the sentences (p. 18). Condense the plot (p. 12), outline every chapter as a scene (p. 18), and add suspense in each pass (p. 19). Then draft fast, and skip what blocks you (p. 21). Every chapter must push the reader into the next one (p. 36).
+
+MasterClass staff wrote the guide. Where a sentence below names Patterson, the guide reports him. The other advice is the guide's.
 
 This guide has no chapter reviews. Each lesson holds a list of subtopics, one quote, optional activities, and assignments. The explanations are in the videos, which this wiki does not have. Where only a subtopic title survives, this page says so.
 
@@ -44,15 +46,15 @@ This guide has no chapter reviews. Each lesson holds a list of subtopics, one qu
 
 ### Research (pp. 14-15)
 
-- Research gives you confidence, and makes the book believable (p. 14).
+- Research helps your confidence. A subtopic title adds that it builds your credibility (p. 14).
 - Find talkative people, and ask open questions. Add new questions that follow from the answers (p. 15).
 - If you cannot travel, use Street View, travel guides, and blogs (p. 14).
-- Do not show off what you know. This is a subtopic title only (p. 14).
+- One subtopic title is "Don't Be a Know-It-All". The guide does not explain it (p. 14).
 
 ### The outline (pp. 18-19)
 
-- Skipping the outline is a common mistake. He promises a better book, sooner (p. 18).
-- Each chapter is a scene, and each scene moves the story forward (p. 18).
+- Patterson calls it a common mistake to skip the outline. With one, he promises a better book, sooner (p. 18).
+- Give each chapter one scene that moves the story forward (p. 18).
 - Write the core of the scene and its key actions, not fine sentences (p. 18).
 - If you are stuck, ask what happens to the main character in each chapter. Add secondary characters and subplots later (p. 19).
 - Write **TBD** for a scene that will not come, and move on (p. 19).
@@ -61,7 +63,7 @@ This guide has no chapter reviews. Each lesson holds a list of subtopics, one qu
 
 ### Writer's block (p. 21)
 
-- "Freight train" through the first draft. He may leave TBD on two or three chapters in a row.
+- "Freight train" through the first draft. Sometimes he marks several chapters in a row TBD.
 - Do not press on one chapter or one sentence.
 - Remove distractions. He writes with a pencil on a yellow legal pad.
 - The guide cites a 2012 study: low to moderate music may help you work, but sound above 85 decibels can hurt creativity.
@@ -75,7 +77,7 @@ This guide has no chapter reviews. Each lesson holds a list of subtopics, one qu
 ### First lines (p. 27)
 
 - Involve the reader quickly. He says that he must feel as involved as he wants the reader to feel.
-- His own examples share a pattern: a voice makes a strange claim, or admits a secret, before it explains anything.
+- This wiki sees a pattern in most of his own examples: a voice makes a strange claim, or admits a secret, before it explains anything.
 
 ### Dialogue (p. 30)
 
@@ -115,7 +117,7 @@ This guide has no chapter reviews. Each lesson holds a list of subtopics, one qu
 
 - His one word of advice is "Persistence" (p. 49).
 - A query letter has three parts: a hook, a short synopsis, and a bio (p. 49).
-- Nobody buys a book that they do not pick up, so work on the title and cover (p. 51).
+- Nobody buys a book that they do not pick up, he says. The lesson then asks for three titles and a cover sketch (p. 51).
 - A tagline must get attention and make people curious (p. 53). Blurbs lend a new novel credibility (p. 53).
 - On selling to Hollywood: take the money and run (p. 55).
 
@@ -132,7 +134,7 @@ This guide has no chapter reviews. Each lesson holds a list of subtopics, one qu
 9. List **20 traits** for a new character, and throw away 17. Is the character still compelling? (p. 23)
 10. Write five first lines for your novel, and critique four sets by students (pp. 27-28).
 11. Listen to strangers. Read a film's captions with the sound off, and read a script before you see the film (p. 30).
-12. Write a scene in dialogue only. A man has just been fired, and his wife's lover is in the bedroom. Neither tells the truth (p. 30).
+12. Write a scene in dialogue only. A man has just been fired, and his wife's lover is in the bedroom. Each one hides a secret from the other (p. 30).
 13. Write a true story from your life with all five senses (p. 37).
 14. Write one chapter in the first person and again in the limited third person (p. 37).
 15. Write two versions of chapter three, and ask a friend which one grips them (p. 39).
@@ -149,16 +151,16 @@ This guide has no chapter reviews. Each lesson holds a list of subtopics, one qu
 - A chapter ending from *Honeymoon*. Nora compares two fiancés as if she must choose a husband. Then we learn that she is choosing whom to kill first (p. 36).
 - The parking garage in *Honeymoon*. One short picture sets time, place, and silence (p. 15).
 - *Se7en*, for scenes that you can feel (p. 37).
-- His genre list includes George Pelecanos, Dennis Lehane, Gillian Flynn, and [[walter-mosley]] (p. 39).
+- His genre list includes George Pelecanos, Dennis Lehane, Gillian Flynn, and [[walter-mosley]], among others (p. 39).
 
 ## Distinctive positions
 
-- **Story before sentences** (p. 18). Writers who build a piece sentence by sentence will dispute this.
-- **Outline for months** (p. 19). [[mamet-class-guide]] warns that endless outlines are a way to avoid writing (p. 38).
+- **Story before sentences,** at the outline stage (p. 18). Atwood's guide notes that some writers work from sentence to sentence ([[atwood-class-guide]], p. 7).
+- **Outline for months** (p. 19). Mamet calls endless outlines a way to avoid writing, and says that he has done it all his life. But his guide still wants one outline that works ([[mamet-class-guide]], p. 38).
 - **Aim for number one**, and not merely for a good thriller (p. 12).
 - **Write for many people.** A bestseller has to work "for a lot of people" (p. 42).
 - **Books can be a team product** (p. 46).
-- **Start character with a trait list** (p. 23). Mamet says that character is only action ([[mamet-class-guide]], p. 14).
+- **Start character with a trait list.** This is an exercise in the guide (p. 23). Mamet follows Aristotle, and says that character is only action. His guide tells you not to list traits ([[mamet-class-guide]], p. 14).
 
 ## Concepts
 

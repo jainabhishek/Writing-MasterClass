@@ -13,13 +13,13 @@ tags: [poet, humor, persona, form]
 
 ## Overview
 
-Collins has strong reviews and a large general audience, which is rare for a poet ([[collins-class-workbook]], p. 3). A typical poem opens in a clear and welcoming way, and then takes an unexpected turn ([[collins-class-workbook]], p. 3). He calls humor "a door into the serious" ([[collins-class-workbook]], p. 3).
+Collins has strong reviews and a large general audience, which is rare for a poet ([[collins-class-workbook]], p. 3). His poems often start simply and in a friendly voice, and then surprise the reader ([[collins-class-workbook]], p. 3). He calls humor "a door into the serious" ([[collins-class-workbook]], p. 3).
 
-He started as a private teenage poet who showed his work to nobody. The change came when he saw that good poets make something for a reader ([[collins-class-workbook]], p. 4). Most of his teaching follows from that. Form, clarity, and surprise exist to keep a stranger interested.
+He started as a private teenage poet who showed his work to nobody. The change came when he saw that good poets make something for a reader ([[collins-class-workbook]], p. 4). He teaches that form is the way to keep a reader interested ([[collins-class-workbook]], p. 4).
 
 ## Key facts
 
-- He has published 12 collections, including *Sailing Alone Around the Room* and *Aimless Love* ([[collins-class-workbook]], p. 3).
+- He has published 12 collections, including *Sailing Alone Around the Room* and *Nine Horses* ([[collins-class-workbook]], p. 3).
 - He edited the anthology *Poetry 180* and was a professor of English at Lehman College ([[collins-class-workbook]], p. 3).
 
 ## How he works
@@ -30,10 +30,10 @@ He started as a private teenage poet who showed his work to nobody. The change c
 
 ## Known for teaching
 
-- [[poetic-craft]] — stanzas as rooms, and sound as pleasure.
-- [[voice-and-style]] — voice comes from other poets, and a persona speaks it.
-- [[endings]] — a poem can end on an image and leave things open.
-- [[humor]] — a joke can prepare the reader for a serious turn.
+- [[poetic-craft]] — stanzas as rooms ([[collins-class-workbook]], p. 7), and sound as pleasure ([[collins-class-workbook]], p. 5).
+- [[voice-and-style]] — voice comes from other poets, and a persona speaks it ([[collins-class-workbook]], p. 15).
+- [[endings]] — a poem can end on an image and leave things open ([[collins-class-workbook]], p. 7).
+- [[humor]] — a joke can prepare the reader for a serious turn ([[collins-class-workbook]], p. 16).
 
 ## Relationships
 
@@ -47,5 +47,5 @@ He started as a private teenage poet who showed his work to nobody. The change c
 
 ## Contradictions / open questions
 
-- He warns people who are not funny in life to avoid humor in poems ([[collins-class-workbook]], p. 16). [[roxane-gay]]'s guide teaches humor as a set of tools ([[gay-class-guide]], p. 9).
-- The workbook does not name the speakers of most large quotes. Some may belong to Marie Howe.
+- He warns people who are not naturally funny to avoid humor in poems ([[collins-class-workbook]], p. 16). [[roxane-gay]]'s guide teaches humor as a set of tools ([[gay-class-guide]], p. 9).
+- The workbook does not name the speakers of most large quotes ([[collins-class-workbook]], pp. 7-18). Some may belong to Marie Howe.

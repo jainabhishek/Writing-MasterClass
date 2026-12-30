@@ -8,9 +8,7 @@ Each line shows the page title and the one-line summary that follows ">" under
 its heading. A concept page that no group below names goes under "Other
 topics", so a new page never disappears.
 """
-import sys
-
-from wikilib import INDEX_FILE, load_wiki, require_layout
+from wikilib import INDEX_FILE, load_wiki, options, require_layout
 
 GROUPS = [
     ("Starting and planning", "finding-ideas journals-and-observation outlining-and-planning research"),
@@ -30,6 +28,7 @@ def summary(page):
 
 
 def main():
+    check = "--check" in options(__doc__, "--check")
     require_layout()
     pages = {p["slug"]: p for p in load_wiki()}
 
@@ -60,7 +59,7 @@ def main():
             "### Outlines, scripts, drafts, and interviews", "",
             *(row(p) for p in src if p not in guides), ""]
     text = "\n".join(out)
-    if "--check" in sys.argv[1:]:
+    if check:
         if INDEX_FILE.read_text(encoding="utf-8") != text:
             raise SystemExit("index.md is out of date; run python3 tools/build_index.py")
         print("index.md is up to date")

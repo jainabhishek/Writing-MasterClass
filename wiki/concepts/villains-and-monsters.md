@@ -12,7 +12,7 @@ tags: [villains, monsters, antagonists, motive, horror, thriller]
 
 ## What the writers agree on
 
-- **Give the villain a motive that the reader can follow.** Brown wants every villain to have a morality of their own, and believable reasons ([[brown-class-guide]], p. 26). Baldacci says that the reader should come to understand why the villain acts ([[baldacci-class-workbook]], p. 45). Patterson's lesson list also asks for a complex villain ([[patterson-class-guide]], p. 23).
+- **Give the villain a motive that the reader can follow.** Brown wants every villain to have a morality of their own, and believable reasons ([[brown-class-guide]], p. 26). Baldacci's workbook says that the reader should learn to see why the villain acts ([[baldacci-class-workbook]], p. 45). Patterson's lesson list also asks for a complex villain ([[patterson-class-guide]], p. 23).
 - **Good and bad should mix.** Baldacci likes people in "the gray areas", where good people do bad things and bad people sometimes do good ([[baldacci-class-workbook]], p. 47). Brown builds the plot itself on a moral gray area ([[brown-class-guide]], p. 27).
 - **A bad person can hold a whole book.** Atwood uses Captain Ahab as proof. He is not likeable, but he compels ([[atwood-class-guide]], p. 36).
 
@@ -22,30 +22,30 @@ The Brown and Baldacci guides also share staff text here. Both cite Robert McKee
 
 - **Brown: villain first.** The villain's motive creates the hero's crisis, so plan the villain before the hero. Introduce the villain with a bang. Then ask what your hero and villain reflect in each other ([[brown-class-guide]], pp. 26, 28).
 - **Brown: go inside.** Use close third person for the villain. The villain's private thoughts make them human, and they explore the gray area ([[brown-class-guide]], p. 68).
-- **Baldacci: no "psycho".** Madness alone is a lazy explanation. Write a history and a belief system, and put only the needed part in the book ([[baldacci-class-workbook]], pp. 47-48).
-- **Stine: give an object power.** Take anything, make it terrible, and let it do horrible things. He used a kitchen sponge. Dolls work well, because an object that comes alive is a frightening idea ([[stine-class-guide]], p. 33).
-- **Stine: hide it.** Suspense comes from what the character does not know, such as what is pounding on the door ([[stine-class-guide]], p. 31).
-- **Mamet: the tempter.** In *American Buffalo*, Teach stands for the bad part of the hero, and uses the hero's own worry against him ([[mamet-class-guide]], p. 22). Mamet's model is Iago (p. 23).
+- **Baldacci's workbook: no "psycho".** Madness alone is a lazy explanation. Write a history and a belief system, and put only the needed part in the book ([[baldacci-class-workbook]], pp. 47-48).
+- **Stine: give an object power.** Choose an ordinary thing, and let it do harm that nobody can stop. He did this with a sponge. He also likes dolls as monsters, because it is frightening when an object comes alive ([[stine-class-guide]], p. 33).
+- **Stine's guide: hide it.** Suspense comes from what the character does not know, such as what is pounding on the door ([[stine-class-guide]], p. 31).
+- **Mamet: the tempter.** In *American Buffalo*, Teach stands for the bad part of the hero, and uses the hero's own worry against him ([[mamet-class-guide]], p. 22). Mamet compares the way Teach works on Donny with the way Iago plays Othello (p. 23).
 
 ## Where the writers disagree
 
 **Do you explain evil, or leave it dark?**
 
-- *Explain.* Brown wants the reader to understand exactly what desperation or belief drove the villain ([[brown-class-guide]], p. 26).
+- *Explain.* Brown's guide tells you to show the reader which belief or despair moves the villain to act ([[brown-class-guide]], p. 26).
 - *Leave it dark.* Oates planned to write about a real killer's charm. She then found the victim, Connie, more interesting. The story stays with Connie, and we see the killer only in small amounts ([[oates-class-workbook]], p. 43).
-- *Why they differ.* Brown's plot is an argument between two people, so both need a case. Oates's story is about one girl's choice, so the killer can stay strange.
+- *Why they differ (this wiki's reading).* Brown's plot is an argument between two people, so both need a case. Oates's story is about one girl's choice, so the killer can stay strange.
 - *When each suits you (the wiki's suggestion).* Explain when the hero must defeat an idea. Hold back when the reader must feel what the victim feels.
 
 **Must the threat seem possible?**
 
-- For ages 7 to 12, Stine makes the monster clearly unreal. Nobody dies in Goosebumps. For teenagers he does the opposite: they must believe it ([[stine-class-guide]], p. 23).
+- For ages 7 to 12, Stine's guide wants the monster to be clearly unreal. Nobody dies in Goosebumps. For teenagers the guide asks for the opposite: they must believe it ([[stine-class-guide]], p. 23).
 - Atwood allowed nothing into *The Handmaid's Tale* that had not happened somewhere at some time ([[atwood-class-guide]], p. 81).
 - *The wiki's suggestion:* choose by reader and purpose. Unreal danger gives a safe thrill. Real danger gives a warning.
 
 **Whom does the reader stand with?**
 
-- Baldacci wins sympathy for hard people with small acts of kindness ([[baldacci-class-workbook]], p. 45).
-- Stine thinks that children identify with the monster itself, because they also feel out of control ([[stine-class-guide]], p. 23). His monster needs no kindness.
+- Baldacci softens Will Robie, a government hit man, with moments of understanding. His workbook also passes on "save the cat", a term from Blake Snyder: one kind act can win sympathy even for a criminal ([[baldacci-class-workbook]], p. 45).
+- Stine thinks that children identify with the monster itself, because they also feel out of control ([[stine-class-guide]], p. 23). In this wiki's reading, his monster needs no kindness.
 
 ## Seen in the drafts
 

@@ -12,9 +12,9 @@ tags: [fear, block, procrastination, perfectionism, rejection]
 
 ## What the writers agree on
 
-- **Fear is usually underneath.** Atwood calls fear the main thing that keeps people from writing ([[atwood-class-guide]], p. 8). Gorman describes worry about quality as a "huge monster" ([[gorman-class-guide]], p. 26). Tan's guide reads delay as a response to boredom, insecurity, or fear, and not as laziness ([[tan-class-guide]], p. 21).
-- **Perfectionism stops you.** Gladwell says that the perfect is the enemy of the good ([[gladwell-class-guide]], p. 37). Sedaris says that the wish to be perfect can stop you from trying ([[sedaris-class-guide]], p. 5). Mamet says that you must stand being bad ([[mamet-class-guide]], p. 38).
-- **Success does not cure it.** After *The Da Vinci Code*, Brown worried about his next book ([[brown-class-guide]], p. 87). Mamet expects doubt for a whole career ([[mamet-class-guide]], p. 50). Blume felt lost while she wrote *Summer Sisters* ([[blume-class-guide]], p. 31).
+- **Fear is usually underneath.** Atwood's guide puts fear first among the things that stop writers ([[atwood-class-guide]], p. 8). Gorman describes worry about quality as a "huge monster" ([[gorman-class-guide]], p. 26). Tan's guide reads delay as a response to boredom, insecurity, or fear, and not as laziness ([[tan-class-guide]], p. 21).
+- **Perfectionism stops you.** Gladwell says, "The perfect is the enemy of the good." ([[gladwell-class-guide]], p. 37). Sedaris's guide says that the wish to be perfect can stop you from trying ([[sedaris-class-guide]], p. 5). Mamet says that you must stand being bad ([[mamet-class-guide]], p. 38).
+- **Success does not cure it.** After *The Da Vinci Code*, Brown worried about his next book ([[brown-class-guide]], p. 87). Mamet's guide expects doubt for a whole career ([[mamet-class-guide]], p. 50). Blume felt lost while she wrote *Summer Sisters* ([[blume-class-guide]], p. 31).
 
 ## Methods to try
 
@@ -23,23 +23,23 @@ Choose by the cause. The grouping is this wiki's, and the methods are theirs.
 **If you fear that it is bad**
 
 - Name the fear exactly, and then write about how you could face it ([[atwood-class-guide]], p. 8).
-- Aim for quantity, and forget quality for now, as Gorman does ([[gorman-class-guide]], p. 26).
+- Aim for quantity, and forget quality for now, as Gorman's guide advises ([[gorman-class-guide]], p. 26).
 - Write a draft that nobody will see. Jemisin's has notes in brackets and holes in the plot ([[jemisin-class-guide]], p. 9).
 
 **If you are stuck on one part**
 
 - Write TBD and move on. Patterson sometimes does this for two or three chapters in a row ([[patterson-class-guide]], p. 21).
-- Jump to an easier piece, as Gladwell does ([[gladwell-class-guide]], p. 37).
+- Jump to an easier piece, as Gladwell's guide advises ([[gladwell-class-guide]], p. 37).
 - Let your character write a letter ([[blume-class-guide]], p. 14).
 
 **If you are empty**
 
-- Go to a dull public place. Write down what you hear and see ([[harjo-class-guide]], p. 27).
+- Go to a busy, everyday public place, such as a bus stop. Write down what you hear and see ([[harjo-class-guide]], p. 27).
 - Look at other art, and name what it makes you feel ([[gorman-class-guide]], p. 27).
 
 **If you are tired of the project**
 
-- Keep two projects open, and move to the other one. Rhimes suggests this, and Mamet does it ([[rhimes-class-guide]], p. 28; [[mamet-class-guide]], p. 38).
+- Keep two projects open, and move to the other one. Rhimes's guide suggests this, and Mamet does it ([[rhimes-class-guide]], p. 28; [[mamet-class-guide]], p. 38).
 - Walk, or sleep on it. These are Atwood's two methods for a hard problem ([[atwood-class-guide]], p. 38).
 
 **If rejection stopped you**
@@ -52,14 +52,14 @@ Choose by the cause. The grouping is this wiki's, and the methods are theirs.
 **Does writer's block exist?**
 
 - *No.* Blume does not believe in it. Write something else, open your notebooks, or do the laundry ([[blume-class-guide]], p. 27).
-- *Yes, for everyone.* Baldacci says that a writer who claims never to have had it "is lying to you" ([[baldacci-class-workbook]], p. 64).
+- *Yes, for everyone.* Baldacci says that a writer who claims never to have been stuck on a plot or blocked "is lying to you" ([[baldacci-class-workbook]], p. 64).
 
 The advice is closer than the claims. Both say to step away and then come back. Blume refuses the name, because a name can become an excuse. (That reason is this wiki's reading.)
 
 **Push through, or stop?**
 
-- *Push.* Stine keeps going even when he is "writing uphill", because he can repair it later ([[stine-class-guide]], p. 54). Atwood says that unused pages still teach you and keep the momentum ([[atwood-class-guide]], p. 38).
-- *Stop.* On a bad day Jemisin does not write, because bad pages take time to repair ([[jemisin-class-guide]], p. 9). Harjo's guide says that silence can mean that you still have more to learn ([[harjo-class-guide]], p. 27).
+- *Push.* Stine's guide says to keep going when you feel that you are "writing uphill". You can repair the pages later, or move to another scene and come back ([[stine-class-guide]], p. 54). Atwood's guide says that unused pages still teach you and keep the momentum ([[atwood-class-guide]], p. 38).
+- *Stop.* On a bad day Jemisin does not write, because bad pages take time to repair ([[jemisin-class-guide]], p. 9). Harjo's guide says that silence can mean that you still have more to learn. It also tells you to stay active, and to go out and take notes ([[harjo-class-guide]], p. 27).
 
 **Does planning prevent it?** Stine says that complete preparation makes a block less likely ([[stine-class-guide]], p. 54). Mamet admits that endless outlines have been his own way to avoid the work ([[mamet-class-guide]], p. 38).
 
@@ -76,7 +76,7 @@ Working pages show how professionals leave a problem open and continue.
 ## Exercises
 
 1. List every fear about your writing. On a new page, answer each one with an action ([[atwood-class-guide]], p. 8).
-2. Freewrite for ten minutes without lifting the pen. Then look for one line to keep ([[collins-class-workbook]], p. 18).
+2. Try freewriting, on the advice of the poet Marie Howe. Write for ten minutes without lifting the pen. Then look for one line to keep ([[collins-class-workbook]], p. 18).
 3. Write a scene in 45 minutes, with no revision ([[oates-class-workbook]], p. 9).
 4. When you are stuck, list what every character who is not in the scene is doing now ([[brown-class-guide]], p. 81).
 5. Describe one rejection and what it taught you ([[blume-class-guide]], p. 33).
@@ -91,7 +91,7 @@ Working pages show how professionals leave a problem open and continue.
 
 ## Related
 
-- [[writing-routine]] — the habit that Brown returns to when he doubts.
+- [[writing-routine]] — the habit that Brown's guide sends you back to when you doubt.
 - [[drafting-and-revision]] — permission to write badly has a second half.
 - [[journals-and-observation]] — a cure for an empty page.
 - [[publishing-and-career]] — rejection as a normal part of the work.

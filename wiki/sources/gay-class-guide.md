@@ -17,7 +17,7 @@ tags: [social-change, essays, criticism, humor, publishing, contracts]
 
 ## Summary
 
-The title names social change, but about half of the guide is about the business of writing. The craft half teaches three things: complicate the accepted story, use humor to carry hard truths, and argue about culture from your own experience outward. The business half covers submissions, agents, contracts, advances, and day jobs.
+The title names social change, but about 40 percent of the guide's words are about the business of writing (p. 16-25). The craft part teaches three main things: complicate the accepted story, use humor to carry hard truths, and argue about culture from your own experience outward. The business part covers submissions, agents, contracts, advances, and day jobs.
 
 MasterClass staff wrote the guide around quotes from Gay. Some craft text is not specific to her:
 
@@ -33,16 +33,16 @@ Do not treat those as separate votes for the same advice.
 
 - **You need purpose, not a program.** You do not have to know the exact change that you want. You need "a sense of purpose" (p. 6).
 - **Be realistic about effect.** The guide says that writing might not change the world at once. It can make people feel seen, heard, and understood (p. 6).
-- **Specificity is a political act.** Gay told *The Guardian* that specificity matters because diverse experiences are rarely seen in literature (p. 5-6).
+- **Be specific, for a reason.** Gay told *The Guardian* that specificity matters because diverse experiences are rarely seen in literature (p. 5-6).
 - **Do not be the only voice.** Gay sees it as a failure if she is the only one in a discussion. She wants to help more women from diverse backgrounds follow her (p. 5).
 
 ### Complicate the accepted story
 
 - **Allow yourself to be a contrarian.** Look into the nuances of the common narrative, or propose a new one (p. 7).
 - **Take a label apart and rebuild it.** In *Bad Feminist*, Gay tested the word "feminist" against her own contradictions. She made a definition that she could live with (p. 7).
-- **Admit where you are inconsistent.** She enjoys things that are "bad for feminism" and still criticizes them. That honesty gave readers a model (p. 7).
+- **Admit where you are inconsistent.** She enjoys things that are "bad for feminism" and still criticizes them. The guide says that this gave women a model for criticizing the things that they enjoy (p. 7).
 - **Say who is left out.** She also wrote about how feminism had excluded her on race (p. 7).
-- **Keep evolving.** Her interest later moved toward accountability for our choices (p. 7).
+- **Keep evolving.** The guide says that she is now more interested in accountability for our choices (p. 7).
 
 ### Use humor to carry pain
 
@@ -50,7 +50,7 @@ The guide says that a laugh brings in readers who do not want to feel uncomforta
 
 1. **Specificity.** Odd, exact details are funny. A narrator who stares at a silly dog, and not at her broken marriage, shows her pain more clearly.
 2. **Refreshed cliché.** Change one or two words of a known phrase. In "Faith in a Tree", Grace Paley adds one word, "socialist", to the phrase about acting against a mother's will.
-3. **Self-deprecation.** Jokes about yourself let you say unsafe things. In nonfiction, be harder on yourself than on others.
+3. **Self-deprecation.** Jokes about yourself let you say unsafe things. In nonfiction, be harder on yourself than on anyone else in the story.
 4. **Disparity.** Join two things that do not belong together, such as a tough dog in a tutu.
 5. **Exaggeration.** Turn up a normal idea until it is impossible.
 
@@ -115,7 +115,7 @@ Gay works in several forms at once, and she compares this to cross-training. Com
 - Read every line, and look up the terms (p. 22).
 - Copyright matters more to Gay than the fee. Push back on "work for hire" (p. 22).
 - Watch for "in perpetuity". Exclusivity should end, usually after six to 18 months (p. 22-23).
-- Always ask for more. A good outlet will not withdraw an offer because you asked (p. 23).
+- You can always ask for a higher fee. Gay says that a reputable outlet will not withdraw an offer because you asked (p. 23).
 
 **Money** (p. 24-25)
 
@@ -127,6 +127,8 @@ Gay works in several forms at once, and she compares this to cross-training. Com
 The prices, sites, and percentages come from an undated guide. Check them before you rely on them.
 
 ## Exercises
+
+The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 
 - **Tragicomic place** (p. 9). Write an essay about a place where you lived through a hard time. Trains humor beside pain.
 - **Describe a room** (p. 9) with exact, sensory detail. Trains specificity.
@@ -143,7 +145,7 @@ The prices, sites, and percentages come from an undated guide. Check them before
 
 - "Not Here to Make Friends", for the move from personal story to argument (p. 11).
 - "North Country" from *Difficult Women*, for comedy beside tragedy (p. 9).
-- Gay's real query letter to an agent (p. 21). It names two books, gives one line per story, lists credits, and ends with a joke about herself. The sample cover letter is on p. 19.
+- Gay's own query letter to an agent, printed as a sample (p. 21). It names two books, gives one line per story, lists credits, and closes with a joke about herself. The sample cover letter is on p. 19.
 - Rejection counts: Stephen King's *Carrie*, 30; Lisa Genova's *Still Alice*, about 100 (p. 22).
 - Gay's long reading list (p. 26-27).
 
@@ -151,9 +153,9 @@ The prices, sites, and percentages come from an undated guide. Check them before
 
 - Keep copyright before you chase a higher fee (p. 22).
 - You do not need an MFA, and you should not go into debt for one (p. 19).
-- Self-publishing is usually a worse choice than a small press with a contract review (p. 24). Many writers would dispute this.
-- You do not have to write every day. Make appointments with yourself, and keep them (p. 25). [[gorman-class-guide]] advises a daily habit (p. 26).
-- Humor is a tool of persuasion, because the reader does not notice it (p. 9).
+- In Gay's opinion, a small press with a contract review is better than self-publishing. The guide allows exceptions, above all for marginalized voices (p. 24). This wiki expects many writers to dispute her view.
+- You do not have to write pages every day. Make appointments with yourself, and keep them (p. 25). [[gorman-class-guide]] advises a daily habit ([[gorman-class-guide]], p. 26). Both guides tell you to schedule the time.
+- Humor persuades. Readers who laugh do not notice that you are convincing them (p. 9).
 
 ## Concepts
 
@@ -174,5 +176,5 @@ The prices, sites, and percentages come from an undated guide. Check them before
 ## Connections
 
 - [[roxane-gay]] — the instructor.
-- [[sedaris-class-guide]] — shares text on characters. It also lists Gay's *Hunger* (p. 15).
-- [[collins-class-workbook]] — a stricter view of humor (p. 16).
+- [[sedaris-class-guide]] — shares text on characters. It also lists Gay's *Hunger* ([[sedaris-class-guide]], p. 15).
+- [[collins-class-workbook]] — a stricter view of humor: do not try to be funny on the page if you are not funny in life ([[collins-class-workbook]], p. 16).

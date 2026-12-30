@@ -18,11 +18,11 @@ non-obvious claim with a real source-page wikilink.
 
 ## Key facts
 
-- Fact — (see <source-page>).
+- Fact — ([[source-slug]], p. 12).
 
 ## Relationships
 
-- Connected to <entity-page> — nature of the relationship — (see <source-page>).
+- Connected to <entity-page> — nature of the relationship — ([[source-slug]], p. 12).
 
 ## Appears in
 

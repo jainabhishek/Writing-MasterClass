@@ -19,7 +19,7 @@ tags: [outline, thriller, mystery, plotting, motive, red-herrings, clues, plot-t
 
 Page 1 holds one event: a woman shoots a man at a public hearing. Baldacci does not know who they are or why it happens (p. 1). By the last dated page, the killer, the victim, the place, the motive, and the main villain have all changed (p. 29).
 
-This is evidence of what he did, not advice. The notes are a plan, so the published novel may differ. The raw file is an LLM transcription of handwriting, and it marks doubtful words. "R.H." in the notes means red herring. He writes "Red herring" in full on p. 1. Many items carry a check mark. I read a check as "used" or "done", but he never explains it.
+This is evidence of what he did, not advice. The notes are a plan, so the published novel may differ. The raw file is an LLM transcription of handwriting, and it marks doubtful words. "R.H." in the notes means red herring. He writes "Red herring" in full on p. 1. Many items carry a check mark. This wiki reads a check as "used" or "done", but he never explains it.
 
 ## How the plan moves
 
@@ -55,7 +55,7 @@ The event takes one sentence. Seven points follow: who the two people are, why t
 
 On p. 4 he asks, "Should Dabney be the one to shoot her?" He answers yes. The victim becomes the killer, and all the later motive work depends on that switch.
 
-The class workbook says that the finished opening makes readers watch the woman, and then the man shoots ([[baldacci-class-workbook]], p. 37). So the misdirection matches his own first idea. That link is my inference.
+The class workbook says that the finished opening makes readers watch the woman, and then the man shoots ([[baldacci-class-workbook]], p. 37). So the misdirection matches his own first idea. That link is this wiki's inference.
 
 **Copy this:** swap the roles in your first idea. Your discarded version may be what the reader expects.
 
@@ -78,11 +78,11 @@ Dabney's motive changes several times: paid while terminally ill (p. 6), revenge
 
 Ten weeks in, he asks whether an "exceptional twist" can draw in Ellie, the killer's wife (p. 17). He uses people and lines that he already has. A remark about not really knowing someone now points to her (p. 17). The same page turns Berkshire from whistleblower to spy.
 
-He then draws the cast as a diagram and labels each arrow with a relationship (p. 18). He invents a past for Ellie as an East German athlete (p. 19). He gives the family physical signs that the past explains, such as bone density problems and asthma (p. 21). The answer comes first, and the clues are made to fit it.
+He then draws the cast as a diagram and labels most of the arrows with a relationship (p. 18). He invents a past for Ellie as an East German athlete (p. 19). He gives the family physical signs that the past explains, such as bone density problems and asthma (p. 21). In this wiki's reading, the answer comes first here, and he makes the clues to fit it.
 
 ### Restate the plot, then cut
 
-"Plot Flow" lists the story as six plain statements. A margin note, "Reconcile", joins two of them (p. 22). The restatement exposes trouble with the garage camera plot: "How do we get there?" (p. 23). That plot first appears on p. 5 and returns on pp. 10, 12, and 16. On p. 20 it is a last piece "if necessary". On 11/3/16 he asks whether he still needs it, and underlines "No" (p. 27).
+"Plot Flow" lists the story as six plain statements. A margin note, "Reconcile", joins two of them (p. 22). The restatement exposes trouble with the garage camera plot: "How do we get there?" (p. 23). That plot first appears on p. 5 and returns on pp. 6, 10, 12, and 16. On p. 20 it is a last piece "if necessary". On 11/3/16 he asks whether he still needs it, and underlines "No" (p. 27).
 
 **Copy this:** ask of each old idea whether the current story needs it. Age is no defense.
 
@@ -100,7 +100,7 @@ Only chapters 1, 58, and 59 have numbers in these pages (pp. 1, 25). Most of the
 
 ## Exercises
 
-The source sets no exercises. These are mine, drawn from the method.
+The source sets no exercises. This wiki made these from the method.
 
 1. Write one shocking event in a sentence. List seven questions and five theories. Bar the obvious culprit (from p. 1).
 2. Swap killer and victim, or helper and enemy. Write what each new version needs (from p. 4).
@@ -111,7 +111,7 @@ The source sets no exercises. These are mine, drawn from the method.
 ## Distinctive positions
 
 - He begins with neither the culprit nor the motive. The largest twist is dated ten weeks after page 1 (p. 17).
-- He makes large changes late, and keeps early scenes by giving them a new meaning.
+- He makes large changes late. In this wiki's reading, he keeps early material and gives it a new meaning: the remark on p. 17 now points to Ellie.
 
 ## Concepts
 
@@ -127,6 +127,6 @@ The source sets no exercises. These are mine, drawn from the method.
 ## Connections
 
 - [[david-baldacci]] — the writer.
-- [[baldacci-class-workbook]] — his advice on outlining (pp. 24-28). It says that he uses two notebooks and makes "mini outlines" as he writes.
+- [[baldacci-class-workbook]] — his advice on outlining ([[baldacci-class-workbook]], pp. 24-28). It says that he uses two notebooks and makes "mini outlines" as he writes ([[baldacci-class-workbook]], p. 24). It names this outline as an example of a planner who goes off on a tangent ([[baldacci-class-workbook]], p. 27).
 - [[baldacci-the-innocent-outline]] — the companion outline, with far more chapter planning.
 - [[patterson-honeymoon-outline]] — a contrast: a complete outline in chapter order.

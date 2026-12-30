@@ -21,23 +21,23 @@ He trained as an actor under Sanford Meisner, and doubted what acting methods pr
 
 - He draws on his life. Poker games led to *American Buffalo* ([[mamet-class-guide]], p. 11). A job in a real estate office led to *Glengarry Glen Ross* (p. 25).
 - He uses a typewriter, index cards, and corkboards ([[mamet-class-guide]], pp. 19, 38).
-- He reduces a plot to fifteen lines before he writes ([[mamet-class-guide]], p. 16).
+- He says that you are ready to write when the plot fits fifteen lines on one page ([[mamet-class-guide]], p. 16).
 - When stuck, he naps, changes projects, or pushes on ([[mamet-class-guide]], p. 38).
 - He knows every shot before he goes on set ([[mamet-class-guide]], p. 38).
 
 ## Known for teaching
 
 - Three questions for every scene: who wants what from whom, what happens if they fail, and why now ([[mamet-class-guide]], p. 35).
-- Three uses of the knife ([[mamet-class-guide]], p. 19).
+- Three uses of the knife, from Lead Belly's rules for writing the blues ([[mamet-class-guide]], p. 19).
 - No narration, and little exposition ([[mamet-class-guide]], p. 32).
-- The audience as the only honest teacher ([[mamet-class-guide]], p. 41).
+- The audience and the blank page as the two teachers of drama ([[mamet-class-guide]], p. 41).
 
 See [[scene-construction]], [[plot-and-structure]], [[dialogue]], and [[writing-for-stage-and-screen]].
 
 ## Relationships
 
-- [[james-patterson]] — both cut whatever does not drive the story. They differ on trait lists and on long outlines ([[patterson-class-guide]], pp. 19, 23).
-- [[shonda-rhimes]] — the other writer here who teaches scripts ([[rhimes-class-guide]]).
+- [[james-patterson]] — a contrast. Patterson spends up to four months on an outline, and his guide has you start a character from a list of traits ([[patterson-class-guide]], pp. 19, 23).
+- [[shonda-rhimes]] — the other writer here who teaches scripts ([[rhimes-class-guide]], pp. 2-3).
 
 ## Appears in
 
@@ -45,5 +45,5 @@ See [[scene-construction]], [[plot-and-structure]], [[dialogue]], and [[writing-
 
 ## Contradictions / open questions
 
-- He says that drama must not teach ([[mamet-class-guide]], p. 5). He also says that people come to the theater to hear the truth (p. 44).
+- His guide says that drama must not teach ([[mamet-class-guide]], p. 5). It also says that people come to the theater to hear the truth (p. 44).
 - He calls endless outlines a form of avoidance, and admits that he writes them ([[mamet-class-guide]], p. 38).

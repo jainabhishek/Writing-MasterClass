@@ -21,22 +21,22 @@ The file name says "Revision", but this is not a finished revision. It is a Word
 
 **The three files hold two texts, not three.** A word-by-word comparison made for this wiki shows that the story text here is the same as in [[skillen-labor-day-track-changes]]. Only the margin notes and layout differ. The workbook promises a third version, a new draft made after more author edits ([[oates-class-workbook]], p. 60). That draft is not in this collection. So these files show how a revision starts, not how it ends.
 
-The edit cuts about 460 of 7,200 words. Most cuts remove explanation, a comic side scene, and the last paragraph.
+The edit makes the story about 460 words shorter: from about 7,200 words to about 6,740. That is the net change. The writer deletes about 720 words and adds about 260. The longest cuts are the opening jokes, a comic side scene, the reflection at bedtime, and the last paragraph.
 
 ## What changed, and which note it answers
 
-"Original" means [[skillen-labor-day-original]]. "Here" means this file. The files do not say which workshop remark caused which edit. The last column gives the closest match. Page numbers in that column point to [[oates-class-workbook]].
+"Original" means [[skillen-labor-day-original]]. "Here" means this file. The files do not say which workshop remark caused which edit. The last column gives the closest match that this wiki found.
 
 | Change | Pages | Closest note |
 |---|---|---|
 | **Opening riff cut.** 158 words of hairdresser jokes go. A rough paragraph replaces them: nothing much was happening, so she wanted a small eruption. | Original p. 1; here p. 1 | Stakes ([[oates-class-workbook]], p. 57). The narrator now has a motive. Comment 2 restates it plainly. |
 | **Prediction cut.** Bianca no longer says, on Cliff's first hug, that the encounter will not happen. | Original p. 8; here p. 7 | Stakes. The question stays open. Comment 8 asks which details led her to that conclusion. |
-| **Cliff's greeting rewritten.** He now claims that no time has passed and that they can pick up where they left off. | Original p. 8; here p. 7 | Perhaps the call for a stronger Cliff (p. 57). He presumes more. The change is small. |
-| **Role-play talk cut.** 232 words about *Rebel Without a Cause* and Natalie Wood go. | Original pp. 10-11; here p. 9 | Cut the "bit" scenes (p. 58). |
+| **Cliff's greeting rewritten.** He now claims that no time has passed and that they can pick up where they left off. | Original p. 8; here p. 7 | Perhaps the call for a stronger Cliff ([[oates-class-workbook]], p. 57). He presumes more. The change is small. |
+| **Role-play talk cut.** 232 words about *Rebel Without a Cause* and Natalie Wood go. | Original pp. 10-11; here p. 9 | Cut the "bit" scenes ([[oates-class-workbook]], p. 58). |
 | **Ilsa stays undressed after the fitting.** A pizza simply appears, so she does not go out. A later line says that Cliff does not notice. | Original pp. 18, 21; here pp. 16, 19 | Comments 17 and 20 ask for more intimacy between the women. |
-| **Tarot scene made longer.** Bianca's silence becomes an answer. Ilsa adds advice about the Queen of Cups. | Original pp. 19-20; here pp. 17-18 | Against the advice to cut it (p. 58). Comment 24 still asks "cut tarot?" |
-| **Bedtime reflection cut.** Two passages, 149 words in all, go: deaths to come, and the wish to be a child. Three short sentences about sleeping between her parents stay. | Original p. 22; here pp. 19-20 | The image now carries the meaning. Comment 27 says that it needs better foreshadowing. |
-| **Last paragraph cut.** The story now stops when she drives off with the cat. | Original p. 24; here p. 21 | End at a better point (p. 58). Comment 29 finds the last line hard to read as psychology. |
+| **Tarot scene made longer.** Bianca's silence becomes an answer. Ilsa adds advice about the Queen of Cups. | Original pp. 19-20; here pp. 17-18 | Against the advice to cut it ([[oates-class-workbook]], p. 58). Comment 24 still asks "cut tarot?" |
+| **Bedtime reflection cut.** Two passages, 149 words in all, go: deaths to come, and the wish to be a child. Three short sentences about sleeping between her parents stay. | Original p. 22; here p. 20 | The image now carries the meaning. Comment 27 says that it needs better foreshadowing. |
+| **Last paragraph cut.** The story now stops when she drives off with the cat. | [[skillen-labor-day-original|Original]] p. 24; here p. 21 | End at a better point ([[oates-class-workbook]], p. 58). Comment 29 finds the last line hard to read as psychology. |
 
 ### Small cuts with one pattern
 
@@ -48,13 +48,13 @@ Many small deletions remove places where the narrator comments on her own story:
 - a simile that calls itself a bad metaphor (original p. 9; here p. 8)
 - the note that the actress made her want to cry (original p. 14; here p. 12)
 
-Exclamation marks also go from Cliff's message and greeting, and from Ilsa's line about friends (here pp. 2, 5, 7). The speakers sound calmer, and so a little stranger.
+Exclamation marks also go from Cliff's message and greeting, and from Ilsa's line about friends (here pp. 2, 5, 7). To this wiki, the speakers sound calmer, and so a little stranger.
 
 ## What did not change
 
 - **The animals.** Oates suggested merging two pets ([[oates-class-workbook]], p. 58). Raisin, Pancho, and the stray all remain (pp. 4-7), and no comment mentions the idea.
 - **The slow start.** The writer marks the arrival scene with "Start here?" (p. 4) and plans to condense the first four pages (p. 21). About 1,220 words still come before that scene.
-- **Cliff's injury.** Comment 16 proposes that one of the women cuts him by accident (p. 15). The text still has him cut himself. The new version would tie the harm to the triangle.
+- **Cliff's injury.** Comment 16 proposes that one of the women cuts him by accident (p. 15). The text still has him cut himself. In this wiki's reading, the new version would tie the harm to the triangle.
 - **Bianca's feeling for Cliff.** This is the main stakes note, and so far it lives only in the margin. Comment 6 asks whether she feels any attraction, or is trying to. Comments 9 and 10 sketch an answer: she used to act more naive, he liked it, and she was in fact scared (pp. 6, 8).
 - **Bianca's depth.** The closing notes ask for a firmer sense of her life before the trip (pp. 21-22). The answers so far are only plans: a front-desk job at a school, and a lack of direction (p. 22).
 
@@ -89,7 +89,7 @@ These are readings made for this wiki. They show why a cut needs a full reread.
 
 - [[skillen-labor-day-original]] — the draft before the workshop.
 - [[skillen-labor-day-track-changes]] — the same text with other notes.
-- [[oates-class-workbook]] — the workshop (pp. 56-60).
+- [[oates-class-workbook]] — the workshop ([[oates-class-workbook]], pp. 56-60).
 - [[joyce-carol-oates]] — the workshop leader.
 - [[stine-slappy-outline-revised]] — another before-and-after pair, at the outline stage.
 

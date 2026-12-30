@@ -9,13 +9,13 @@ tags: [essayist, critic, feminism, fiction, publishing]
 
 # Roxane Gay
 
-> American essayist, critic, and fiction writer. She is best known for *Bad Feminist* and *Hunger*.
+> American essayist, critic, and fiction writer. The guide says that she is best known for her feminist writing ([[gay-class-guide]], p. 5).
 
 ## Overview
 
-Gay was born in Omaha, Nebraska, to Haitian parents. For years they were the only Black family in their neighborhood. The guide links her start as a writer to this double outsider position ([[gay-class-guide]], p. 4). She holds a PhD in Rhetoric and Technical Communication, and that training in argument shapes her essays ([[gay-class-guide]], p. 4).
+Gay was born in Omaha, Nebraska, to Haitian parents. For years they were the only Black family in their neighborhood. The guide links her start as a writer to this double outsider position ([[gay-class-guide]], p. 4). She holds a PhD in Rhetoric and Technical Communication, and the guide says that this training shapes her essays ([[gay-class-guide]], p. 4).
 
-She moves between essays, criticism, short stories, a novel, memoir, and comics ([[gay-class-guide]], p. 3). Her work usually centers on women, and it often deals with trauma ([[gay-class-guide]], p. 3). Her voice is dry and funny, but the point is serious ([[gay-class-guide]], p. 4).
+She moves between essays, criticism, short stories, a novel, memoir, and comics ([[gay-class-guide]], p. 3). Her work usually centers on women, and it often deals with trauma ([[gay-class-guide]], p. 3). The guide hears a dry joke in her voice, even when she is serious ([[gay-class-guide]], p. 4).
 
 ## Key facts
 
@@ -38,7 +38,7 @@ She moves between essays, criticism, short stories, a novel, memoir, and comics 
 
 ## Relationships
 
-- Alice Walker, Zadie Smith, Edith Wharton, Toni Morrison, and Audre Lorde helped her find her voice ([[gay-class-guide]], p. 6).
+- The guide credits five writers with helping her to find her voice: Lorde, Morrison, Smith, Walker, and Wharton ([[gay-class-guide]], p. 6).
 - [[david-sedaris]]'s guide includes *Hunger* in its list of books ([[sedaris-class-guide]], p. 15). Her guide names him as a critic to study ([[gay-class-guide]], p. 11).
 
 ## Appears in
@@ -47,5 +47,5 @@ She moves between essays, criticism, short stories, a novel, memoir, and comics 
 
 ## Contradictions / open questions
 
-- She does not think that a writer must produce pages every day ([[gay-class-guide]], p. 25). [[amanda-gorman]] advises daily writing ([[gorman-class-guide]], p. 26).
+- Her guide says that a writer does not need to produce pages every day, only to keep the appointments that you make with yourself ([[gay-class-guide]], p. 25). [[amanda-gorman]]'s guide advises a daily habit ([[gorman-class-guide]], p. 26). Both want scheduled time.
 - Some craft advice in her guide ([[gay-class-guide]], pp. 9-10) shares its text with [[sedaris-class-guide]] (pp. 23, 37), so it may be MasterClass text and not her own.

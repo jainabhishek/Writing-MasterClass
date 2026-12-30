@@ -17,9 +17,9 @@ tags: [novel, point-of-view, speculative-fiction, revision, structure, openings,
 
 ## Summary
 
-The guide has 22 short chapters. Each one has a review, a reading list, and usually an assignment. Its main argument is that you discover a novel by writing it. Draft fast, by hand, from a voice or a scene. Look for the structure later. Change the point of view, the tense, or the opening when the draft feels wrong. Then revise as a reader would read.
+The guide has 22 short chapters. Each one has a review, a reading list, and usually an assignment. This wiki reads its main argument in this way: you discover a novel by writing it. Atwood drafts fast, by hand, from a voice or a scene, and looks for the structure later (p. 7). You can change the point of view, the tense, or the opening when the draft feels wrong (pp. 27, 53). Then you revise as a reader would read (p. 73).
 
-MasterClass staff wrote the guide from Atwood's lessons. The text usually says "Margaret says" when a point is hers. Some material under "Learn More" comes from other craft writers, and this page marks it.
+MasterClass staff wrote the guide from Atwood's lessons. Where a sentence below names Atwood, the guide reports her. The other advice is the guide's. Some material under "Learn More" comes from other craft writers, and this page marks it.
 
 About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 28-29, 55-67, 71).
 
@@ -27,12 +27,12 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 
 ### Getting started (chapters 1-2)
 
-- **Name the fear.** Atwood says that fear is the main thing that stops people from writing. Ask what it is: bad work, a relative who reads it, a book that you cannot finish. Name it, then deal with it (p. 8). The page is private until you decide otherwise (p. 2).
+- **Name the fear.** The guide says that fear is what most often stops people from writing. Ask what it is: bad work, a relative who reads it, a book that you cannot finish. Atwood says that a door opens when you name the fear and deal with it (p. 8). In her welcome letter, she adds that the page is private until you decide otherwise (p. 2).
 - **Do not start from an idea.** Atwood starts from characters, voices, scenes, and objects. She thinks that readers find the ideas later (p. 7).
 - **Write by hand, then type.** Handwriting helps her flow. She then types up the pages and edits as she types, which keeps recent work fresh in her mind. She calls this a "rolling barrage" (p. 7).
-- **Ski downhill.** Write as fast as you can, then go back to revise (p. 7).
-- **Delay structure.** She waits until she has about 50 or 60 pages before she thinks about structure (p. 7).
-- **Throw work away.** Try methods, keep what works, and discard the rest (p. 7).
+- **Ski downhill.** This is her name for her own process. She writes as fast as she can, then goes back to revise (p. 7).
+- **Delay structure.** Atwood starts to think about structure only after 50 or 60 pages (p. 7).
+- **Find your own process.** Every writer works differently. Try methods, keep what works, and discard the rest (pp. 7-8).
 
 ### Story and plot (chapter 3)
 
@@ -51,18 +51,18 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 - **Ask three questions.** Whose voice tells the story? To whom? Why? (p. 21)
 - **Test by drafting.** You cannot settle point of view in theory. The right choice makes the writing move faster (p. 21).
 - **Decide who knows more.** If the reader knows more than the character, you get suspense, as in *Dracula*. If the narrator knows more than the reader, you get irony, as in Agatha Christie (p. 21).
-- **When a draft is stuck, change the person or the tense** (p. 27). Atwood wrote 100 pages of *Alias Grace* in third person, saw that it was wrong, and threw them out (p. 27). A novel can also mix points of view (p. 21).
+- **When a draft is stuck, try another person or tense** (p. 27). Atwood wrote 100 pages of *Alias Grace* in third person, saw that it was wrong, and threw them out (p. 27). A novel can also mix points of view (p. 21).
 - **First person suits a witness.** *The Handmaid's Tale* belongs to what she calls "witness literature": a narrator leaves an account in the hope that someone finds it (p. 27).
 
 ### Characters (chapters 7-8)
 
 - **Character and event are one thing.** A person is what happens to them. A novel is a character who meets events over time (p. 31).
-- **Know more than you use.** Learn the hobbies, pets, history, and obsessions, so that you can tell how the person reacts under pressure (p. 31).
-- **Keep a chart.** Atwood lists each character, the birthday, and the world events of the period. The chart shows how old each person is when something happens (p. 31; blank chart, p. 34).
+- **Know the whole person.** Learn the hobbies, pets, history, and obsessions, so that you can tell how the person reacts under pressure (p. 31).
+- **Keep a chart.** Atwood lists each character, the birthday, and the world events that matter to that person. The chart shows how old each person is when something happens (p. 31; blank chart, p. 34).
 - **Give enough clues.** With too little detail, readers reach conclusions that you did not intend (p. 31).
 - **Choose your kind of detail.** Hammett never fed his characters, and Dickens fed his well. Flaubert used clothes (p. 31).
-- **Ask a reader who shares the character's traits.** A male reader caught small errors in a draft of *Oryx and Crake* (pp. 31-32).
-- **Interesting beats likeable.** Captain Ahab is not likeable, but he compels. Atwood rejects the expectation that women in novels must be perfect (p. 36).
+- **For a character unlike you, ask a reader who shares the character's traits.** A male reader caught small errors in a draft of *Oryx and Crake* (pp. 31-32).
+- **Interesting beats likeable.** Captain Ahab is not likeable, but he compels. Atwood calls it "Victorian" to expect perfect women in fiction (p. 36).
 - **Surprise yourself and the reader.** People ignore what is stable and notice what changes (p. 36).
 
 ### Keeping going (chapter 9)
@@ -70,7 +70,7 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 - **Expect interruptions.** Few writers have unlimited time. Learn to fit writing into gaps (p. 38).
 - **Treat writing as problem solving.** You write toward what you do not know. Atwood still paints herself into corners and works her way out (p. 38).
 - **Keep your hand in.** Pages that you cut still teach you and keep the momentum (p. 38).
-- **Walk or sleep on it.** These are her two methods for a stuck problem (p. 38).
+- **Walk or sleep on it.** Both methods work for Atwood when a problem is stuck (p. 38).
 
 ### Dialogue (chapter 10)
 
@@ -97,7 +97,7 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 - **Signal each move in time.** Use a date stamp, or clues such as clothes and speech. Give characters distinct names (p. 50).
 - **Keep the clock ticking in the main story during a flashback.** Tell only what the reader needs (p. 50).
 - **Use "meanwhile" for irony.** An omniscient narrator can show an event that a character does not know about (p. 50).
-- **Question each jump.** If a leap has no cause, use the simpler order (p. 50).
+- **Question each jump.** Atwood says that no universal rule exists. If a leap has no cause, use the simpler order (p. 50).
 
 ### The first five pages (chapter 14)
 
@@ -130,7 +130,7 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 
 ### Research (chapter 20)
 
-- **Draft first, research second.** Early research can slow or divert the plot (p. 84).
+- **Draft first, research second.** This is Atwood's method. She believes that early research can slow or divert the plot. The guide accepts research at any stage, as long as you do it (p. 84).
 - **Then check everything,** even what you feel sure about (p. 84).
 - **Use diaries, letters, newspapers, and mail-order catalogs.** Diaries leave out what everyone took for granted. Use several sources for one event, and weigh their bias (p. 84).
 
@@ -148,7 +148,7 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 2. **Three lists of ten.** List ten events, ten characters, and ten old stories. Combine one of each and begin (p. 12). Trains idea finding.
 3. **Structure notes.** Describe how your favorite books are built (p. 15).
 4. **Three points of view.** Write one event from three characters, in first and third person. With a draft in progress, retell a major event from another character (p. 23).
-5. **Character chart and questionnaire.** The 21 questions cover age, food, clothes, obsessions, pets, and friends (pp. 32-34). Add questions such as what embarrasses the character most (p. 36).
+5. **Character chart and questionnaire.** The questions cover age, food, clothes, obsessions, pets, and friends (pp. 32-34). Add questions such as what embarrasses the character most (p. 36).
 6. **Eavesdrop for ten minutes.** Transcribe the talk. Ask who wants what and who has power. Then turn the best part into a scene with the filler cut (p. 42).
 7. **Empty the scene.** Describe a childhood place with no people in it, using all the senses. Then do it with no visual detail (p. 45).
 8. **Two styles.** Describe one event in plainsong and then in baroque. Imitate a published writer. Rework two or three paragraphs with three of Gary Lutz's sentence techniques (p. 48).
@@ -163,7 +163,9 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 
 ## Examples worth studying
 
-- ***Alias Grace*, published opening and rejected draft (pp. 28-29).** This is the best evidence in the guide. The draft reports in third person that Grace is a model prisoner. The published text lets Grace say it, then add that she overheard the Governor's wife say so. A fact becomes a sly voice. The published version also cuts description: a long comparison of petals to satin and skin shrinks to a few words.
+The comments here are this wiki's reading of the excerpts.
+
+- ***Alias Grace*, published opening and rejected draft (pp. 28-29).** The draft reports in third person that Grace is a model prisoner. The published text lets Grace say it, then add that she overheard the Governor's wife say so. A fact becomes a sly voice. The published version also cuts description: a long comparison of petals to satin and skin shrinks to a few words.
 - ***The Blind Assassin*, opening (pp. 24-25).** The first sentence gives a time, a sister, and a car that goes off a bridge. The narrator privately doubts that it was an accident, then calls it one to the policeman. The reader learns to look under what she says.
 - ***The Handmaid's Tale*, opening and last scene (pp. 67, 71).** The opening gives sensory traces of an old gymnasium before it explains the guards. The ending stops at the van door.
 - **Openings by Dickens, Melville, and Shelley (pp. 55-66).** Compare how each one balances information and mystery.
@@ -171,10 +173,10 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 
 ## Distinctive positions
 
-- **No outline.** She drafts to discover, and she delays structure until page 50 or 60 (pp. 7, 53). [[patterson-class-guide]] and the outlines in this collection make a useful contrast.
-- **Interruptions are normal** (p. 38). [[joyce-carol-oates]] calls interruption the enemy of imagination ([[oates-class-workbook]], pp. 3, 7).
-- **Research after the draft** (p. 84). Compare the early checklists in [[oates-class-workbook]] (p. 13).
-- **Themes belong to readers.** She does not begin with ideas (p. 7).
+- **No outline.** She drafts to discover (p. 53), and she delays structure until page 50 or 60 (p. 7). She does not make this a rule, and tells you to find your own process (p. 8). Patterson calls it a common mistake to skip the outline ([[patterson-class-guide]], p. 18).
+- **Interruptions are normal.** The guide tells you to fit writing into the gaps (p. 38). [[joyce-carol-oates]] says that constant interruptions destroy the imagination ([[oates-class-workbook]], p. 3). Her workbook tells you to protect your time ([[oates-class-workbook]], p. 7).
+- **Research after the draft** (p. 84). Oates's workbook suggests research as soon as an idea starts to form ([[oates-class-workbook]], p. 13).
+- **Ideas belong to readers.** She does not begin with ideas, and thinks that readers find them later (p. 7).
 - **Do not use your spouse as a first reader** (p. 73).
 - **Genre is not the writer's concern** (p. 76).
 
@@ -203,7 +205,7 @@ About 22 of the 92 pages are excerpts from novels and tales (pp. 16-19, 24-25, 2
 ## Connections
 
 - [[margaret-atwood]] — the writer.
-- [[oates-class-workbook]] — also teaches a fast first draft, with a stricter view of time.
+- [[oates-class-workbook]] — also teaches a fast first draft ([[oates-class-workbook]], p. 5), with a stricter view of time.
 - [[jemisin-class-guide]] — another guide to invented worlds.
 
 **Gaps in the capture.** The guide says that Atwood shares an earlier draft of the *Handmaid's Tale* opening (p. 53). The PDF prints only the published opening (p. 67). The *Oryx and Crake* page proofs (p. 73) are also not printed.

@@ -13,30 +13,29 @@ tags: [nonfiction, journalism, magazine-writing, new-yorker]
 
 ## Overview
 
-Gladwell joined The New Yorker in 1996 ([[gladwell-class-guide]], p. 2). His books include *The Tipping Point*, *Blink*, *Outliers*, *What the Dog Saw*, and *David and Goliath*. He also hosts the podcast *Revisionist History* (p. 2). Page numbers on this page refer to [[gladwell-class-guide]].
+Gladwell joined The New Yorker in 1996 ([[gladwell-class-guide]], p. 2). His books include *The Tipping Point*, *Blink*, *Outliers*, *What the Dog Saw*, and *David and Goliath*. He also hosts the podcast *Revisionist History* ([[gladwell-class-guide]], p. 2).
 
-He is known for teaching three things. The first is how to make a hard idea clear and worth repeating (p. 7). The second is how to control when the reader learns each fact (pp. 9, 25). The third is how to show a person through their surroundings (p. 23).
+This wiki draws three main lessons from his class. The first is how to make a hard idea clear and worth repeating ([[gladwell-class-guide]], p. 7). The second is how to control when the reader learns each fact ([[gladwell-class-guide]], pp. 9, 25). The third is how to show a person through their surroundings ([[gladwell-class-guide]], p. 23).
 
 ## How he works
 
-- He thinks about a piece about ten times longer than he takes to write it (p. 37).
-- He writes in the morning, and counts one good page as a productive day (p. 37).
-- He tells an idea to several people, and watches their faces and questions (p. 15).
-- He starts to write after the first interview (p. 37).
-- He interviews slowly, says "wait" often, and stops when he yawns (p. 19).
-- He finds the ending early and works backward (p. 37).
+- He thinks about a piece for about ten times as long as he takes to write it ([[gladwell-class-guide]], p. 37).
+- He writes in the morning, and counts one good page as a productive day ([[gladwell-class-guide]], p. 37).
+- He tells an idea to several people. He notices when they ask a question, change the subject, or look bored ([[gladwell-class-guide]], p. 15).
+- He interviews slowly, says "wait" often, and stops when he yawns ([[gladwell-class-guide]], p. 19).
+- His guide advises you to start writing after the first interview, and to fix the ending early and work backward ([[gladwell-class-guide]], p. 37). It does not say that he always does so.
 
 ## Key facts
 
-- His prose tested at an eighth- and ninth-grade reading level, which pleased him (p. 27).
-- *The Tipping Point* reached the bestseller list two or three years after publication, after long promotion (p. 40).
-- He looks for subjects whom he likes, and avoids attack pieces (p. 25).
-- A playwright copied parts of his 1997 profile "Damaged". He answered with "Something Borrowed", an essay that partly defends her (pp. 55-60).
-- He once tried on purpose to write like Michael Lewis (p. 45).
+- His prose tested at an eighth- and ninth-grade reading level, which pleased him ([[gladwell-class-guide]], p. 27).
+- *The Tipping Point* reached the bestseller list two or three years after publication, after long promotion ([[gladwell-class-guide]], p. 40).
+- He looks for subjects whom he likes, and avoids attack pieces ([[gladwell-class-guide]], p. 25).
+- A playwright copied parts of his 1997 profile "Damaged". He answered with "Something Borrowed", an article that partly defends her ([[gladwell-class-guide]], pp. 55-60).
+- He once tried on purpose to write like Michael Lewis ([[gladwell-class-guide]], p. 45).
 
 ## Relationships
 
-- [[david-sedaris]] — another nonfiction writer in this wiki. Sedaris builds essays on his own life ([[sedaris-class-guide]], p. 12). Gladwell warns against first-person writing ([[gladwell-class-guide]], p. 14).
+- [[david-sedaris]] — another nonfiction writer in this wiki. Sedaris's guide tells writers to find stories in their own daily lives ([[sedaris-class-guide]], p. 12). Gladwell's guide warns against first-person writing ([[gladwell-class-guide]], p. 14).
 
 ## Appears in
 
@@ -44,5 +43,5 @@ He is known for teaching three things. The first is how to make a hard idea clea
 
 ## Contradictions / open questions
 
-- He warns against the first person (p. 14), yet "Something Borrowed" is told in it (pp. 55-60). The likely reason is that he was part of the dispute.
-- The guide dates *David and Goliath* to 2015 (p. 2). Check the first-edition date before you cite it.
+- His guide warns against the first person ([[gladwell-class-guide]], p. 14), yet "Something Borrowed" is told in it ([[gladwell-class-guide]], pp. 55-60). This wiki's reading is that he uses it because he was part of the dispute.
+- The guide dates *David and Goliath* to 2015 ([[gladwell-class-guide]], p. 2). Check the first-edition date before you cite it.

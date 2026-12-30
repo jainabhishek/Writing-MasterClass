@@ -19,7 +19,7 @@ tags: [character, childhood, young-readers, dialogue, revision, rejection, censo
 
 Blume opens with a story. A woman had read 47 books on how to write fiction and was getting nowhere. Blume told her that 47 good novels would have served her better (p. 2). That is the spirit of the guide: read, write a lot, and trust your own voice.
 
-Her method starts with a person, not a plot. She writes scenes to find out who the character is and what happens. She draws on a childhood that she still remembers in detail. The assignments lead toward a full draft of a novel (p. 3). The guide also covers editors, rejection, and censorship in a personal way.
+Her method starts with a person, not a plot. She gets to know a character by writing (p. 14). She draws on a childhood that she still remembers in detail. The assignments lead toward a full draft of a novel (p. 3). The guide also covers editors, rejection, and censorship in a personal way.
 
 ## Lessons
 
@@ -38,7 +38,7 @@ Her method starts with a person, not a plot. She writes scenes to find out who t
 
 - Return to the child whom you were. She uses remembered details to get back into that mind (p. 9).
 - Do not simplify. Children have complicated lives and want reality (p. 9).
-- The ages 11 and 12 interest her most, because everything is still possible (p. 9).
+- The ages 11 and 12 fascinate her, because everything is still possible (p. 9).
 - Hook young readers at once. An adult may give a book 100 pages, and a child will not (p. 9).
 - Stay away from themes. Give situations and people, and let readers find the meaning (p. 9).
 - Read good books, both classic and current. Notice what you do not want to do as well (p. 9).
@@ -86,7 +86,7 @@ This case study is *In the Unlikely Event*, a novel built on real events in her 
 ### Process (pp. 27-28)
 
 - **First draft:** get everything down, and do not criticize it (p. 27).
-- **The middle:** it is hard for everyone. Look in your notebooks for what could happen (p. 27).
+- **The middle:** it is hard. Look in your notebooks for what could happen (p. 27).
 - **Second draft:** look for surprises and the shape. Go deeper into character, and do not worry much about plot yet (p. 27).
 - **Later drafts:** find what is not working, then cut and tighten. Do not fall in love with the story (p. 27).
 - Read polished drafts aloud, in small amounts, or you stop hearing them (p. 27).
@@ -97,14 +97,14 @@ This case study is *In the Unlikely Event*, a novel built on real events in her 
 - You need an agent now, although she did not at the start. Research agents, and send only your strongest work (p. 29).
 - Try what an editor suggests. Even a wrong idea can lead to the right one (p. 31). But a change so drastic that it makes a different book goes too far (p. 31).
 - *Summer Sisters* was rejected by three editors before one said that she knew how to make it work. It became Blume's bestselling book (pp. 31-32).
-- Rejection continues after success, in the form of reviews. Look for the useful part, save the praise, and use the rest as fuel (p. 33).
+- Rejection continues after success, in the form of reviews. Look for what is right in a review. Save the praise and use it as fuel. If nothing else helps, prove the gatekeeper wrong (p. 33).
 - Do not write to trends. A trend is over before your book appears (p. 34).
 - Expect limited control over titles and covers, and expect to promote the book yourself (p. 34).
 
 ### Controversy (pp. 36-37)
 
-- Difficult material belongs if it shows character or moves the story. If not, cut it (p. 36).
-- Leave the censor outside the room when you write (p. 36).
+- Difficult material belongs if it shows character, moves the story, or is something that you really want to explore. If not, cut it (p. 36).
+- Leave fear outside the room when you write, and do not censor yourself (p. 36).
 - Some honest books will not suit everyone, and she accepts that (p. 36).
 
 ## Exercises
@@ -139,16 +139,16 @@ The guide prints short excerpts, which makes it useful for close reading.
 - *Starring Sally J. Freedman as Herself*: a child's shame after an accident (p. 16). Strong feeling sits in an ordinary event.
 - *Tiger Eyes*: a short exchange in which a girl says that she will not talk yet (p. 20). The refusal carries the grief.
 - *Then Again, Maybe I Won't*: two boys fail to find what one of them has promised to show, and the other pretends not to care (p. 20).
-- *Deenie*: a mother blames her daughter over lunch after a failed appointment (p. 25). Nobody states the real problem.
+- *Deenie*: a mother blames her daughter over lunch after a failed appointment (p. 25). The mother blames slouching, although someone at the agency noticed something odd in how Deenie moves.
 
 ## Distinctive positions
 
 - Read novels, not books about writing (p. 2).
 - No fixed rules. Whatever works for you is right (p. 40).
 - Character comes first, and plot comes from it (pp. 14, 23). [[rl-stine]] calls his own books plot-driven ([[stine-class-guide]], p. 12).
-- No themes (p. 9). The guide still asks how you will convey the meaning (p. 10), so her point is about preaching, not emptiness.
+- No themes (p. 9). The guide still asks how you will convey the meaning, and says that good novels do not preach (p. 10). This wiki reads her point as a warning about preaching.
 - Writer's block does not exist (p. 27). [[amy-tan]] treats it as a real struggle ([[tan-class-guide]], p. 6).
-- Age categories are a nuisance (p. 34). Stine builds his method on them ([[stine-class-guide]], pp. 21-25).
+- She hates age categories, but she still tells you to be aware of your audience (p. 34). Stine builds his method on them ([[stine-class-guide]], pp. 21-25).
 
 ## Concepts
 
@@ -175,6 +175,6 @@ The guide prints short excerpts, which makes it useful for close reading.
 ## Connections
 
 - [[judy-blume]] — the writer.
-- [[stine-class-guide]] — the other guide on writing for young readers, with nearly opposite advice on outlines.
+- [[stine-class-guide]] — the other guide on writing for young readers, with a stricter rule on outlines. Stine requires one before the draft ([[stine-class-guide]], p. 12). Blume works scene by scene (p. 23), and her guide assigns a plot calendar or an outline (p. 26).
 
 **Faults in the source:** the topic list on p. 12 repeats the list from p. 9 and does not match the chapter. Page 26 mentions an "emotional timeline" that no earlier assignment sets up.

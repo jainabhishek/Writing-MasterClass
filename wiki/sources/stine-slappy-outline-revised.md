@@ -21,7 +21,7 @@ This outline has 26 numbered beats. An editor accepted it after rejecting the fi
 
 Luke Harrison, 12, narrates. Luke, his sister Kelly, and their friend Jamal are building a propane-powered drone in the garage. Luke's father makes horror films. Two living dummies appear at the garage door (p. 2). Green-eyed Slappy is cruel. His twin Snappy keeps asking him to be kind (pp. 4-5).
 
-The kids try to prove that the dummies are alive, and each proof fails (pp. 4-6). Slappy locks Luke in a glass case (p. 5). On a film set, he holds Kelly captive and feeds Luke insults through an earpiece to say to the film's producer (p. 7). The twins fight and blow up the garage, and this time Dad sees it (pp. 8-9). The kids ask Dad to spare the "good" twin. Dad burns Slappy. Then Snappy says that he only pretended to be nice (p. 9).
+The kids try to prove that the dummies are alive, and each proof fails (pp. 4-6). Slappy locks Luke in a glass case (p. 5). On a film set, he holds Kelly captive and feeds Luke insults through an earpiece. Luke must say them to the film's producer and to his own father (p. 7). The twins fight and blow up the garage, and this time Dad sees it (pp. 8-9). The kids ask Dad to spare the "good" twin. Dad burns Slappy. Then Snappy says that he only pretended to be nice (p. 9).
 
 ## Lessons
 
@@ -29,19 +29,19 @@ The kids try to prove that the dummies are alive, and each proof fails (pp. 4-6)
 
 Both documents are evidence of what Stine did. The guide does not say why the editor rejected the first. The "solves" column is this wiki's reading.
 
-| Plot point | Original ([[stine-slappy-outline-original]]) | Revised | What the change solves |
+| Plot point | Original outline | Revised outline (this source) | What the change solves |
 |---|---|---|---|
-| The burning in the prologue | The fake dummy opens its eyes and screams (p. 1) | Mahar screams, and calls the fake "a useless lifeless hunk of wood" (pp. 1-2) | A copy should not be alive. The maker's false grief also hides the trick better. |
-| First sight of the twins | Second dummy at the end of beat 25 (p. 10) | Both together at the end of beat 5 (p. 2) | The book delivers its title at once. |
-| The twins' natures | Both cruel (pp. 9-10) | One cruel, one gentle, it seems (pp. 4-5) | Each scene gets conflict and comedy, and the ending gets a false lead. |
+| The burning in the prologue | The fake dummy opens its eyes and screams ([[stine-slappy-outline-original]], p. 1) | Mahar screams, and calls the fake "a useless lifeless hunk of wood" (pp. 1-2) | A copy should not be alive. The maker's false grief also hides the trick better. |
+| First sight of the twins after the prologue | Second dummy at the end of beat 25 ([[stine-slappy-outline-original]], p. 10) | Both together at the end of beat 5 (p. 2) | The book delivers its title at once. |
+| The twins' natures | Both cruel ([[stine-slappy-outline-original]], pp. 9-10) | One cruel, one gentle, it seems (pp. 4-5) | Each scene gets conflict and comedy, and the ending gets a false lead. |
 | Hero and cast | Gabe, sister, timid cousin, two parents, grandfather | Luke as narrator, sister, friend, father | Fewer people, one close viewpoint, and a use for each person. |
-| Main setting | Grandparents' old house and basement (p. 2) | Garage, attic of film props, film set (pp. 2, 3, 6) | Places grow from the father's job, and the story keeps moving. |
-| How the dummies wake | Online article, paper, two sets of magic words (pp. 5-6, 9) | They are already alive (p. 2) | No rules to explain, so the danger starts sooner. |
-| What drives the middle | Who made this mess? (pp. 6-8) | How do we prove it? (pp. 3-6) | The kids act on a goal, and no longer only react. |
-| Why adults do not believe | Gabe plays pranks (p. 7) | Luke plays pranks, and Dad sells scares for a living (pp. 2-3) | The disbelief has a clear reason that lasts. |
-| Type of harm | Dead fish, broken ankle, a push from a window (pp. 6-9) | Glass case, insults, an explosion that hurts nobody (pp. 5, 7, 8) | Still tense, but more playful and less like real violence. |
-| Climax | Grandfather explains and fights, and the twins kill each other (pp. 9-11) | Dad finally sees, and the kids choose which twin to save (pp. 8-9) | The kids' own decision causes the ending. |
-| Last twist | A new third dummy, Happy (p. 11) | Snappy drops his act (p. 9) | The surprise was in front of the reader all along. |
+| Main setting | Grandparents' old house and basement ([[stine-slappy-outline-original]], p. 2) | Garage, attic of film props, film set (pp. 2, 3, 6) | Places grow from the father's job, and the story keeps moving. |
+| How the dummies wake | Online article, paper, two sets of magic words ([[stine-slappy-outline-original]], pp. 5-6, 9) | They are already alive (p. 2) | No rules to explain, so the danger starts sooner. |
+| What drives the middle | Who made this mess? ([[stine-slappy-outline-original]], pp. 6-8) | How do we prove it? (pp. 3-6) | The kids act on a goal, and no longer only react. |
+| Why adults do not believe | Gabe plays pranks ([[stine-slappy-outline-original]], p. 7) | Luke plays pranks, and Dad sells scares for a living (pp. 2-3) | The disbelief has a clear reason that lasts. |
+| Type of harm | Dead fish, broken ankle, a push from a window ([[stine-slappy-outline-original]], pp. 6-9) | Glass case, insults, an explosion that hurts nobody (pp. 5, 7, 8) | Still tense, but more playful and less like real violence. |
+| Climax | Grandfather explains and fights, and the twins kill each other ([[stine-slappy-outline-original]], pp. 9-11) | Dad finally sees, and the kids choose which twin to save (pp. 8-9) | The kids' own decision causes the ending. |
+| Last twist | A new third dummy, Happy ([[stine-slappy-outline-original]], p. 11) | Snappy drops his act (p. 9) | The surprise was in front of the reader all along. |
 
 ### What a writer can copy
 

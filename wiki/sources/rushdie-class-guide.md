@@ -17,9 +17,9 @@ tags: [fiction, magical-realism, identity, openings, revision, outlining]
 
 ## Summary
 
-The class title appears on the cover image (p. 1), but the text capture does not hold it. The guide is short on direct instruction. Much of it covers Rushdie's life, influences, and books. Its best craft lessons are about how a realistic world makes the impossible believable (p. 12), and how one personal question can feed several novels (p. 14-15).
+The class title appears on the cover image (p. 1), but the text capture does not hold it. The guide is short on direct instruction. Much of it covers Rushdie's life, influences, and books. In this wiki's reading, its best craft lessons are about how a realistic world makes the impossible believable (p. 12), and how one personal question can feed several novels (p. 14-15).
 
-Be careful about who is speaking. The four-stage editing method (p. 7) is a general method that the guide says many fiction writers "like Salman" use. Most of its text also appears in [[tan-class-guide]] (p. 14) and [[jemisin-class-guide]] (p. 27), and part of it is in [[baldacci-class-workbook]] (p. 67). The outline steps (p. 15) are for "some writers", and the guide does not say that Rushdie outlines this way. Do not cite either one as his personal practice.
+Be careful about who is speaking. The four-stage editing method (p. 7) is a general method that the guide says many fiction writers "like Salman" use. Most of its text also appears in [[tan-class-guide]] (p. 14) and [[jemisin-class-guide]] (p. 27), and part of it is in [[baldacci-class-workbook]] (p. 67). Rushdie says that some writers like to map out a story first (p. 15). The outline steps that follow are the guide's, and it does not say that he outlines this way. Do not cite either one as his personal practice.
 
 ## Lessons
 
@@ -38,7 +38,7 @@ Be careful about who is speaking. The four-stage editing method (p. 7) is a gene
 
 ### Treat the first line as a contract
 
-Joseph Heller told Rushdie that most books grow from one sentence. The guide builds a method on this (p. 6):
+Joseph Heller told Rushdie that most books grow from one sentence. The guide adds its own method (p. 6):
 
 1. Ask what type of novel you are writing: a comedy, an epic, or a thriller.
 2. Write an opening that fits. It can be grand, simple, contradictory, or assertive.
@@ -46,9 +46,9 @@ Joseph Heller told Rushdie that most books grow from one sentence. The guide bui
 
 ### Write magical realism
 
-- **Know the definition.** Magical realism sets fantastic people and events against a realistic background. It differs from fantasy because the setting is a place, culture, or moment that existed (p. 12).
+- **Know the definition.** The guide says that magical realism sets fantastic people and events against a realistic background. It differs from fantasy because the setting is a place, culture, or moment that existed (p. 12).
 - **Make the real parts very precise.** The guide says that Rushdie's real parts are as detailed as historical fiction. Because of this, readers accept a telepathic hero in *Midnight's Children* (p. 12).
-- **Give each layer a job.** The realistic parts show the situation that you criticize. The magical parts make the criticism (p. 12).
+- **Give each layer a job.** When the form carries social or political comment, the realistic parts show the situation, and the magical parts criticize it. Rushdie says that the first makes the second possible (p. 12).
 - **Use little magic.** The guide calls it a "seasoning best used in moderation" (p. 12).
 - **Learn from Dickens.** Rushdie sees natural backgrounds and surreal foregrounds in his work. We believe the outsize characters because we believe their world (p. 12).
 - **Use the contrast for tension or for large ideas**, such as survival, isolation, and absurdity (p. 12).
@@ -63,7 +63,7 @@ Rushdie's fiction returns to the question "Who am I?" (p. 14). The guide follows
 | *Shame* | Family ties to Pakistan | A narrator who tells the tale from England, distant and close at once |
 | *The Satanic Verses* | The immigrant self | Two Indian Muslim actors who fall from a plane and search for selfhood |
 
-A writer can copy the pattern. Name the question that you live with. Then give each side of it a different character, place, or form.
+This wiki suggests that you copy the pattern. Name the question that you live with. Then give each side of it a different character, place, or form.
 
 - **Write to recover a lost place.** He wrote *Midnight's Children* to win back an India that he had left (p. 15).
 - **Write from your whole self.** He told *The New York Times Magazine* that *The Satanic Verses* was the first time he did so (p. 15).
@@ -89,7 +89,7 @@ Rushdie went into hiding in 1989, after Iran's leader called the book blasphemou
 
 ## Exercises
 
-Three assignments come from Rushdie himself (p. 13):
+Three assignments come from Rushdie himself (p. 13). The "Trains" notes are this wiki's reading.
 
 - **The old flame.** A happily married character meets a former lover. Write what the story means if the lover is real, and what it means if the lover is a ghost or a vision. Trains the choice between realism and the surreal.
 - **The saucer on the lawn.** A flying saucer lands in a quiet suburb, does nothing, and vanishes after a day. Imagine the strange effects that it leaves behind. Trains consequence: one impossible event, then a realistic response.
@@ -104,8 +104,8 @@ Three assignments come from Rushdie himself (p. 13):
 
 ## Distinctive positions
 
-- Magic works only when the realism is strict (p. 12).
-- A story may hold every tone at once (p. 6).
+- The more exact the realism, the more easily the reader believes the magic (p. 12).
+- One story can hold history, fantasy, tragedy, and farce at once (p. 6).
 - The freedom to offend is part of free expression (p. 14).
 - Too much editing can crush the first inspiration (p. 7). This is house text, so do not credit it to him alone.
 
@@ -127,6 +127,6 @@ Three assignments come from Rushdie himself (p. 13):
 ## Connections
 
 - [[salman-rushdie]] — the instructor.
-- [[tan-class-guide]] — shares the editing text (p. 14), and recommends *Midnight's Children* (p. 24).
-- [[jemisin-class-guide]] — shares the editing text and some outline text (p. 27), and names *Midnight's Children* as magical realism (p. 8).
-- [[gorman-class-guide]] — also gives a ten percent cut, for poems (p. 28).
+- [[tan-class-guide]] — shares the editing text ([[tan-class-guide]], p. 14), and recommends *Midnight's Children* ([[tan-class-guide]], p. 24).
+- [[jemisin-class-guide]] — shares the editing text and some outline text ([[jemisin-class-guide]], p. 27), and names *Midnight's Children* as magical realism ([[jemisin-class-guide]], p. 8).
+- [[gorman-class-guide]] — also gives a ten percent cut, for poems ([[gorman-class-guide]], p. 28).

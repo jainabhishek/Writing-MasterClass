@@ -9,7 +9,7 @@ tags: [novelist, magical-realism, identity, free-expression]
 
 # Salman Rushdie
 
-> Novelist and essayist, born in Bombay. He is known for magical realism, for *Midnight's Children*, and for his defense of free expression.
+> Novelist and essayist, born in Bombay ([[rushdie-class-guide]], p. 2). He is known for magical realism, and for his defense of free expression ([[rushdie-class-guide]], pp. 12, 14).
 
 ## Overview
 
@@ -33,8 +33,8 @@ In 1989 Iran's leader called *The Satanic Verses* blasphemous. Rushdie went into
 
 ## Known for teaching
 
-- [[genre-conventions]] — magical realism needs strict realism.
-- [[openings]] — the first line is a contract with the reader.
+- [[genre-conventions]] — in magical realism, exact real detail makes the magic believable.
+- [[openings]] — the first line as a contract with the reader, which is the guide's image.
 - [[theme-and-meaning]] — invented stories can carry truth.
 - [[setting-and-worldbuilding]] — readers accept strange people in a world that they believe.
 
@@ -42,7 +42,7 @@ In 1989 Iran's leader called *The Satanic Verses* blasphemous. Rushdie went into
 
 - He names Dickens as a primary influence, and praises his real settings with outsize characters ([[rushdie-class-guide]], p. 12).
 - His reading list includes a novel by [[margaret-atwood]] ([[rushdie-class-guide]], p. 13).
-- [[amy-tan]] recommends *Midnight's Children* to her students ([[tan-class-guide]], p. 24).
+- [[amy-tan]] recommends *Midnight's Children* to new writers ([[tan-class-guide]], p. 24).
 
 ## Appears in
 

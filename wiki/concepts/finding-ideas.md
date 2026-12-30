@@ -14,16 +14,16 @@ tags: [ideas, observation, what-if, premise, curiosity]
 
 - **An idea can be tiny.** Blume says that one small thing can start a whole book ([[blume-class-guide]], p. 5). Mosley began with one sentence about fire ants ([[mosley-class-guide]], p. 2). Oates found the subject of *Blonde* in an early photograph of Marilyn Monroe ([[oates-class-workbook]], pp. 50-51).
 - **New ideas join old things.** Patterson takes this from Arthur Koestler ([[patterson-class-guide]], p. 8). Blume's *Margaret* joined three sparks ([[blume-class-guide]], p. 7). Brown joined old-world history and modern science ([[brown-class-guide]], p. 20).
-- **Pay attention in ordinary places.** Sedaris treats every trip outside as work ([[sedaris-class-guide]], p. 12). Rhimes collects overheard talk and obituaries ([[rhimes-class-guide]], pp. 7-8). Baldacci looks at a normal scene and imagines a secret under it ([[baldacci-class-workbook]], p. 7).
-- **Keep every idea in one place.** Patterson uses a file folder ([[patterson-class-guide]], p. 8). Gladwell keeps a mental "back shelf" of things with no use yet ([[gladwell-class-guide]], p. 11).
+- **Pay attention in ordinary places.** Sedaris treats every trip outside as work ([[sedaris-class-guide]], p. 12). Rhimes's guide sends you to collect overheard talk and obituaries ([[rhimes-class-guide]], p. 8). Baldacci looks at a normal scene and imagines a secret under it ([[baldacci-class-workbook]], p. 7).
+- **Keep every idea in one place.** Patterson uses a file folder ([[patterson-class-guide]], p. 8). Gladwell's guide tells you to build a "back shelf" of things with no use yet ([[gladwell-class-guide]], p. 11).
 
 ## Methods to try
 
-- **Baldacci's prism.** Take a dull sight. Ask what it could be hiding. Gardeners at the White House became spies who signal each other ([[baldacci-class-workbook]], p. 7).
+- **Baldacci's prism.** Take a dull sight. Ask what it could be hiding. Baldacci watched tourists and gardeners at the White House. The sight gave him the spies in *The Target*, who signal each other on the lawn ([[baldacci-class-workbook]], p. 7).
 - **Jemisin's Element X.** Change one thing about the world. Then ask what else changes because of it ([[jemisin-class-guide]], p. 10).
 - **Stine's three departments.** Look in experience, memory, and imagination. From memory, take an old fear. From experience, take something that you love and make it creepy ([[stine-class-guide]], p. 7). Or start from a title (p. 10).
-- **Brown's question.** Ask what you *want* to know, not only what you know. Then look for a moral gray area inside that subject ([[brown-class-guide]], p. 19).
-- **Collins's object.** Describe something near you until it opens a memory ([[collins-class-workbook]], p. 8).
+- **Brown's guide: the question.** Ask what you *want* to know, not only what you know. Then look for a moral gray area inside that subject ([[brown-class-guide]], p. 19).
+- **Collins's workbook: the object.** Describe something near you until it opens a memory ([[collins-class-workbook]], p. 8).
 - **Oates's familiar stranger.** Interview a person whom you think you know. An interview with her mother gave her ideas for two novels ([[oates-class-workbook]], p. 28).
 - **Woodward's bacon test.** Look for a fact so surprising that a reader stops eating breakfast. If a better story appears, follow it ([[woodward-class-guide]], p. 10).
 
@@ -38,11 +38,11 @@ tags: [ideas, observation, what-if, premise, curiosity]
 
 ## Where the writers disagree
 
-**Do you start from an idea at all?** Atwood never does. She starts from characters, voices, scenes, and objects, and thinks that readers discover the ideas later ([[atwood-class-guide]], p. 7). Brown starts from a question and a world, and lets them suggest the characters ([[brown-class-guide]], p. 19). A thriller needs a question that can be answered. A voice-led novel can find its question late.
+**Do you start from an idea at all?** Atwood never does. She starts from characters, voices, scenes, and objects, and thinks that readers discover the ideas later ([[atwood-class-guide]], p. 7). Brown's guide starts from a question and a world. For *Digital Fortress*, that world helped Brown find the characters ([[brown-class-guide]], p. 19). *This wiki's reading:* a thriller needs a question that can be answered. A voice-led novel can find its question late.
 
-**Do you begin at once, or wait?** Stine says to sit down when an idea comes, flesh it out, and go for it ([[stine-class-guide]], p. 10). Blume lets an idea simmer, for years if necessary, and calls that valuable creative time ([[blume-class-guide]], p. 5).
+**Do you begin at once, or wait?** Stine's guide says to sit down when an idea comes, flesh it out, and go for it ([[stine-class-guide]], p. 10). Blume's guide accepts both ways. You may start at once, or let the idea simmer for years, and the wait is also creative work ([[blume-class-guide]], p. 5). Blume began *Margaret* as soon as she connected with its heroine (p. 7).
 
-**Must it come from deep inside?** Blume says that what inspires you deep inside gives the best stories ([[blume-class-guide]], p. 5). Stine urges you to drop that belief. None of his more than 300 books came "from his heart" ([[stine-class-guide]], p. 6). Oates stands with Blume: write about what haunts you ([[oates-class-workbook]], p. 19).
+**Must it come from deep inside?** Blume says, "Always dig deep inside yourself, write what's there" ([[blume-class-guide]], p. 34). Stine urges you to drop that belief. None of his more than 300 books came "from his heart" ([[stine-class-guide]], p. 6). Oates's workbook stands with Blume: write about what haunts you ([[oates-class-workbook]], p. 19).
 
 *This wiki's suggestion:* if you have many unused ideas, follow Stine and start one today. If you start often and stop at page ten, let the next one simmer, and add a second spark first. Personal pain is one good source, and not an entry ticket.
 
@@ -57,7 +57,7 @@ tags: [ideas, observation, what-if, premise, curiosity]
 
 1. Collect ten ideas in a week. Keep the one or two that stay in your mind ([[rhimes-class-guide]], p. 8).
 2. List ten events, ten characters, and ten old stories. Combine one of each, and begin ([[atwood-class-guide]], p. 12).
-3. Take two random news stories, and link them in a plausible way ([[baldacci-class-workbook]], p. 10).
+3. Take two random news stories, and invent a believable link between them ([[baldacci-class-workbook]], p. 10).
 4. In the evening, list twenty things that you did, out of order. Grow one into a piece ([[collins-class-workbook]], p. 9).
 5. Write down each daydream when you catch it. Return to the list when you need a story ([[mamet-class-guide]], p. 11).
 

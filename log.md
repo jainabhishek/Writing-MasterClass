@@ -54,3 +54,45 @@ Append-only. Newest at the bottom.
 - tools/check_citations.py: no wrong page numbers. One quote is not in any capture: the title of a poem that gorman-class-guide prints only as an image (p. 12).
 - 24 random claims from concept pages compared by hand with their cited pages: all supported
 - error in the sources: the "magic lantern" remark is credited to Gladwell in one guide and to Woodward in another
+
+## [2026-12-29] schema | Rules about speakers, exceptions, and copies
+- CLAUDE.md: added "Name the real speaker", "Add nothing", the assumption about chapter quotes with no name, the writer's own exception, the limit of 12 copied words, and the `(p. N, image)` mark
+- sources.tsv: a fourth column says how each capture is made
+- tools: rewrote check_citations and extract_pdfs; added shared_text and test_tools; pdf2txt now retries OCR and stops if it fails
+
+## [2026-12-29] lint | Review of the whole wiki, round 1
+- an independent reviewer compared about 900 claims and found eight blockers: staff text and outsiders' ideas credited to the writer, added causes, missing exceptions, and tools that missed what they said they caught
+- every page was then compared with its sources again, for the same kinds of mistake
+- several disagreements were not real, and are gone or corrected
+- all 37 captures made by the script match a new extraction word for word
+
+## [2026-12-29] schema | One meaning for a page number on a source page
+- CLAUDE.md: `(p. N)` on a source page always means that page's own source; also corrected the rule about chapter quotes, which said that the signed ones always name the teacher
+- captures.tsv is new: it held the number of pages and words in each capture (round 3 replaced this)
+- check_citations: a named source is the only one that counts, and a page number that it cannot read is a problem
+
+## [2026-12-29] lint | Review of the whole wiki, round 2
+- a second reviewer compared about 700 claims and found two blockers: the rule about chapter quotes, and a gap in check_citations. No quote was invented or credited to the wrong person.
+- 52 page numbers on source pages now name the other source that they mean
+- six paraphrases were a little simpler than their pages, and are corrected
+
+## [2026-12-29] schema | Strict page numbers, and a fingerprint for each page
+- check_citations: only the forms in CLAUDE.md count as page numbers; any other form is a problem. Before, the tool looked for known bad forms, and each review found another one.
+- check_citations: a quotation needs enough words outside square brackets to look up
+- captures.tsv: a fingerprint of the words on each page, so that extract_pdfs finds one changed word. OCR pages get a note, because OCR varies between runs.
+
+## [2026-12-29] lint | Review of the whole wiki, round 3
+- a third reviewer compared about 850 claims. It found no invented quote, no false number, and no false disagreement; its three blockers were in the tools
+- 28 sentences credited a writer with text that MasterClass staff wrote; they now credit the writer's guide or workbook
+- two sentences about the evil twin in Stine's first outline now say when the twin is revealed
+
+## [2026-12-29] schema | Numbers in brackets, whole words, and unknown options
+- check_citations: "(5)", "[5]", "(page 5)", and "([[src]], 5)" are now problems. The entry "Strict page numbers" says that any other form is a problem, but the tool missed these. It still only counts "page 5" outside a bracket.
+- check_citations: each citation in brackets needs its own page number; another citation of the same source is no excuse
+- check_citations: a quotation must start and end at a whole word of the source, so "able to write" no longer matches "unable to write"
+- every tool refuses an unknown option before it writes a file
+
+## [2026-12-29] lint | Review of the whole wiki, round 4
+- a fourth reviewer found no invented quote, no false number, no wrong page number, and no false disagreement. Its three blockers were in check_citations.
+- 19 sentences presented advice in a guide as the writer's own habit; they now say who gives the advice
+- the publishing page now has the exception that Gay's guide allows for self-publishing

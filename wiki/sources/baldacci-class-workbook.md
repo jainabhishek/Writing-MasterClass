@@ -26,12 +26,12 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 ### Genre (p. 3)
 
 - A **mystery** creates suspense by withholding information. A **thriller** often shows the reader the danger before the hero sees it.
-- A **mystery/thriller** does both. Baldacci places his own books there.
+- A **mystery/thriller** does both. Baldacci calls himself a mystery/thriller writer (p. 36).
 
 ### Ideas (pp. 7-10)
 
 - Use the **writer's prism**. Take an ordinary sight, and imagine a secret under it. Tourists and gardeners outside the White House became spies signaling each other in *The Target* (p. 7).
-- Choose problems with moral complexity. If good and bad are easy to tell apart, the story becomes predictable (p. 8).
+- Choose problems with moral complexity. If good and bad are easy to tell apart, the story can become predictable (p. 8).
 - Save news stories, and read widely. Reports of football head injuries led to Amos Decker, who has perfect recall (p. 8).
 - Follow passion, whether or not you are an expert. Join unrelated interests. Do not chase trends that you do not care about (pp. 9-10).
 
@@ -60,13 +60,13 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 
 - Open with a **Big Pop**, an event that is out of the ordinary for the character. You may mislead the reader, but never confuse the reader (p. 31).
 - If the book starts slowly, use a prologue from near the climax, or from the event that started the story (p. 32).
-- Keep chapters to three to five pages. Answer one question, and raise a bigger one (p. 32).
+- Keep chapters short. Baldacci's run to three to five pages. Answer one question, and raise a bigger one (p. 32).
 - A scene can advance plot, give information, or deepen character. Try to do more than one (p. 34).
 - Compress. Start at the most important moment. Cut adverbs and extra words. Replace a long description with one strong detail. Shorten speech (p. 33).
 
 ### Suspense and clues (pp. 36-41)
 
-- Open with a **loss**, and end with **payback** (pp. 36-37).
+- Baldacci likes to open with a **loss**, and he always ends with **payback** (pp. 36-37).
 - Aim for "anticipation", not for tension or suspense (p. 37).
 - Misdirect by choosing where the reader looks. *The Fix* draws attention to the woman, but the man has the gun (p. 37).
 - List every promise that the story makes, and keep them all by the end (p. 38).
@@ -80,10 +80,10 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 - Baldacci calls flaws "deepening character traits" (p. 44). Give people baggage that affects the present story (p. 44).
 - Know what everyone wants, including the villain, and make it credible (p. 45).
 - Build characters from observed details of many people (pp. 45, 48).
-- Plan a **nadir**, the character's lowest point (p. 45). A small kind act can win sympathy for a hard character (p. 45).
+- Plan a **nadir**, the character's lowest point (p. 45). A small kind act can win sympathy for a hard character. The workbook takes this from Blake Snyder, who named it "save the cat" (p. 45).
 - Expect change, good or bad, fast or slow, loud or quiet. Every change needs a reason (p. 46).
 - Give the sidekick a different skill and full depth. The sidekick may even dislike the hero. Delay romance (p. 47).
-- "Psycho" is a lazy explanation for a villain. Build a history and a belief system (pp. 47-48).
+- "Psycho" is a lazy explanation for a villain. Build a history and a belief system. The workbook draws here on Robert McKee, who argues that people do what they see as right (pp. 47-48).
 
 ### Dialogue (pp. 52-55)
 
@@ -103,16 +103,16 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 
 ### Process and block (pp. 63-64)
 
-- Baldacci wrote every night while he practiced law and raised a family. Consistency matters more than the hour or the place (pp. 63-64).
+- Baldacci wrote every night while he practiced law and raised a family. The workbook says to choose any hour, but to keep it consistent (p. 63). The place need not be perfect (p. 64).
 - Set a daily goal. Begin by editing yesterday's pages (pp. 63-64).
 - Block is normal. Take a shower, a walk, or a vacation. A self-made deadline can also help (p. 64).
 
 ### Editing and editors (pp. 66-67, 76-78)
 
 - Baldacci polishes early chapters while he drafts. Later he prints the whole book and marks it in red and blue (p. 66).
-- Fix structure first, then lines. The workbook says that trimming sentences can remove 10 percent (p. 66).
+- Fix structure first, then lines. The workbook says that trimming sentences can remove at least 10 percent (p. 66).
 - For each chapter, write one short answer to "What did I accomplish in this chapter?" (p. 67).
-- Rest the draft for weeks or months. Then let the book go, because over-editing can harm it (p. 67).
+- Rest the draft for weeks or months. Do not try to make everything perfect, because over-editing can harm the book. Then let it go, because the next book is waiting (p. 67).
 - Before you choose an editor, check past books, references, expectations, and personal chemistry (pp. 76-77). Take criticism seriously, but keep the final say (p. 78).
 
 ### Business and series (pp. 80-95)
@@ -122,7 +122,7 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 - Do your own publicity, and treat the publisher as a partner (p. 83). Meet booksellers, because they sell by hand (p. 87).
 - Keep your world rights, and let your agency sell them (p. 85).
 - Know the sums. A $50,000 advance at a 10 percent royalty on a $25 book needs 20,000 sales to earn out (p. 84).
-- In genre fiction, try to publish a book each year. Keep writing during the publicity (p. 88).
+- In genre fiction, try to write a book each year. Keep writing during the publicity (p. 88).
 - Start a series only if you want more time with the characters. Leave some problems unsolved, track your facts, and give new readers a short recap (pp. 90-92).
 - Persist after rejection, and use the useful part of it (pp. 94-95).
 
@@ -165,16 +165,16 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 
 **Evidence of craft: the hand edit of *The Innocent* (pp. 69-74).** These pages show what Baldacci did, not only what he advises.
 
-- He cut the first ten lines of p. 69, where Robie thinks ahead and counts. The attack now comes sooner.
+- He cut the first ten lines of p. 69, where Robie thinks ahead and counts. He kept the next five, which slow Robie down and bring the men close. The attack now comes sooner.
 - He cut lines that explain the fight, such as a remark on the enemy's strategy (p. 69).
 - He struck out a chapter number and wrote in a row of asterisks. The killings and the calm next morning now share a chapter (p. 71).
 - He kept "Robie slept soundly after killing five men." He cut the passage below it that explains Robie's lack of feeling (p. 71). One fact does the work.
-- He cut most of the train, passport, and customs detail, and a complaint about traffic (pp. 71-72).
+- He kept the short lines about the train and the flight. He cut the news that Robie reads on the way, the passage about his passport and customs, and a complaint about traffic (pp. 71-72).
 - He changed verbs from present to past in the aftermath (pp. 71-73). The attack stays in the present tense (pp. 69-70).
 - He changed little in the backstory about the target, which comes only after the action (p. 74).
 
 **Other examples**
-- *The Last Mile* (p. 56): two listeners do not understand the football talk. Their confusion shows Decker and Tommy forming a bond (p. 54).
+- *The Last Mile* (p. 56): two listeners do not understand the football talk. Readers share their confusion, but they see that Decker and Tommy are forming a bond (p. 54).
 - John Puller at a checkpoint in *Zero Day*: one short scene shows his father, his injury, and his manner (p. 32).
 - The outlines for [[baldacci-the-fix-outline|*The Fix*]] and [[baldacci-the-innocent-outline|*The Innocent*]], which the workbook offers as examples of following a tangent (p. 27).
 
@@ -182,9 +182,9 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 
 - The opening matters almost more than the ending (p. 35).
 - Leave almost all research out (p. 15).
-- You can write anywhere, and the space need not be private (pp. 63-64). [[dan-brown]] wants a space that is private and free of distractions ([[brown-class-guide]], p. 80).
-- Take a break when you are blocked (p. 64). Brown's guide answers doubt with a return to the ritual ([[brown-class-guide]], p. 87).
-- Publish yearly in genre fiction (p. 88). Writers of literary fiction may disagree, and the workbook says that their readers wait longer.
+- You can write anywhere, and the space need not be private (pp. 63-64). [[dan-brown]]'s guide asks for privacy and no distractions, but it agrees that the space need not be ideal ([[brown-class-guide]], p. 80).
+- Take a break when you are blocked, even a full vacation (p. 64).
+- Write a book a year in genre fiction. The workbook limits this rule: readers accept longer gaps from literary authors (p. 88).
 - The workbook is open about the ending. You may not know it when you outline (p. 29), but a sketch of it helps to shape the middle (p. 97).
 
 ## Concepts

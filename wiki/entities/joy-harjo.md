@@ -9,7 +9,7 @@ tags: [poet, musician, native-literature, memoir]
 
 # Joy Harjo
 
-> Poet, musician, and memoirist of the Mvskoke Nation. She became United States Poet Laureate in 2019 and served three terms.
+> Poet, musician, and memoirist of the Mvskoke Nation. She became United States Poet Laureate in 2019 and served three terms ([[harjo-class-guide]], p. 8).
 
 ## Overview
 
@@ -26,7 +26,7 @@ Her work mixes arts. She began the saxophone at 40, and she compares her writing
 
 ## How she works
 
-- She begins by listening ([[harjo-class-guide]], p. 4).
+- She says that poetry comes from listening ([[harjo-class-guide]], p. 4).
 - She treats poems as maps of places and relationships ([[harjo-class-guide]], p. 16).
 - She likes anaphora, which she calls call and response ([[harjo-class-guide]], p. 22).
 
@@ -40,7 +40,7 @@ Her work mixes arts. She began the saxophone at 40, and she compares her writing
 ## Relationships
 
 - Her "poetry ancestors" include Audre Lorde, Walt Whitman, and John Coltrane ([[harjo-class-guide]], p. 10-12).
-- [[amanda-gorman]] also asks writers to list their literary forebears ([[gorman-class-guide]], p. 9).
+- [[amanda-gorman]]'s guide also asks writers to list their literary forebears ([[gorman-class-guide]], p. 9).
 
 ## Appears in
 
@@ -48,4 +48,4 @@ Her work mixes arts. She began the saxophone at 40, and she compares her writing
 
 ## Contradictions / open questions
 
-- She accepts silence and waiting when no words come ([[harjo-class-guide]], p. 27). [[amanda-gorman]] answers block with quantity and a daily habit ([[gorman-class-guide]], p. 26).
+- Her guide allows silence and patience when no words come, but it also tells you to go out and take notes ([[harjo-class-guide]], p. 27). [[amanda-gorman]]'s guide answers block with quantity and a daily habit first ([[gorman-class-guide]], p. 26). It is a difference of emphasis.

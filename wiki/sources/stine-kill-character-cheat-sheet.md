@@ -28,11 +28,11 @@ The sheet lists six people from a horror novel about cheerleaders ([[stine-class
 - **Match the body to the mood.** Madison is thin, pale, sharp-nosed, and tense, and she has played the violin since she was three (p. 2).
 - **Add one flaw to a pleasant person.** Sid is good-looking except for his ears (p. 2).
 
-**What is missing.** The sheet has no backstory beyond a phrase, no arc, and no hint of who kills whom. Only Gretchen's motivation is clear, although the guide says that a sheet includes motivations. For the others, you must infer it. Several traits, such as the icy rich girl, are familiar types. The sheet is a memory aid, not a full portrait.
+**What is missing.** This is the wiki's reading. The sheet has no backstory beyond a phrase, no arc, and no hint of who kills whom. Only Gretchen's motivation is clear, although the guide says that a sheet includes motivations. For the others, you must infer it. Several traits, such as the icy rich girl, are familiar types. The sheet is a memory aid, not a full portrait.
 
 ## Exercises
 
-The guide asks you to copy this format for every major character before you start a first draft ([[stine-class-guide]], p. 41). For a stronger sheet, add one line for what each person wants, and one line for what each person thinks of the hero.
+The guide asks you to copy this format for every major character before you start a first draft ([[stine-class-guide]], p. 41). For a stronger sheet, this wiki suggests that you add one line for what each person wants, and one line for what each person thinks of the hero.
 
 ## Concepts
 
@@ -44,4 +44,4 @@ The guide asks you to copy this format for every major character before you star
 
 - [[stine-class-guide]] — chapter 18 explains the method.
 - [[rl-stine]] — the writer.
-- [[jemisin-class-guide]] — a deeper alternative: a three-level character pyramid (p. 23).
+- [[jemisin-class-guide]] — a deeper alternative: a three-level character pyramid ([[jemisin-class-guide]], p. 23).
