@@ -21,6 +21,8 @@ Read this file at the start of every session.
    follows `.gitignore` (ripgrep, or the `grep` in a Claude Code shell) finds
    nothing there and gives no error. Use `python3 tools/search.py --scope raw`
    or `/usr/bin/grep`. If a capture looks wrong, look at the PDF page.
+   `captures.tsv` holds the number of pages and words in each capture.
+   `tools/extract_pdfs.py` writes it, and reports a capture that no longer matches.
 3. **`wiki/`** — everything that you write.
 4. **This file** — the rules. When a convention works, write it down here.
    <!-- sync-note -->
@@ -46,6 +48,8 @@ wiki/
 - Every page starts with the frontmatter from `templates/`.
 - **Cite every claim.** On a source page, give the PDF page: `(p. 12)`. On any
   other page, give the source and the page: `([[mamet-class-guide]], p. 12)`.
+  On a source page, `(p. 12)` always means that page's own source. So name any
+  other source inside the brackets.
   Each paragraph, list item, and table row names its own source.
   If the words are visible only in the PDF image, and not in `raw/`, write
   `(p. 12, image)`.
@@ -57,10 +61,17 @@ wiki/
   page reports it as her view, such as "Judy believes". For other text, write
   "Blume's guide says". If the page credits an outsider, name the outsider. If
   the page sets a task for the reader, do not call it the writer's habit.
-- **A chapter quote with no name counts as the teacher's words.** Thirteen of the
-  20 guides print the quote at the head of a chapter without a name. This is an
-  assumption. Its evidence: in the seven guides that sign these quotes, the name
-  is always the teacher's. It does not cover reviews, blurbs, or book excerpts.
+- **Read who signs a chapter quote.** Seven guides sign the quote at the head of
+  a chapter: Blume, Gladwell, Mamet, Patterson, Rhimes, Stine, and Woodward. The
+  name is the teacher's, with one exception: Jack Black, who plays Stine in a film
+  ([[stine-class-guide]], p. 17). If a name is there, credit that name.
+- **A display quote with no name counts as the teacher's words.** Atwood, Baldacci,
+  Brown, Collins, Oates, and Sedaris print these quotes with no name. Gay, Gorman,
+  Harjo, Jemisin, Rushdie, and Tan sign only some of them. This is an assumption.
+  Its evidence is that the signed ones name the teacher, apart from Jack Black. A
+  name can also be wrong: one quote is signed by Gladwell in his guide (p. 17) and
+  by Woodward in his (p. 20). The assumption does not cover reviews, blurbs, or
+  book excerpts.
 - **Add nothing.** Do not join two statements with "because" or "so" unless the
   page does. Do not raise "often" to "always". Mark the wiki's own judgment as
   the wiki's.

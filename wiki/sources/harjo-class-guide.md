@@ -107,7 +107,7 @@ The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 ## Distinctive positions
 
 - Influence is kinship (p. 10). [[billy-collins]] also says that your voice comes from other poets, but he uses the word "steal" for what you learn from them ([[collins-class-workbook]], p. 15).
-- Silence at the desk can be useful, because you may still have more to learn (p. 27). [[gorman-class-guide]] treats block mainly as fear, and answers it with quantity and daily practice (p. 26). The two guides agree on the next step: go out, notice things, and write them down (this guide, p. 27; [[gorman-class-guide]], p. 27).
+- Silence at the desk can be useful, because you may still have more to learn (p. 27). [[gorman-class-guide]] treats block mainly as fear, and answers it with quantity and daily practice ([[gorman-class-guide]], p. 26). The two guides agree on the next step: go out, notice things, and write them down (this guide, p. 27; [[gorman-class-guide]], p. 27).
 - Nobody else can write your poem (p. 16). This is the guide's answer when you feel small beside other writers.
 - In the metaphor exercise, the result should make sense in the "sensory body", and not in the rational mind (p. 21).
 
@@ -127,7 +127,7 @@ The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 ## Connections
 
 - [[joy-harjo]] — the instructor.
-- [[gorman-class-guide]] — also asks you to name poetic forebears (p. 9).
-- [[collins-class-workbook]] — also starts poems from an object (p. 8) and from busy places (p. 9).
+- [[gorman-class-guide]] — also asks you to name poetic forebears ([[gorman-class-guide]], p. 9).
+- [[collins-class-workbook]] — also starts poems from an object ([[collins-class-workbook]], p. 8) and from busy places ([[collins-class-workbook]], p. 9).
 
 Capture note: page 23 is a decorative image of letters. Its text in the capture has no meaning.

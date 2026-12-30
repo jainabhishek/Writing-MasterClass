@@ -72,7 +72,7 @@ In this wiki's reading, the new scene shows the skill that the series is about: 
 - **Quinn learns.** Harrison teaches her never to answer "I don't know" (pp. 43-44). Before, Olivia only sent her away ([[rhimes-scandal-pilot-early-draft]], p. 31).
 - **Sully has more to lose.** He now names his church, his politics, and a possible run for Congress (p. 65).
 - **The kiss is gone.** Fitz and Olivia almost kiss, and then she slaps him (pp. 73-74).
-- **Names changed.** Price became Pope, Julia Tannen became Amanda Tanner, and Sinclair became St. James. The [[rhimes-class-guide]] says not to worry about names (p. 10).
+- **Names changed.** Price became Pope, Julia Tannen became Amanda Tanner, and Sinclair became St. James. The [[rhimes-class-guide]] says not to worry about names ([[rhimes-class-guide]], p. 10).
 
 ### What revision left behind
 

@@ -21,7 +21,7 @@ Jemisin studied psychology and worked as a college career counselor before she w
 
 In this wiki's reading, the most useful parts are the five-step map (p. 13), Element X (pp. 10-13), the character pyramid (pp. 21-23), and her own work habits (p. 9).
 
-**Read with care.** Staff writers wrote much of this guide. Jemisin's own words appear in quotation marks and on p. 9. The four-step editing method (p. 27) appears almost word for word in the [[tan-class-guide]] (p. 14). The same five ways to find a writing group (p. 28) appear there in other words (p. 27). Treat those parts as general MasterClass advice, not as her personal method.
+**Read with care.** Staff writers wrote much of this guide. Jemisin's own words appear in quotation marks and on p. 9. The four-step editing method (p. 27) appears almost word for word in the [[tan-class-guide]] (p. 14). The same five ways to find a writing group (p. 28) appear there in other words ([[tan-class-guide]], p. 27). Treat those parts as general MasterClass advice, not as her personal method.
 
 ## Lessons
 

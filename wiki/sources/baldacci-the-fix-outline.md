@@ -127,6 +127,6 @@ The source sets no exercises. This wiki made these from the method.
 ## Connections
 
 - [[david-baldacci]] — the writer.
-- [[baldacci-class-workbook]] — his advice on outlining (pp. 24-28). It says that he uses two notebooks and makes "mini outlines" as he writes (p. 24). It names this outline as an example of a planner who goes off on a tangent (p. 27).
+- [[baldacci-class-workbook]] — his advice on outlining ([[baldacci-class-workbook]], pp. 24-28). It says that he uses two notebooks and makes "mini outlines" as he writes ([[baldacci-class-workbook]], p. 24). It names this outline as an example of a planner who goes off on a tangent ([[baldacci-class-workbook]], p. 27).
 - [[baldacci-the-innocent-outline]] — the companion outline, with far more chapter planning.
 - [[patterson-honeymoon-outline]] — a contrast: a complete outline in chapter order.

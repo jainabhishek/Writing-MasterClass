@@ -44,4 +44,4 @@ The guide asks you to copy this format for every major character before you star
 
 - [[stine-class-guide]] — chapter 18 explains the method.
 - [[rl-stine]] — the writer.
-- [[jemisin-class-guide]] — a deeper alternative: a three-level character pyramid (p. 23).
+- [[jemisin-class-guide]] — a deeper alternative: a three-level character pyramid ([[jemisin-class-guide]], p. 23).

@@ -92,6 +92,25 @@ class CheckCitations(Wiki):
         self.assertFlags("bad-page", "A claim ([[src]] and [[topic]], p. 99).")
         self.assertFlags("bad-page", "A claim ([[src]], pp. 1, 3, and 9).")
 
+    def test_a_named_source_is_the_only_one_that_counts(self):
+        # src has 3 pages, and other has 1. The page's own source is no excuse.
+        for cite in ("([[other]], p. 3)", "[[other]] (p. 3)", "([[other]], p. 1; p. 3)"):
+            self.assertFlags("bad-page", f"A claim {cite}.", "sources/src.md")
+        self.assertFlags("quote", 'He says "quick brown fox jumps" ([[other]], p. 1).', "sources/src.md")
+        # A bare number is the page's own source, whatever the text links to.
+        self.assertClean("As in [[other]], he says so (p. 3). See ([[other]], p. 1) and (p. 2).",
+                         "sources/src.md")
+        self.assertFlags("bad-page", "A claim by [[src]] that she repeats (p. 3).", "sources/other.md")
+
+    def test_page_numbers_that_the_tool_cannot_read(self):
+        for form in ("p. xii", "pp. 1 to 99", "pp. 1 & 99", "pp. 1—99", "p. 1; 99", "pp. 3-1"):
+            self.assertFlags("unread", f"A claim ([[src]], {form}).")
+        self.assertClean("A claim ([[src]], pp. 1-2, 3; [[other]], p. 1). He starts at 5 p.m. each day.")
+
+    def test_joined_quote_keeps_its_order(self):
+        self.assertClean('He says "quick brown ... the lazy dog" ([[src]], p. 1).')
+        self.assertFlags("quote", 'He says "the lazy dog ... quick brown" ([[src]], p. 1).')
+
     def test_page_number_with_no_source_beside_it(self):
         self.assertFlags("bad-page", "First ([[src]], p. 1).\n\n- Then this (p. 2).")
         self.assertFlags("bad-page", "| A | B |\n|---|---|\n| [[src]] | (p. 1) |\n| x | (p. 1) |")
@@ -129,6 +148,7 @@ class CheckCitations(Wiki):
 
     def test_unbalanced_quotation_marks(self):
         self.assertFlags("unbalanced", 'He says "quick brown fox jumps ([[src]], p. 1).')
+        self.assertFlags("unbalanced", 'He says “quick brown fox jumps ([[src]], p. 1).')
 
     def test_image_mark_covers_only_its_own_quote(self):
         out = self.assertClean('He says "words in a picture" ([[src]], p. 1, image).')
@@ -257,6 +277,25 @@ class OtherTools(Wiki):
 
 
 class ExtractPdfs(Wiki):
+    def setUp(self):
+        super().setUp()
+        self.assertEqual(self.check()[0], 0)  # writes captures.tsv
+
+    def test_emptied_cut_or_edited_capture(self):
+        for name, whole in (("src", CAPTURE_A), ("other", CAPTURE_B)):
+            for broken in ("", "=== PAGE 1 [text] ===\n", whole[:len(whole) * 2 // 3], whole + "more"):
+                self.write(f"raw/{name}.txt", broken)
+                for args in ((), ("--check",)):
+                    code, out = self.check(*args)
+                    self.assertEqual(code, 1, out)
+                    self.assertRegex(out, rf"(changed|empty) capture: raw/{name}.txt")
+            self.write(f"raw/{name}.txt", whole)
+        self.assertEqual(self.check("--check")[0], 0)
+
+    def test_capture_with_no_recorded_counts(self):
+        (self.root / "captures.tsv").unlink()
+        self.assertIn("no line in captures.tsv: src", self.check("--check")[1])
+
     def check(self, *args):
         return self.run_tool("extract_pdfs.py", *args)
 

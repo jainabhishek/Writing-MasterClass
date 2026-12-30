@@ -59,7 +59,7 @@ tags: [voice, style, prose, clarity, explanation, data, jargon, rhythm]
 
 ## Seen in the drafts
 
-- **Short, then long.** In Gladwell's article on traders, two brief sentences about a bar fight come just before a long one about a colleague whom Taleb calls lazy ([[gladwell-class-guide]], p. 49).
+- **Short, then long.** In Gladwell's article on traders, two brief sentences about a bar fight come soon before a long one about a colleague whom Taleb calls lazy. Two sentences about that colleague stand between them ([[gladwell-class-guide]], p. 49).
 - **Similes removed, and one added.** Atwood's rejected page compares its peonies to ferns, satin, and licked skin, and the light to rain ([[atwood-class-guide]], p. 29). The published page keeps the satin, and drops the other three. It adds a new simile: the buds are "like snails' eyes" (p. 28).
 - **Flat statement as style.** A marked page by Baldacci opens with "Robie slept soundly after killing five men." His pen then cuts the lines that ask how Robie feels about it, and much of the travel detail ([[baldacci-class-workbook]], pp. 71-72, image).
 

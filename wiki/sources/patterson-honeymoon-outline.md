@@ -119,6 +119,6 @@ These are this wiki's suggestions, drawn from the outline.
 
 - [[james-patterson]] — co-author.
 - [[patterson-class-guide]] — the advice behind the outline.
-- [[mamet-class-guide]] — "three uses of the knife" describes the blue box well (p. 19).
+- [[mamet-class-guide]] — "three uses of the knife" describes the blue box well ([[mamet-class-guide]], p. 19).
 - [[baldacci-the-fix-outline]], [[baldacci-the-innocent-outline]] — handwritten outlines by another thriller writer.
 - [[stine-slappy-outline-original]], [[stine-slappy-outline-revised]] — an outline in two versions.

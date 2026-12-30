@@ -190,6 +190,6 @@ The guide names 21 books, including works by Flannery O'Connor, Lorrie Moore, To
 ## Connections
 
 - [[david-sedaris]] — the writer.
-- [[gladwell-class-guide]] — nonfiction that warns against the first person (p. 14), and that tells writers not to announce a joke (p. 32).
+- [[gladwell-class-guide]] — nonfiction that warns against the first person ([[gladwell-class-guide]], p. 14), and that tells writers not to announce a joke ([[gladwell-class-guide]], p. 32).
 - [[gay-class-guide]] — a class by Roxane Gay, whose *Hunger* is on his reading list (p. 15).
 - [[oates-class-workbook]] — a class by Joyce Carol Oates, whom this guide names as a fellow diarist (p. 9).

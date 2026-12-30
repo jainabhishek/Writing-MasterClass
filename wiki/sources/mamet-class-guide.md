@@ -173,12 +173,12 @@ Answer three questions for every scene:
 
 ## Distinctive positions
 
-- **There is no such thing as character** apart from action, and backstory is delay (p. 14). [[patterson-class-guide]] asks for a list of 20 traits, and then tells you to discard 17 (p. 23).
+- **There is no such thing as character** apart from action, and backstory is delay (p. 14). [[patterson-class-guide]] asks for a list of 20 traits, and then tells you to discard 17 ([[patterson-class-guide]], p. 23).
 - **Drama must not teach** (p. 5). Compare writers who write for social change, such as [[roxane-gay]].
 - **Plot is all that there is** (p. 16).
 - **A gift for dialogue is optional** (p. 29). This comes from a writer who is famous for it (p. 2).
 - **Endless outlining is avoidance, but a failed outline dooms the work** (p. 38). His own test is a plot that fits fifteen lines on one page (p. 16).
-- **You cannot learn drama without an audience** (p. 41), and a paying audience is the only cure for exposition (p. 32). [[patterson-class-guide]] sends drafts to honest friends (p. 12).
+- **You cannot learn drama without an audience** (p. 41), and a paying audience is the only cure for exposition (p. 32). [[patterson-class-guide]] sends drafts to honest friends ([[patterson-class-guide]], p. 12).
 
 ## Concepts
 

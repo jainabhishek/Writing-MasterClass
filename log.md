@@ -65,3 +65,13 @@ Append-only. Newest at the bottom.
 - every page was then compared with its sources again, for the same kinds of mistake
 - several disagreements were not real, and are gone or corrected
 - all 37 captures made by the script match a new extraction word for word
+
+## [2026-12-29] schema | One meaning for a page number on a source page
+- CLAUDE.md: `(p. N)` on a source page always means that page's own source; also corrected the rule about chapter quotes, which said that the signed ones always name the teacher
+- captures.tsv is new: extract_pdfs reports a capture that was emptied, cut off, or edited
+- check_citations: a named source is the only one that counts, and a page number that it cannot read is a problem
+
+## [2026-12-29] lint | Review of the whole wiki, round 2
+- a second reviewer compared about 700 claims and found two blockers: the rule about chapter quotes, and a gap in check_citations. No quote was invented or credited to the wrong person.
+- 52 page numbers on source pages now name the other source that they mean
+- six paraphrases were a little simpler than their pages, and are corrected

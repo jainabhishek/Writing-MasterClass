@@ -120,9 +120,9 @@ The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 
 ## Distinctive positions
 
-- Cut a fixed ten percent at once, by word count, so that you can be "completely heartless" about it (p. 28). [[rushdie-class-guide]] also gives a ten percent figure, for prose (p. 7).
+- Cut a fixed ten percent at once, by word count, so that you can be "completely heartless" about it (p. 28). [[rushdie-class-guide]] also gives a ten percent figure, for prose ([[rushdie-class-guide]], p. 7).
 - The guide says that writer's block usually comes from fear. Forget quality, and aim for quantity (p. 26).
-- A performer does not need to memorize, although Gorman says that it can help (p. 36). [[harjo-class-guide]] tells new performers to work on memorizing (p. 29).
+- A performer does not need to memorize, although Gorman says that it can help (p. 36). [[harjo-class-guide]] tells new performers to work on memorizing ([[harjo-class-guide]], p. 29).
 - Silence teaches an audience how to listen (p. 36).
 
 ## Concepts
@@ -141,6 +141,6 @@ The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 ## Connections
 
 - [[amanda-gorman]] — the instructor.
-- [[collins-class-workbook]] — holds close parallels to the seven prompts (pp. 7-15).
-- [[harjo-class-guide]] — another poet whose guide asks you to trace your "ancestors" (p. 13).
+- [[collins-class-workbook]] — holds close parallels to the seven prompts ([[collins-class-workbook]], pp. 7-15).
+- [[harjo-class-guide]] — another poet whose guide asks you to trace your "ancestors" ([[harjo-class-guide]], p. 13).
 - [[gay-class-guide]] and [[jemisin-class-guide]] — share the writing-group text.

@@ -89,7 +89,7 @@ These are readings made for this wiki. They show why a cut needs a full reread.
 
 - [[skillen-labor-day-original]] — the draft before the workshop.
 - [[skillen-labor-day-track-changes]] — the same text with other notes.
-- [[oates-class-workbook]] — the workshop (pp. 56-60).
+- [[oates-class-workbook]] — the workshop ([[oates-class-workbook]], pp. 56-60).
 - [[joyce-carol-oates]] — the workshop leader.
 - [[stine-slappy-outline-revised]] — another before-and-after pair, at the outline stage.
 

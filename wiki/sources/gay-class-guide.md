@@ -154,7 +154,7 @@ The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 - Keep copyright before you chase a higher fee (p. 22).
 - You do not need an MFA, and you should not go into debt for one (p. 19).
 - In Gay's opinion, a small press with a contract review is better than self-publishing. The guide allows exceptions, above all for marginalized voices (p. 24). This wiki expects many writers to dispute her view.
-- You do not have to write pages every day. Make appointments with yourself, and keep them (p. 25). [[gorman-class-guide]] advises a daily habit (p. 26). Both guides tell you to schedule the time.
+- You do not have to write pages every day. Make appointments with yourself, and keep them (p. 25). [[gorman-class-guide]] advises a daily habit ([[gorman-class-guide]], p. 26). Both guides tell you to schedule the time.
 - Humor persuades. Readers who laugh do not notice that you are convincing them (p. 9).
 
 ## Concepts
@@ -176,5 +176,5 @@ The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 ## Connections
 
 - [[roxane-gay]] — the instructor.
-- [[sedaris-class-guide]] — shares text on characters. It also lists Gay's *Hunger* (p. 15).
-- [[collins-class-workbook]] — a stricter view of humor: do not try to be funny on the page if you are not funny in life (p. 16).
+- [[sedaris-class-guide]] — shares text on characters. It also lists Gay's *Hunger* ([[sedaris-class-guide]], p. 15).
+- [[collins-class-workbook]] — a stricter view of humor: do not try to be funny on the page if you are not funny in life ([[collins-class-workbook]], p. 16).

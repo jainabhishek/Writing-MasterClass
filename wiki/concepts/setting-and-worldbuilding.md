@@ -38,7 +38,7 @@ tags: [setting, worldbuilding, place, sensory-detail, fantasy, science-fiction]
 
 - *Little.* Oates is glad that Hemingway cut a character's backstory ([[oates-class-workbook]], p. 54). Mamet says that an audience does not care about setting, and that a good play works on radio ([[mamet-class-guide]], p. 32). Brown's guide warns that too much detail about a place bores readers ([[brown-class-guide]], p. 23).
 - *As much as the story needs.* Jemisin's guide treats the rule of showing only 10% as optional. Too little can also shut a reader out ([[jemisin-class-guide]], p. 18).
-- *Why they differ (this wiki's reading).* Mamet's audience can see the stage. Brown's readers know what a church is. Jemisin's readers have never seen her world.
+- *Why they differ (this wiki's reading).* Mamet writes plays, where the talk carries the story. Brown's readers know what a church is. Jemisin's readers have never seen her world.
 - *When each suits you (the wiki's suggestion).* The stranger the place, the more you must give. Give it when a character needs it, not before.
 
 **World first, or people first?**

@@ -36,7 +36,7 @@ tags: [point-of-view, narrator, first-person, third-person, suspense, distance]
 
 **May you mix first and third?**
 
-- Patterson does. In *Along Came a Spider*, Alex Cross tells his own part in first person. The other characters' parts are in third person ([[patterson-class-guide]], p. 37).
+- Patterson does. His guide's example is the film *Along Came a Spider*, and it names *When the Wind Blows* as a book in the same style. Alex Cross tells his own part in first person. The other characters' parts are in third person ([[patterson-class-guide]], p. 37).
 - Stine's guide offers the same method, with first person for one character and third person for another. It warns that the switch may confuse younger readers ([[stine-class-guide]], p. 28).
 - Brown often tells subplots from different viewpoints, but his guide tells you to keep one viewpoint inside a scene ([[brown-class-guide]], p. 69).
 - *The wiki's suggestion:* if you mix, change only at a chapter or section break.

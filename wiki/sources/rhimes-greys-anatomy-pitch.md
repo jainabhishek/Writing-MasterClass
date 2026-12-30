@@ -31,7 +31,7 @@ The working title is *Surgeons*. The document reads like a working text: it has 
 | First episode | 7-9 | Tells the A, B, and C stories |
 | Future stories | 9-10 | Shows that the idea can continue |
 
-The [[rhimes-class-guide]] puts the premise first and the world second (p. 20). This pitch starts with the world and builds to the premise. It also gives no episode count, which the guide asks for.
+The [[rhimes-class-guide]] puts the premise first and the world second ([[rhimes-class-guide]], p. 20). This pitch starts with the world and builds to the premise. It also gives no episode count, which the guide asks for.
 
 ## What a writer can copy
 
@@ -68,6 +68,6 @@ The A and B stories survive in the pilot script, with changes. See the compariso
 ## Connections
 
 - [[shonda-rhimes]]: the writer.
-- [[rhimes-class-guide]]: chapter 8 teaches the pitch (p. 20).
+- [[rhimes-class-guide]]: chapter 8 teaches the pitch ([[rhimes-class-guide]], p. 20).
 - [[rhimes-greys-anatomy-story-bible]]: a later planning document.
 - [[rhimes-greys-anatomy-pilot]]: the script.

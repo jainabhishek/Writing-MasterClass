@@ -17,9 +17,9 @@ tags: [television, pilot, openings, revision, character-introduction, scandal]
 
 ## Summary
 
-The class guide ([[rhimes-class-guide]]) says that Rhimes wrote three alternative opening scenes (p. 30), and asks students to write four openings and choose one (p. 31). This PDF holds the three.
+The class guide ([[rhimes-class-guide]]) says that Rhimes wrote three alternative opening scenes ([[rhimes-class-guide]], p. 30), and asks students to write four openings and choose one ([[rhimes-class-guide]], p. 31). This PDF holds the three.
 
-**The order of writing is not stated.** The page headers show 12-5-16. That is long after the filming in March 2011 ([[rhimes-scandal-pilot-final]], p. 1), so they do not help. The headers on pages 7 to 11 even name episode 604 of *Grey's Anatomy*, which looks like a reused file. There is a clue in the text of this PDF: openings B and C contain a coffee spill, a blouse swapped for a jacket, and chewing gum. The [[rhimes-scandal-pilot-early-draft]] has the same spill and swap at Camp David (p. 33), and a joke about gum (p. 31). They look like leftovers. This wiki's reading is that B and C came before the early draft, and not after it.
+**The order of writing is not stated.** The page headers show 12-5-16. That is long after the filming in March 2011 ([[rhimes-scandal-pilot-final]], p. 1), so they do not help. The headers on pages 7 to 11 even name episode 604 of *Grey's Anatomy*, which looks like a reused file. There is a clue in the text of this PDF: openings B and C contain a coffee spill, a blouse swapped for a jacket, and chewing gum. The [[rhimes-scandal-pilot-early-draft]] has the same spill and swap at Camp David ([[rhimes-scandal-pilot-early-draft]], p. 33), and a joke about gum ([[rhimes-scandal-pilot-early-draft]], p. 31). They look like leftovers. This wiki's reading is that B and C came before the early draft, and not after it.
 
 ## The three openings
 
@@ -69,5 +69,5 @@ These are this wiki's suggestions, drawn from the three openings.
 ## Connections
 
 - [[shonda-rhimes]]: the writer.
-- [[rhimes-class-guide]]: the exercise that this file illustrates (pp. 30-31).
+- [[rhimes-class-guide]]: the exercise that this file illustrates ([[rhimes-class-guide]], pp. 30-31).
 - [[rhimes-scandal-pilot-early-draft]] and [[rhimes-scandal-pilot-final]]: the opening that won.

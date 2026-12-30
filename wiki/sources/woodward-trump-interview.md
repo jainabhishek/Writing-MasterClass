@@ -83,6 +83,6 @@ These are this wiki's suggestions, drawn from the transcript.
 ## Connections
 
 - [[bob-woodward]] — one of the two interviewers.
-- [[woodward-class-guide]] — students analyze this interview in class (p. 12).
+- [[woodward-class-guide]] — students analyze this interview in class ([[woodward-class-guide]], p. 12).
 - Woodward tells Trump that Obama's great worry was a nuclear weapon in an American city (p. 24). Obama says this in the 2010 transcript ([[woodward-obama-interview]], p. 7).
-- [[mamet-class-guide]] — Mamet's guide says that people speak to get something, and not only to express themselves (p. 29). Test that claim on this transcript.
+- [[mamet-class-guide]] — Mamet's guide says that people speak to get something, and not only to express themselves ([[mamet-class-guide]], p. 29). Test that claim on this transcript.

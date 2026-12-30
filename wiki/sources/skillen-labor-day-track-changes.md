@@ -59,5 +59,5 @@ The highlights also show how much text a note covers. One note calls the backgro
 
 - [[skillen-labor-day-revision]] — the version comparison and the match to workshop notes.
 - [[skillen-labor-day-original]] — the draft before the workshop.
-- [[oates-class-workbook]] — the workshop (pp. 56-60).
+- [[oates-class-workbook]] — the workshop ([[oates-class-workbook]], pp. 56-60).
 - [[joyce-carol-oates]] — the workshop leader.

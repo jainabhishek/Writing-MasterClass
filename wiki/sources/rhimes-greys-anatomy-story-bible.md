@@ -80,6 +80,6 @@ Some things did not change: Meredith's voice, her mother's Alzheimer's, George's
 ## Connections
 
 - [[shonda-rhimes]]: the writer.
-- [[rhimes-class-guide]]: teaches the bible in chapter 4 (pp. 10-11).
+- [[rhimes-class-guide]]: teaches the bible in chapter 4 ([[rhimes-class-guide]], pp. 10-11).
 - [[rhimes-greys-anatomy-pitch]]: the earlier version of the show.
 - [[rhimes-greys-anatomy-pilot]]: the script that sets up these episodes.

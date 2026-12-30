@@ -67,4 +67,4 @@ These points are this wiki's reading. The [[rhimes-scandal-pilot-final]] changes
 - [[shonda-rhimes]]: the writer.
 - [[rhimes-scandal-alternative-openings]]: three other ways to start.
 - [[rhimes-scandal-pilot-final]]: holds the full comparison.
-- [[rhimes-class-guide]]: teaches the opening as a case study (p. 30).
+- [[rhimes-class-guide]]: teaches the opening as a case study ([[rhimes-class-guide]], p. 30).

@@ -90,7 +90,7 @@ The guide says that research supports the point about public events, but it name
 
 The guide sets these tasks for you. The "Trains" notes are this wiki's reading.
 
-- **While this, also this:** list people from your life. Pick one, and write the paradoxes that describe that person (p. 7). *Trains rounded character.* [[gay-class-guide]] prints a near-copy (p. 10), so the task is probably MasterClass text. The idea behind it is Tan's own: the guide quotes her on it (p. 7).
+- **While this, also this:** list people from your life. Pick one, and write the paradoxes that describe that person (p. 7). *Trains rounded character.* [[gay-class-guide]] prints a near-copy ([[gay-class-guide]], p. 10), so the task is probably MasterClass text. The idea behind it is Tan's own: the guide quotes her on it (p. 7).
 - **Watch and learn:** view films about memory, such as *Vertigo* or *The Tree of Life*. Note structure, character, and image (p. 11).
 - **Fact finding:** write down strong memories, and then ask others who were there for their versions. Compare (p. 11). *Trains perspective.*
 - **Material evidence:** freewrite for 30 minutes about an object that you love, and how its meaning has changed (p. 11).

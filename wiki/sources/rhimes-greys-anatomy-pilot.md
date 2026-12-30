@@ -68,9 +68,9 @@ Act Three holds the worst case, but it comes early in the act (p. 29). Derek sta
 | Fifth trainee | Quits ([[rhimes-greys-anatomy-pitch]], p. 9) | Gone | |
 | Alex | Absent | A rival with his own small story (pp. 21, 25, 36-37, 47-48) | A case for Meredith to win alone |
 
-Alex is in neither the pitch nor the bible. Many of his lines here carry revision marks. This fits the [[rhimes-class-guide]], which lists him as its editing case study (p. 40).
+Alex is in neither the pitch nor the bible. Many of his lines here carry revision marks. This fits the [[rhimes-class-guide]], which lists him as its editing case study ([[rhimes-class-guide]], p. 40).
 
-**What the pilot hides.** The script never mentions that Derek has a wife. The audience gets only an awkward goodbye (p. 51). The [[rhimes-greys-anatomy-story-bible]] knows about her (p. 2). The [[rhimes-class-guide]] tells writers to know such secrets first (p. 36).
+**What the pilot hides.** The script never mentions that Derek has a wife. The audience gets only an awkward goodbye (p. 51). The [[rhimes-greys-anatomy-story-bible]] knows about her ([[rhimes-greys-anatomy-story-bible]], p. 2). The [[rhimes-class-guide]] tells writers to know such secrets first ([[rhimes-class-guide]], p. 36).
 
 ## Concepts
 
@@ -87,5 +87,5 @@ Alex is in neither the pitch nor the bible. Many of his lines here carry revisio
 ## Connections
 
 - [[shonda-rhimes]]: the writer.
-- [[rhimes-class-guide]]: uses this pilot as a case study (pp. 36-37).
+- [[rhimes-class-guide]]: uses this pilot as a case study ([[rhimes-class-guide]], pp. 36-37).
 - [[rhimes-scandal-pilot-final]]: the same writer's later pilot, for comparison.

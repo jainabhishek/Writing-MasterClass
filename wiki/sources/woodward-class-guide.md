@@ -151,7 +151,7 @@ The chapter reviews report what Woodward teaches. The MasterClass team wrote the
 - **Aim for neutrality in life as well as on the page.** He does not vote for president (p. 7).
 - **Draft before you are ready** (p. 41). This does not mean that you skip the outline. The workbook asks for a detailed outline first (p. 39).
 - **Human sources come before the internet.** He still calls the internet an important and useful tool (p. 20).
-- **A doubtful credit.** The remark that the internet is no "magic lantern" appears here under Woodward's name (p. 20), and in [[gladwell-class-guide]] under Gladwell's (p. 17). It fits this chapter, which has a lesson on that exact point.
+- **A doubtful credit.** The remark that the internet is no "magic lantern" appears here under Woodward's name (p. 20), and in [[gladwell-class-guide]] under Gladwell's ([[gladwell-class-guide]], p. 17). It fits this chapter, which has a lesson on that exact point.
 
 ## Concepts
 

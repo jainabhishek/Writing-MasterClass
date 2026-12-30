@@ -145,9 +145,9 @@ The appendix prints the poems. This list says what each one teaches.
 
 ## Distinctive positions
 
-- Voice is not inside you, says the unsigned quote beside chapter 14. It comes from other poets (p. 15). Compare [[harjo-class-guide]], which starts from personal and ancestral story (p. 16).
+- Voice is not inside you, says the unsigned quote beside chapter 14. It comes from other poets (p. 15). Compare [[harjo-class-guide]], which starts from personal and ancestral story ([[harjo-class-guide]], p. 16).
 - A poem is not merely self-expression. It is made for a reader (p. 4, p. 17).
-- Humor cannot be faked, says an unsigned quote. Collins himself warns people who are not naturally funny to leave it out of poems (p. 16). [[gay-class-guide]] takes another view: it teaches five humor tools, each with prompts (p. 9).
+- Humor cannot be faked, says an unsigned quote. Collins himself warns people who are not naturally funny to leave it out of poems (p. 16). [[gay-class-guide]] takes another view: it teaches five humor tools, each with prompts ([[gay-class-guide]], p. 9).
 - Endings do not have to resolve (p. 7).
 
 ## Concepts
@@ -168,5 +168,5 @@ The appendix prints the poems. This list says what each one teaches.
 ## Connections
 
 - [[billy-collins]] — the instructor.
-- [[gorman-class-guide]] — its seven prompts (p. 22-23) closely match exercises in this workbook.
-- [[harjo-class-guide]] — also calls the stanza a room (p. 22), and tests form in revision.
+- [[gorman-class-guide]] — its seven prompts ([[gorman-class-guide]], p. 22-23) closely match exercises in this workbook.
+- [[harjo-class-guide]] — also calls the stanza a room ([[harjo-class-guide]], p. 22), and tests form in revision.

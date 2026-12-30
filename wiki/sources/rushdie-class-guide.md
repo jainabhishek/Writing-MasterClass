@@ -127,6 +127,6 @@ Three assignments come from Rushdie himself (p. 13). The "Trains" notes are this
 ## Connections
 
 - [[salman-rushdie]] — the instructor.
-- [[tan-class-guide]] — shares the editing text (p. 14), and recommends *Midnight's Children* (p. 24).
-- [[jemisin-class-guide]] — shares the editing text and some outline text (p. 27), and names *Midnight's Children* as magical realism (p. 8).
-- [[gorman-class-guide]] — also gives a ten percent cut, for poems (p. 28).
+- [[tan-class-guide]] — shares the editing text ([[tan-class-guide]], p. 14), and recommends *Midnight's Children* ([[tan-class-guide]], p. 24).
+- [[jemisin-class-guide]] — shares the editing text and some outline text ([[jemisin-class-guide]], p. 27), and names *Midnight's Children* as magical realism ([[jemisin-class-guide]], p. 8).
+- [[gorman-class-guide]] — also gives a ten percent cut, for poems ([[gorman-class-guide]], p. 28).

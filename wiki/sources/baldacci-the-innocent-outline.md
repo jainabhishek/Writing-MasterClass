@@ -128,6 +128,6 @@ The source sets no exercises. This wiki made these from the method.
 ## Connections
 
 - [[david-baldacci]] — the writer.
-- [[baldacci-class-workbook]] — his advice on outlining and scenes (pp. 24-28).
+- [[baldacci-class-workbook]] — his advice on outlining and scenes ([[baldacci-class-workbook]], pp. 24-28).
 - [[baldacci-the-fix-outline]] — the companion outline, which spends its pages on motive and culprit.
 - [[patterson-honeymoon-outline]] — a contrast: a complete outline in chapter order.

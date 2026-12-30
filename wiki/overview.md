@@ -61,7 +61,7 @@ The library holds 39 PDFs: 20 class guides, and 19 companion documents such as o
 ## Limits
 
 - The guides are summaries by MasterClass staff. The videos are not in the library, and some lessons survive only as a title.
-- Thirteen guides print their chapter quotes without a name. This wiki treats those quotes as the teacher's words, because the seven guides that sign them always name the teacher.
+- Twelve guides print some or all of their display quotes without a name. This wiki treats those quotes as the teacher's words. That is an assumption. The signed quotes name the teacher, with one exception: Stine's guide signs one with the actor who plays Stine in a film ([[stine-class-guide]], p. 17).
 - Some advice is house text that several guides share. See [[shared-house-text]].
 - Many writers here sell a great many books, or won major prizes. What worked for them is evidence, and not proof that it will work for you.
 - Lines marked as this wiki's suggestion or reading are opinions that an LLM wrote.

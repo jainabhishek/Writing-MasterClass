@@ -56,7 +56,7 @@ The business advice in these guides has no dates. Check prices, websites, and su
 - Stine tells you to write something that fits a place in the market ([[stine-class-guide]], p. 50).
 - Rhimes's guide sits between them. Know what is on the air, but you need not change your idea for it ([[rhimes-class-guide]], p. 7).
 
-**Do you repeat a success?** Baldacci credits his fan base to several series that run at once ([[baldacci-class-workbook]], pp. 87-88). His workbook suggests a book a year, because readers of a genre series accept long gaps less easily (p. 88). Atwood's guide tells you to write the second book that you want, even if publishers ask for the first one again ([[atwood-class-guide]], p. 90).
+**Do you repeat a success?** Baldacci credits his fan base to two things: several series that run at once, and marketing that he takes seriously, such as readings and signings ([[baldacci-class-workbook]], pp. 87-88). His workbook suggests a book a year, because readers of a genre series accept long gaps less easily (p. 88). Atwood's guide tells you to write the second book that you want, even if publishers ask for the first one again ([[atwood-class-guide]], p. 90).
 
 **Do you publish it yourself?** Gay prefers a small press, and her guide adds a careful look at the contract ([[gay-class-guide]], p. 24). Jemisin's guide lays out the gains and costs, and does not choose ([[jemisin-class-guide]], p. 31).
 

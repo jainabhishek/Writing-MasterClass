@@ -6,13 +6,17 @@
 
 The tool reads one unit at a time: a paragraph, a list item, or a table row.
 Inside a unit, a page number belongs to the nearest source link before it. On a
-source page it may also belong to the page's own source. A quotation belongs to
-the first citation after it, or to the last one before it if none follows.
+source page it belongs to that link only if no words and no closing bracket stand
+between them, as in "([[b]], p. 9)" or "[[b]] (p. 9)". Any other page number
+there belongs to the page's own source. A quotation belongs to the first
+citation after it, or to the last one before it if none follows.
 
 Problems (exit 1):
     no-capture  sources.tsv lists a source, and raw/ holds no pages for it
     bad-page    a page number that its source does not have, or that has no
                 source link before it
+    unread      a page number in a form that the tool cannot read, such as
+                "p. xii", "pp. 5 to 9", "p. 5; 9", or a range that runs backward
     quote       a quotation of 4 or more words that its cited source lacks
     quote-page  a quotation that the source has, but not on the cited page. It
                 may start on the cited page and end on the next one.
@@ -21,7 +25,8 @@ Problems (exit 1):
                 with no page number, in a unit of more than 12 words
     copied      12 or more words in a row that match a cited source and are not
                 in quotation marks
-    unbalanced  an odd number of double quotation marks in a unit
+    unbalanced  an odd number of straight double quotation marks in a unit, or a
+                curly one with no partner
 
 Skipped, and counted in the output:
     short       quotations of 1 to 3 words
@@ -31,7 +36,8 @@ Skipped, and counted in the output:
                 looked up in the whole source, but no page is checked.
 
 The tool cannot tell whether a page supports a claim, or who said the words. It
-does not see a claim that has no source link at all. The match ignores case,
+does not see a claim that has no source link at all, or a page number written
+as "page 12". The match ignores case,
 punctuation, spacing, and line-break hyphens, because PDF extraction changes
 them.
 """
@@ -48,8 +54,11 @@ TOKEN_RE = re.compile(
     r'|"(?P<q1>[^"]+)"|“(?P<q2>[^”]+)”'
     r"|(?<![\w'’])['‘](?P<q3>[^'‘’\"]+(?:['’]\w[^'‘’\"]*)*)['’](?!\w)")
 UNIT_RE = re.compile(r"\n\s*\n|\n(?=\s*(?:[-*]|\d+\.) )|\n(?=\s*\|)|\n(?=#)")
-KINDS = ("no-capture", "bad-page", "quote", "quote-page", "long-quote", "no-page",
-         "copied", "unbalanced")
+NO_NUMBER_RE = re.compile(r"\bpp?\.(?!\s*\d|m\.)")  # "p.m." is a time
+# More digits after a page number, joined in a way that NUMS does not cover.
+MORE_RE = re.compile(r"\s*(?:to|through|or|&|/|;|—|-|–)\s*\d+")
+KINDS = ("no-capture", "bad-page", "unread", "quote", "quote-page", "long-quote",
+         "no-page", "copied", "unbalanced")
 MAX_QUOTE = 14
 COPY_RUN = 12
 
@@ -87,8 +96,19 @@ def listed_slugs():
 
 
 def in_text(quote, hay):
-    pieces = [norm(p) for p in re.split(r"\.\.\.|…|\[[^\]]*\]", quote)]
-    return all(p in hay for p in pieces if p)
+    """True if the pieces of the quotation stand in `hay`, in the same order."""
+    at = 0
+    for piece in map(norm, re.split(r"\.\.\.|…|\[[^\]]*\]", quote)):
+        at = hay.find(piece, at)
+        if at < 0:
+            return False
+        at += len(piece)
+    return True
+
+
+def directly_beside(gap):
+    """True if only earlier page numbers and punctuation stand in `gap`."""
+    return ")" not in gap and not re.search(r"\w", re.sub(rf"\bpp?\.\s*{NUMS}(?:,\s*image\b)?", "", gap))
 
 
 class Source:
@@ -108,15 +128,21 @@ class Source:
 def check_unit(unit, own, src, report, skip):
     """Check one unit. Return (quotations looked up, page numbers checked)."""
     text = " ".join(unit.split())
-    linked, quotes, cites, last = [], [], [], None
+    linked, quotes, cites, last, link_end = [], [], [], None, 0
     for m in TOKEN_RE.finditer(text):
         if m.group("link"):
             slug = m.group("link").strip()
             if slug in src:
-                last = slug
+                last, link_end = slug, m.end()
                 linked.append([slug, False])
         elif m.group("cite"):
-            homes = [s for s in (last, own) if s]
+            home = own if own and not (last and directly_beside(text[link_end:m.start()])) else last
+            homes = [home] if home else []
+            more = MORE_RE.match(text, m.end())
+            backward = any(int(b) < int(a) for a, b in
+                           re.findall(r"(\d+)\s*[-–]\s*(\d+)", m.group("cite")))
+            if more or backward:
+                report("unread", m.group() + (more.group() if more else ""), text)
             if linked:
                 linked[-1][1] = True
             ns = numbers(m.group("cite"))
@@ -126,7 +152,9 @@ def check_unit(unit, own, src, report, skip):
                 report("bad-page", f"p. {bad} in {homes or 'no linked source'}", text)
         else:
             quotes.append((m.start(), m.group("q1") or m.group("q2") or m.group("q3")))
-    if (text.count('"')) % 2:
+    if NO_NUMBER_RE.search(text):
+        report("unread", "p. with no number", text)
+    if text.count('"') % 2 or text.count("“") != text.count("”"):
         report("unbalanced", "odd number of quotation marks", text)
 
     looked_up = 0

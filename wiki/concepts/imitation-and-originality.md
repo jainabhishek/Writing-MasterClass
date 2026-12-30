@@ -66,7 +66,7 @@ The best case here is Gladwell's article "Something Borrowed". The playwright Br
 
 - **A lost folder is a lost credit.** Lavery told Gladwell that his article was in a folder of source material. The folder went missing during the play's first run ([[gladwell-class-guide]], p. 59). Mark copied text and its source in your notes on the day that you copy it.
 - **Credit fails even in teaching material.** Two guides credit the same remark about the internet to different people: Gladwell ([[gladwell-class-guide]], p. 17) and Bob Woodward ([[woodward-class-guide]], p. 20). See [[research]] for how to check.
-- **A record becomes a poem.** Amanda Gorman worked from a soldier's diary, named him in the title, and changed the form ([[gorman-class-guide]], pp. 24-25). The source stays visible, and the poem is new.
+- **A record becomes poems.** Amanda Gorman worked from a soldier's diaries, named the series of poems after him, and changed the form ([[gorman-class-guide]], pp. 24-25). The source stays visible, and the poems are new.
 
 ## Exercises
 

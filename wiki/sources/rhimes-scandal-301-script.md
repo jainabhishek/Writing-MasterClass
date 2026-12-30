@@ -67,5 +67,5 @@ The guide uses this scene to teach dialogue ([[rhimes-class-guide]], p. 44).
 ## Connections
 
 - [[shonda-rhimes]]: the writer.
-- [[rhimes-class-guide]]: chapter 23 (p. 44).
+- [[rhimes-class-guide]]: chapter 23 ([[rhimes-class-guide]], p. 44).
 - [[rhimes-scandal-pilot-final]]: the source of the repeated pattern.

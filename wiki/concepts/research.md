@@ -69,7 +69,7 @@ tags: [research, fact-checking, accuracy, sources, credibility]
 - Baldacci's hand-edited pages cut detail about passports, customs, and arrival, and keep the short lines about the train and the flight ([[baldacci-class-workbook]], pp. 71-72, image). The cut follows his own rule (p. 15).
 - In the outline for *The Fix*, Baldacci lists bone density, depression, and asthma problems in one family. The mother's past in an East German sports program may explain them ([[baldacci-the-fix-outline]], pp. 19, 21). In this wiki's reading, medical facts work as clues here.
 - James Patterson's fire scene uses the firefighters' term "angel fingers" ([[patterson-class-guide]], p. 14). In this wiki's reading, one insider's word can do the work of a paragraph.
-- Amanda Gorman built a poem from a soldier's First World War diary. The spare style of the record shaped her form ([[gorman-class-guide]], pp. 24-25).
+- Amanda Gorman built a series of poems from a soldier's First World War diaries. The spare style of the record shaped her form ([[gorman-class-guide]], pp. 24-25).
 
 ## Exercises
 

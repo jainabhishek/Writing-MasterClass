@@ -165,7 +165,7 @@ The text is a workbook built around Baldacci's video lessons. "The workbook" bel
 
 **Evidence of craft: the hand edit of *The Innocent* (pp. 69-74).** These pages show what Baldacci did, not only what he advises.
 
-- He cut the first ten lines of p. 69, where Robie thinks ahead and counts. The attack now comes sooner.
+- He cut the first ten lines of p. 69, where Robie thinks ahead and counts. He kept the next five, which slow Robie down and bring the men close. The attack now comes sooner.
 - He cut lines that explain the fight, such as a remark on the enemy's strategy (p. 69).
 - He struck out a chapter number and wrote in a row of asterisks. The killings and the calm next morning now share a chapter (p. 71).
 - He kept "Robie slept soundly after killing five men." He cut the passage below it that explains Robie's lack of feeling (p. 71). One fact does the work.

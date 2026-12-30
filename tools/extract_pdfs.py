@@ -14,8 +14,14 @@ tool. "hand" means a transcription of handwriting, which this tool cannot make:
 its OCR of handwriting is wrong. If a "hand" capture is missing, the tool
 writes nothing for it and tells you to restore it.
 
+captures.tsv holds the number of pages and words in each capture. The tool adds a
+line for a capture that has none, and never changes a line. So a capture that was
+emptied, cut off, or edited no longer matches its line. To accept a new version
+of a capture, delete its line first.
+
 Exit 1 if a PDF is not in sources.tsv, a listed PDF is missing, an extraction
-fails, or any capture is still missing at the end.
+fails, any capture is still missing at the end, or a capture does not match its
+line in captures.tsv.
 """
 import subprocess
 import sys
@@ -23,8 +29,11 @@ import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+from check_citations import pages_of
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw"
+COUNTS = ROOT / "captures.tsv"
 
 
 def manifest():
@@ -39,6 +48,36 @@ def manifest():
                              f"and 'script' or 'hand', separated by tabs")
         rows.append(cells)
     return rows
+
+
+def count(slug):
+    """The pages and words of a capture, as captures.tsv writes them."""
+    pages = pages_of((RAW / f"{slug}.txt").read_text(encoding="utf-8"))
+    return f"{len(pages)}\t{sum(len(t.split()) for t in pages.values())}"
+
+
+def check_counts(rows, record):
+    """Compare each capture with captures.tsv. Return the problems."""
+    known, bad = {}, []
+    if COUNTS.is_file():
+        for line in COUNTS.read_text(encoding="utf-8").split("\n"):
+            if line.strip() and not line.startswith("#"):
+                slug, _, numbers = line.partition("\t")
+                known[slug] = numbers
+    for slug in [r[0] for r in rows if (RAW / f"{r[0]}.txt").is_file()]:
+        now = count(slug)
+        if now.startswith("0\t") or now.endswith("\t0"):
+            bad.append(f"empty capture: raw/{slug}.txt")
+        elif slug in known and known[slug] != now:
+            bad.append("changed capture: raw/{}.txt has {} pages and {} words, but captures.tsv "
+                       "says {} and {}".format(slug, *now.split("\t"), *known[slug].split("\t")))
+        elif slug not in known and record:
+            head = "" if COUNTS.is_file() else "# slug<TAB>pages<TAB>words (written by tools/extract_pdfs.py)\n"
+            with COUNTS.open("a", encoding="utf-8") as f:
+                f.write(f"{head}{slug}\t{now}\n")
+        elif slug not in known:
+            bad.append(f"no line in captures.tsv: {slug}")
+    return bad
 
 
 def extract(rows):
@@ -83,6 +122,7 @@ def main() -> int:
     bad += [f"no capture: raw/{r[0]}.txt" for r in missing("script")]
     bad += [f"no transcription: raw/{r[0]}.txt. Restore it from a backup, or transcribe "
             f"{r[1]} from page images" for r in missing("hand")]
+    bad += check_counts(rows, record="--check" not in sys.argv[1:])
     for line in bad:
         print(line)
     print(f"{len(rows)} listed, {len(missing('script')) + len(missing('hand'))} without a capture, "
