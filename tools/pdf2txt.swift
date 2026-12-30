@@ -18,10 +18,17 @@ for i in 0..<doc.pageCount {
       let img = p.thumbnail(of: NSSize(width: b.width*scale, height: b.height*scale), for: .cropBox)
       if let cg = img.cgImage(forProposedRect: nil, context: nil, hints: nil) {
         let r = VNRecognizeTextRequest(); r.recognitionLevel = .accurate; r.usesLanguageCorrection = true
-        try? VNImageRequestHandler(cgImage: cg).perform([r])
+        // Vision can fail for a moment when several processes start it together.
+        for attempt in 1...5 {
+          do { try VNImageRequestHandler(cgImage: cg).perform([r]); break }
+          catch {
+            if attempt == 5 { print("FAIL OCR page \(i+1): \(error)"); exit(1) }
+            Thread.sleep(forTimeInterval: 0.5 * Double(attempt))
+          }
+        }
         let o = (r.results ?? []).compactMap{ $0.topCandidates(1).first?.string }.joined(separator: "\n")
         if words(o) > words(t) { t = o; src = "ocr"; ocrPages += 1 }
-      }
+      } else { print("FAIL render page \(i+1)"); exit(1) }
     }
     for n in p.annotations {
       if let c = n.contents?.trimmingCharacters(in: .whitespacesAndNewlines), !c.isEmpty {

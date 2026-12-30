@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """Tests for the wiki tools: python3 tools/test_tools.py
 
-Each test builds a small wiki in a temporary folder, plants one mistake, and
-runs the real tool on it. No PDF or capture is needed.
+Each test builds a small wiki in a temporary folder, plants a mistake, and runs
+the real tool on it. No PDF, capture, or Mac is needed. Not tested here:
+tools/pdf2txt.swift, which reads the PDFs.
 """
+import re
 import shutil
 import subprocess
 import sys
@@ -12,13 +14,19 @@ import unittest
 from pathlib import Path
 
 TOOLS = Path(__file__).resolve().parent
-CAPTURE = """Title: T
+FOX = "The quick brown fox jumps over the lazy dog"
+LONG = "one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen"
+CAPTURE_A = f"""Title: A
 === PAGE 1 [text] ===
-The quick brown fox jumps over the lazy dog.
+{FOX}. A quote that starts here
 === PAGE 2 [text] ===
-Nothing of note.
+and ends there. {LONG}.
 === PAGE 3 [text] ===
 Nothing here either.
+"""
+CAPTURE_B = """Title: B
+=== PAGE 1 [text] ===
+Some other words entirely, from another writer.
 """
 
 
@@ -28,15 +36,28 @@ class Wiki(unittest.TestCase):
         self.addCleanup(shutil.rmtree, self.root)
         shutil.copytree(TOOLS, self.root / "tools",
                         ignore=shutil.ignore_patterns("__pycache__"))
-        for d in ("raw", "wiki/sources", "wiki/concepts", "wiki/synthesis"):
+        for d in ("raw", "wiki/sources", "wiki/concepts", "wiki/entities", "wiki/synthesis"):
             (self.root / d).mkdir(parents=True)
-        (self.root / "index.md").write_text("# Index\n")
-        (self.root / "raw/src.txt").write_text(CAPTURE)
+        self.write("index.md", "")
+        self.write("raw/src.txt", CAPTURE_A)
+        self.write("raw/other.txt", CAPTURE_B)
+        self.write("sources.tsv", "src\ta.pdf\tA\tscript\nother\tb.pdf\tB\thand\n")
+        self.write("a.pdf", "x")
+        self.write("b.pdf", "x")
+        # A healthy wiki: two source pages and a concept page, all linked.
+        self.page("sources/src.md", "See [[topic]].", "source", "Alpha guide",
+                  "source_path: raw/src.txt\n")
+        self.page("sources/other.md", "See [[topic]].", "source", "Second workbook",
+                  "source_path: raw/other.txt\n")
+        self.page("concepts/topic.md", "See [[src]] and [[other]].", title="Topic")
+        self.assertEqual(self.run_tool("build_index.py")[0], 0)
 
-    def page(self, path, body, kind="concept"):
-        (self.root / "wiki" / path).write_text(
-            f"---\ntitle: T\ntype: {kind}\ncreated: 2026-12-29\n"
-            f"updated: 2026-12-29\ntags: [t]\n---\n\n# T\n\n> Summary.\n\n{body}\n")
+    def write(self, path, text):
+        (self.root / path).write_text(text, encoding="utf-8")
+
+    def page(self, path, body, kind="concept", title="Page", extra="", tags="[t]"):
+        self.write(f"wiki/{path}", f"---\ntitle: {title}\ntype: {kind}\ncreated: 2026-12-29\n"
+                   f"updated: 2026-12-29\n{extra}tags: {tags}\n---\n\n# {title}\n\n> Summary.\n\n{body}\n")
 
     def run_tool(self, name, *args):
         r = subprocess.run([sys.executable, str(self.root / "tools" / name), *args],
@@ -46,7 +67,7 @@ class Wiki(unittest.TestCase):
 
 class CheckCitations(Wiki):
     def check(self, body, path="concepts/c.md"):
-        self.page(path, body)
+        self.page(path, body, "source" if path.startswith("sources") else "concept")
         return self.run_tool("check_citations.py")
 
     def assertFlags(self, kind, body, path="concepts/c.md"):
@@ -54,38 +75,214 @@ class CheckCitations(Wiki):
         self.assertEqual(code, 1, out)
         self.assertIn(f"\n{kind}: ", out)
 
-    def test_good_page_passes(self):
-        code, out = self.check('He says "quick brown fox jumps" ([[src]], p. 1).')
+    def assertClean(self, body, path="concepts/c.md"):
+        code, out = self.check(body, path)
         self.assertEqual(code, 0, out)
+        return out
+
+    def test_good_quotes_pass(self):
+        self.assertClean('He says "quick brown fox jumps" ([[src]], p. 1).')
+        self.assertClean('He says "quick brown fox jumps" (p. 1).', "sources/src.md")
+        self.assertClean('Two pages: "A quote that starts here and ends there" ([[src]], p. 1).')
+        self.assertClean('Both: "quick brown fox jumps" ([[src]], p. 3; [[src]], p. 1).')
 
     def test_page_that_does_not_exist(self):
         self.assertFlags("bad-page", "A claim ([[src]], p. 9).")
         self.assertFlags("bad-page", "A claim (p. 9).", "sources/src.md")
+        self.assertFlags("bad-page", "A claim ([[src]] and [[topic]], p. 99).")
+        self.assertFlags("bad-page", "A claim ([[src]], pp. 1, 3, and 9).")
+
+    def test_page_number_with_no_source_beside_it(self):
+        self.assertFlags("bad-page", "First ([[src]], p. 1).\n\n- Then this (p. 2).")
+        self.assertFlags("bad-page", "| A | B |\n|---|---|\n| [[src]] | (p. 1) |\n| x | (p. 1) |")
 
     def test_invented_quote(self):
         self.assertFlags("quote", 'He says "always write in the rain" ([[src]], p. 1).')
+        self.assertFlags("quote", "He says 'always write in the rain' ([[src]], p. 1).")
+        self.assertFlags("quote", 'He says "always write\nin the rain" ([[src]], p. 1).')
+        self.assertFlags("quote", 'He says "always write in the rain" here.', "sources/src.md")
 
     def test_quote_on_the_wrong_page(self):
         for path in ("concepts/c.md", "sources/src.md"):
             self.assertFlags("quote-page", 'He says "quick brown fox jumps" ([[src]], p. 3).', path)
+        self.assertFlags("quote-page", 'He says "and ends there" and "one two three four" ([[src]], p. 1).')
+
+    def test_other_citations_in_the_paragraph_do_not_excuse_a_quote(self):
+        self.assertFlags("quote-page", 'He says "quick brown fox jumps" ([[src]], p. 3). '
+                                       "She differs ([[src]], p. 1).")
+        self.assertFlags("quote", 'She says "quick brown fox jumps" ([[other]], p. 1). '
+                                  "He agrees ([[src]], p. 1).")
+
+    def test_long_quote(self):
+        self.assertFlags("long-quote", f'He says "{LONG}" ([[src]], p. 2).')
+        self.assertFlags("long-quote", f'He says "{LONG}" ([[src]], p. 2, image).')
 
     def test_claim_without_a_page(self):
-        self.assertFlags("no-page", "He says that every writer must plan the whole "
-                                    "story before the first draft begins ([[src]]).")
+        claim = "He says that every writer must plan the whole story before the first draft"
+        self.assertFlags("no-page", f"{claim} ([[src]]).")
+        self.assertFlags("no-page", f"{claim} ([[src]]). She does not ([[other]], p. 1).")
 
-    def test_image_only_quote_is_counted_not_flagged(self):
-        code, out = self.check('He says "words in a picture" ([[src]], p. 1, image).')
+    def test_copied_words(self):
+        copied = LONG.replace("fifteen", "")
+        self.assertFlags("copied", f"He says {copied} ([[src]], p. 2).")
+        self.assertFlags("copied", f"He says {copied} (p. 2).", "sources/src.md")
+
+    def test_unbalanced_quotation_marks(self):
+        self.assertFlags("unbalanced", 'He says "quick brown fox jumps ([[src]], p. 1).')
+
+    def test_image_mark_covers_only_its_own_quote(self):
+        out = self.assertClean('He says "words in a picture" ([[src]], p. 1, image).')
+        self.assertIn("1 image", out)
+        self.assertFlags("quote", 'He says "words in a picture" ([[src]], p. 1, image). '
+                                  'He adds "always write in the rain" ([[src]], p. 1).')
+
+    def test_skipped_quotes_are_counted(self):
+        self.assertIn("1 short", self.assertClean('He says "brown fox" ([[src]], p. 1).'))
+        self.assertIn("1 uncited", self.assertClean('He says "always write in the rain".'))
+
+    def test_missing_or_empty_capture(self):
+        self.write("raw/other.txt", "Title: B\n")
+        self.assertFlags("no-capture", "Text.")
+        (self.root / "raw/other.txt").unlink()
+        self.assertFlags("no-capture", "Text.")
+
+    def test_every_kind_of_problem_has_a_test(self):
+        source = (TOOLS / "check_citations.py").read_text(encoding="utf-8")
+        kinds = re.findall(r'"([\w-]+)"', re.search(r"KINDS = \((.*?)\)", source, re.S).group(1))
+        tests = Path(__file__).read_text(encoding="utf-8")
+        self.assertEqual([k for k in kinds if f'assertFlags("{k}"' not in tests], [])
+
+
+class Lint(Wiki):
+    def assertFinds(self, check):
+        code, out = self.run_tool("lint.py")
+        self.assertEqual(code, 1, out)
+        self.assertRegex(out, rf"\n{check} \(\d+\):")
+
+    def test_healthy_wiki_passes(self):
+        code, out = self.run_tool("lint.py")
         self.assertEqual(code, 0, out)
-        self.assertIn("1 quotation(s) marked as image-only", out)
+
+    def test_frontmatter(self):
+        self.page("concepts/topic.md", "[[src]] [[other]]", title="Topic", tags="[]")
+        self.assertFinds("frontmatter")
+
+    def test_page_type(self):
+        self.page("concepts/topic.md", "[[src]] [[other]]", "entity", "Topic")
+        self.assertFinds("page-type")
+
+    def test_broken_links(self):
+        self.page("concepts/topic.md", "[[src]] [[other]] [[nowhere]]", title="Topic")
+        self.assertFinds("broken-links")
+
+    def test_orphans_and_not_in_index(self):
+        self.page("concepts/lonely.md", "[[src]]", title="Lonely")
+        self.assertFinds("orphans")
+        self.assertFinds("not-in-index")
+
+    def test_no_citation(self):
+        self.page("concepts/plain.md", "[[topic]]", title="Plain")
+        self.assertFinds("no-citation")
+
+    def test_source_file_and_uncited_raw(self):
+        self.page("sources/src.md", "[[topic]]", "source", "Alpha guide",
+                  "source_path: raw/gone.txt\n")
+        self.assertFinds("source-file")
+        self.assertFinds("uncited-raw")
+
+    def test_unsearchable_raw(self):
+        self.write("raw/scan.pdf", "x")
+        self.assertFinds("unsearchable-raw")
+
+    def test_model_scope(self):
+        self.page("concepts/topic.md", "[[src]] [[other]]", title="Topic", extra="models: [m]\n")
+        self.assertFinds("model-scope")
+
+    def test_duplicates_and_the_ignore_file(self):
+        self.page("concepts/topics.md", "[[src]] [[topic]]", title="Topic")
+        self.assertFinds("duplicates")
+        self.assertEqual(self.run_tool("dedup.py", "check", "topic", "--title", "Topic")[0], 1)
+        self.assertEqual(self.run_tool("dedup.py", "check", "unrelated", "--title", "Zebra")[0], 0)
+        self.write("dedup-ignore.txt", "topic topics  # test\n")
+        self.assertNotRegex(self.run_tool("lint.py")[1], r"\nduplicates \(")
+
+    def test_every_check_has_a_test(self):
+        source = (TOOLS / "lint.py").read_text(encoding="utf-8")
+        checks = re.findall(r'^        \("([\w-]+)", check_', source, re.M)
+        self.assertEqual(len(checks), 11)
+        tests = Path(__file__).read_text(encoding="utf-8")
+        self.assertEqual([c for c in checks if f'assertFinds("{c}")' not in tests], [])
 
 
-class BuildIndex(Wiki):
-    def test_new_concept_is_listed_and_staleness_is_caught(self):
+class OtherTools(Wiki):
+    def test_index_lists_a_new_page_and_reports_staleness(self):
         self.page("concepts/brand-new.md", "Text.")
         self.assertEqual(self.run_tool("build_index.py", "--check")[0], 1)
         self.assertEqual(self.run_tool("build_index.py")[0], 0)
         self.assertIn("[[brand-new]]", (self.root / "index.md").read_text())
         self.assertEqual(self.run_tool("build_index.py", "--check")[0], 0)
+
+    def test_index_refuses_a_page_with_no_summary(self):
+        self.write("wiki/concepts/bare.md", "---\ntitle: Bare\ntype: concept\n---\n\n# Bare\n")
+        code, out = self.run_tool("build_index.py")
+        self.assertEqual(code, 1, out)
+
+    def test_agents_file_is_copied_and_reports_staleness(self):
+        self.write("CLAUDE.md", "# CLAUDE.md\n<!-- sync-note -->x<!-- /sync-note -->\nRules.\n")
+        self.assertEqual(self.run_tool("sync_agents.py", "--check")[0], 1)
+        self.assertEqual(self.run_tool("sync_agents.py")[0], 0)
+        self.assertEqual(self.run_tool("sync_agents.py", "--check")[0], 0)
+
+    def test_search_finds_raw_text_with_its_line(self):
+        code, out = self.run_tool("search.py", "lazy dog", "--scope", "raw")
+        self.assertEqual(code, 0, out)
+        self.assertIn("raw/src.txt:3", out)
+
+    def test_show_page(self):
+        self.assertIn("lazy dog", self.run_tool("show_page.py", "src", "1")[1])
+        self.assertEqual(self.run_tool("show_page.py", "src", "9")[0], 1)
+        self.assertEqual(self.run_tool("show_page.py", "gone", "1")[0], 1)
+
+    def test_shared_text(self):
+        self.write("sources.tsv", "x-class-guide\ta.pdf\tA\tscript\ny-class-guide\tb.pdf\tB\tscript\n")
+        self.write("raw/x-class-guide.txt", CAPTURE_A)
+        self.write("raw/y-class-guide.txt", CAPTURE_B)
+        self.assertIn("0 pair(s)", self.run_tool("shared_text.py")[1])
+        self.write("raw/y-class-guide.txt", CAPTURE_B + LONG)
+        code, out = self.run_tool("shared_text.py")
+        self.assertIn("15 words  x-class-guide p. [2]  =  y-class-guide p. [1]", out)
+        self.assertIn("1 pair(s) of 2 guides", out)
+        (self.root / "raw/y-class-guide.txt").unlink()
+        self.assertEqual(self.run_tool("shared_text.py")[0], 1)
+
+
+class ExtractPdfs(Wiki):
+    def check(self, *args):
+        return self.run_tool("extract_pdfs.py", *args)
+
+    def test_complete_folder_passes(self):
+        self.assertEqual(self.check("--check")[0], 0)
+
+    def test_missing_transcription_is_reported_and_not_replaced(self):
+        (self.root / "raw/other.txt").unlink()
+        code, out = self.check()
+        self.assertEqual(code, 1, out)
+        self.assertIn("no transcription: raw/other.txt", out)
+        self.assertFalse((self.root / "raw/other.txt").exists())
+
+    def test_missing_capture_missing_pdf_and_unlisted_pdf(self):
+        (self.root / "raw/src.txt").unlink()
+        self.assertEqual(self.check("--check")[0], 1)
+        self.write("raw/src.txt", CAPTURE_A)
+        self.write("new.PDF", "x")
+        self.assertIn("not in sources.tsv: new.PDF", self.check("--check")[1])
+        (self.root / "new.PDF").unlink()
+        (self.root / "a.pdf").unlink()
+        self.assertEqual(self.check("--check")[0], 1)
+
+    def test_bad_manifest_line(self):
+        self.write("sources.tsv", "src\ta.pdf\tA\n")
+        self.assertEqual(self.check("--check")[0], 1)
 
 
 if __name__ == "__main__":

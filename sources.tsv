@@ -1,40 +1,40 @@
-# slug<TAB>pdf file<TAB>title
-gorman-class-guide	AGor_classguide_en-US.pdf	Amanda Gorman Teaches Writing and Performing Poetry
-tan-class-guide	AT_instructor_guide_complete (1).pdf	Amy Tan Teaches Fiction, Memory, and Imagination
-woodward-class-guide	BW_Complete.pdf	Bob Woodward Teaches Investigative Journalism
-baldacci-the-fix-outline	Baldacci_TheFixOutline.pdf	David Baldacci: handwritten outline for The Fix
-baldacci-the-innocent-outline	Baldacci_TheInnocentOutline.pdf	David Baldacci: handwritten outline for The Innocent
-rhimes-scandal-pilot-early-draft	Ch._12_ScandalPilotEarlyDraft.pdf	Shonda Rhimes: Scandal pilot, early draft (Damage Control)
-rhimes-greys-anatomy-pilot	Ch._14-20_GA_Pilot.pdf	Shonda Rhimes: Grey's Anatomy pilot script
-rhimes-scandal-pilot-final	Ch._14-20_Scandal_Pilot.pdf	Shonda Rhimes: Scandal pilot, final draft
-rhimes-scandal-301-script	Ch._23_Scandal_301_Script.pdf	Shonda Rhimes: Scandal episode 301 script (It's Handled)
-rhimes-greys-anatomy-story-bible	Ch._4_GA_Story_Bible.pdf	Shonda Rhimes: Grey's Anatomy story bible
-rhimes-greys-anatomy-pitch	Ch._8_GA_Original_Pitch.pdf	Shonda Rhimes: Grey's Anatomy original pitch (Surgeons)
-collins-class-workbook	Collins_CompleteWorkbook.pdf	Billy Collins Teaches Reading and Writing Poetry
-brown-class-guide	DBr_complete.pdf	Dan Brown Teaches Writing Thrillers
-mamet-class-guide	DaMa_classguide_en-US.pdf	David Mamet Teaches Dramatic Writing
-stine-kill-character-cheat-sheet	Give_Me_a_K-I-L-L_Character_Cheat_Sheet.pdf	R.L. Stine: character cheat sheet for Give Me a K-I-L-L
-patterson-honeymoon-outline	Honeymoon_Outline.pdf	James Patterson and Howard Roughan: outline for Honeymoon
-stine-slappy-outline-original	I_Am_Slappy's_Evil_Twin_-_Original_Outline.pdf	R.L. Stine: I Am Slappy's Evil Twin, original outline
-stine-slappy-outline-revised	I_Am_Slappy's_Evil_Twin_-_Revised_Outline.pdf	R.L. Stine: I Am Slappy's Evil Twin, revised outline
-blume-class-guide	JBL_classguide_en-US.pdf	Judy Blume Teaches Writing
-harjo-class-guide	JHa_classguide_en-US.pdf	Joy Harjo Teaches Poetic Thinking
-patterson-class-guide	JP_classguide_en-US.pdf	James Patterson Teaches Writing
-skillen-labor-day-revision	LJSkillen_Labor_Day_Revision.pdf	Skillen: Labor Day, revised draft
-skillen-labor-day-original	Labor_Day_Original.pdf	Skillen: Labor Day, original draft
-skillen-labor-day-track-changes	Labor_Day_Track_Changes.pdf	Skillen: Labor Day, tracked changes
-atwood-class-guide	MA_classguide_en-US.pdf	Margaret Atwood Teaches Creative Writing
-gladwell-class-guide	MG_classguide_en-US.pdf	Malcolm Gladwell Teaches Writing
-jemisin-class-guide	NKJ_instructor_guide_complete.pdf	N. K. Jemisin Teaches Fantasy and Science Fiction Writing
-arnold-near-death	Near_Death.pdf	Corey Waite Arnold: Near Death (short story)
-woodward-obama-interview	Obama_interview.pdf	Bob Woodward: interview with Barack Obama, July 10, 2010
-gay-class-guide	RG_instructor_guide_complete.pdf	Roxane Gay Teaches Writing for Social Change
-stine-class-guide	RLS_classguide_en-US.pdf	R.L. Stine Teaches Writing for Young Audiences
-rhimes-class-guide	SR_classguide_en-US.pdf	Shonda Rhimes Teaches Writing for Television
-rushdie-class-guide	SRu_complete.pdf	Salman Rushdie Teaches Storytelling and Writing
-rhimes-scandal-alternative-openings	Scandal_Alternative_Opening_Scenes.pdf	Shonda Rhimes: Scandal alternative opening scenes
-woodward-trump-interview	Trump_interview.PDF	Bob Woodward and Robert Costa: interview with Donald Trump, 2016
-mosley-class-guide	WM_Complete.pdf	Walter Mosley Teaches Fiction and Storytelling
-baldacci-class-workbook	dba_complete_workbook.pdf	David Baldacci Teaches Mystery and Thriller Writing
-sedaris-class-guide	ds_complete.pdf	David Sedaris Teaches Storytelling and Humor
-oates-class-workbook	jco_complete_workbook.pdf	Joyce Carol Oates Teaches the Art of the Short Story
+# slug<TAB>pdf file<TAB>title<TAB>capture: "script" (tools/extract_pdfs.py) or "hand" (a transcription)
+gorman-class-guide	AGor_classguide_en-US.pdf	Amanda Gorman Teaches Writing and Performing Poetry	script
+tan-class-guide	AT_instructor_guide_complete (1).pdf	Amy Tan Teaches Fiction, Memory, and Imagination	script
+woodward-class-guide	BW_Complete.pdf	Bob Woodward Teaches Investigative Journalism	script
+baldacci-the-fix-outline	Baldacci_TheFixOutline.pdf	David Baldacci: handwritten outline for The Fix	hand
+baldacci-the-innocent-outline	Baldacci_TheInnocentOutline.pdf	David Baldacci: handwritten outline for The Innocent	hand
+rhimes-scandal-pilot-early-draft	Ch._12_ScandalPilotEarlyDraft.pdf	Shonda Rhimes: Scandal pilot, early draft (Damage Control)	script
+rhimes-greys-anatomy-pilot	Ch._14-20_GA_Pilot.pdf	Shonda Rhimes: Grey's Anatomy pilot script	script
+rhimes-scandal-pilot-final	Ch._14-20_Scandal_Pilot.pdf	Shonda Rhimes: Scandal pilot, final draft	script
+rhimes-scandal-301-script	Ch._23_Scandal_301_Script.pdf	Shonda Rhimes: Scandal episode 301 script (It's Handled)	script
+rhimes-greys-anatomy-story-bible	Ch._4_GA_Story_Bible.pdf	Shonda Rhimes: Grey's Anatomy story bible	script
+rhimes-greys-anatomy-pitch	Ch._8_GA_Original_Pitch.pdf	Shonda Rhimes: Grey's Anatomy original pitch (Surgeons)	script
+collins-class-workbook	Collins_CompleteWorkbook.pdf	Billy Collins Teaches Reading and Writing Poetry	script
+brown-class-guide	DBr_complete.pdf	Dan Brown Teaches Writing Thrillers	script
+mamet-class-guide	DaMa_classguide_en-US.pdf	David Mamet Teaches Dramatic Writing	script
+stine-kill-character-cheat-sheet	Give_Me_a_K-I-L-L_Character_Cheat_Sheet.pdf	R.L. Stine: character cheat sheet for Give Me a K-I-L-L	script
+patterson-honeymoon-outline	Honeymoon_Outline.pdf	James Patterson and Howard Roughan: outline for Honeymoon	script
+stine-slappy-outline-original	I_Am_Slappy's_Evil_Twin_-_Original_Outline.pdf	R.L. Stine: I Am Slappy's Evil Twin, original outline	script
+stine-slappy-outline-revised	I_Am_Slappy's_Evil_Twin_-_Revised_Outline.pdf	R.L. Stine: I Am Slappy's Evil Twin, revised outline	script
+blume-class-guide	JBL_classguide_en-US.pdf	Judy Blume Teaches Writing	script
+harjo-class-guide	JHa_classguide_en-US.pdf	Joy Harjo Teaches Poetic Thinking	script
+patterson-class-guide	JP_classguide_en-US.pdf	James Patterson Teaches Writing	script
+skillen-labor-day-revision	LJSkillen_Labor_Day_Revision.pdf	Skillen: Labor Day, revised draft	script
+skillen-labor-day-original	Labor_Day_Original.pdf	Skillen: Labor Day, original draft	script
+skillen-labor-day-track-changes	Labor_Day_Track_Changes.pdf	Skillen: Labor Day, tracked changes	script
+atwood-class-guide	MA_classguide_en-US.pdf	Margaret Atwood Teaches Creative Writing	script
+gladwell-class-guide	MG_classguide_en-US.pdf	Malcolm Gladwell Teaches Writing	script
+jemisin-class-guide	NKJ_instructor_guide_complete.pdf	N. K. Jemisin Teaches Fantasy and Science Fiction Writing	script
+arnold-near-death	Near_Death.pdf	Corey Waite Arnold: Near Death (short story)	script
+woodward-obama-interview	Obama_interview.pdf	Bob Woodward: interview with Barack Obama, July 10, 2010	script
+gay-class-guide	RG_instructor_guide_complete.pdf	Roxane Gay Teaches Writing for Social Change	script
+stine-class-guide	RLS_classguide_en-US.pdf	R.L. Stine Teaches Writing for Young Audiences	script
+rhimes-class-guide	SR_classguide_en-US.pdf	Shonda Rhimes Teaches Writing for Television	script
+rushdie-class-guide	SRu_complete.pdf	Salman Rushdie Teaches Storytelling and Writing	script
+rhimes-scandal-alternative-openings	Scandal_Alternative_Opening_Scenes.pdf	Shonda Rhimes: Scandal alternative opening scenes	script
+woodward-trump-interview	Trump_interview.PDF	Bob Woodward and Robert Costa: interview with Donald Trump, 2016	script
+mosley-class-guide	WM_Complete.pdf	Walter Mosley Teaches Fiction and Storytelling	script
+baldacci-class-workbook	dba_complete_workbook.pdf	David Baldacci Teaches Mystery and Thriller Writing	script
+sedaris-class-guide	ds_complete.pdf	David Sedaris Teaches Storytelling and Humor	script
+oates-class-workbook	jco_complete_workbook.pdf	Joyce Carol Oates Teaches the Art of the Short Story	script

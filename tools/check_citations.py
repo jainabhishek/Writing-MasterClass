@@ -1,34 +1,57 @@
 #!/usr/bin/env python3
 """Check the wiki's quotes and page numbers against the captures in raw/.
 
-    python3 tools/check_citations.py
+    python3 tools/check_citations.py            # problems, and counts of skips
+    python3 tools/check_citations.py --skipped  # also list what was skipped
 
-Checks:
-    bad-page    a cited page number that the source does not have
-    quote       a quotation of 4 or more words that no cited source contains.
-                Cited sources are those that the same paragraph links to, plus
-                the page's own capture on a source page.
-    quote-page  a quotation that exists in a cited source, but not on a page
-                that the same paragraph cites, or on the page after it
-    long-quote  a quotation over 15 words
-    no-page     a paragraph on a concept, entity, or synthesis page that links
-                to a source, says more than 12 words, and gives no page number
+The tool reads one unit at a time: a paragraph, a list item, or a table row.
+Inside a unit, a page number belongs to the nearest source link before it. On a
+source page it may also belong to the page's own source. A quotation belongs to
+the first citation after it, or to the last one before it if none follows.
 
-The match ignores case, punctuation, spacing, and line-break hyphens, because
-PDF extraction changes them. Write "(p. 12, image)" when words are visible only
-in the PDF image: the quotations in that paragraph are counted, not looked up.
-Exit 1 if any check found a problem.
+Problems (exit 1):
+    no-capture  sources.tsv lists a source, and raw/ holds no pages for it
+    bad-page    a page number that its source does not have, or that has no
+                source link before it
+    quote       a quotation of 4 or more words that its cited source lacks
+    quote-page  a quotation that the source has, but not on the cited page. It
+                may start on the cited page and end on the next one.
+    long-quote  a quotation of 15 words or more
+    no-page     a source link on a concept, entity, overview, or synthesis page
+                with no page number, in a unit of more than 12 words
+    copied      12 or more words in a row that match a cited source and are not
+                in quotation marks
+    unbalanced  an odd number of double quotation marks in a unit
+
+Skipped, and counted in the output:
+    short       quotations of 1 to 3 words
+    image       quotations marked "(p. N, image)": words that only the PDF image
+                shows. The mark covers only the quotations that it follows.
+    uncited     quotations in a unit with no citation. On a source page they are
+                looked up in the whole source, but no page is checked.
+
+The tool cannot tell whether a page supports a claim, or who said the words. It
+does not see a claim that has no source link at all. The match ignores case,
+punctuation, spacing, and line-break hyphens, because PDF extraction changes
+them.
 """
 import re
 import sys
 
-from wikilib import RAW_DIR, WIKI_DIR, load_wiki, require_layout
+from wikilib import RAW_DIR, ROOT, load_wiki, require, require_layout
 
 PAGE_RE = re.compile(r"^=== PAGE (\d+) \[\w+\] ===$", re.M)
-QUOTE_RE = re.compile(r'"([^"\n]+)"|“([^”\n]+)”')
-CITE_RE = re.compile(r"\bpp?\.\s*((?:\d+(?:\s*[-–]\s*\d+)?(?:\s*(?:,|and)\s*)?)+)")
-IMAGE_RE = re.compile(r"\bpp?\. \d+, image\b")
-LINK_RE = re.compile(r"\[\[([^\]|#]+)")
+NUMS = r"\d+(?:\s*[-–]\s*\d+)?(?:(?:\s*,\s*(?:and\s+)?|\s+and\s+)\d+(?:\s*[-–]\s*\d+)?)*"
+TOKEN_RE = re.compile(
+    r"\[\[(?P<link>[^\]|#]+)[^\]]*\]\]"
+    rf"|\bpp?\.\s*(?P<cite>{NUMS})(?P<image>,\s*image\b)?"
+    r'|"(?P<q1>[^"]+)"|“(?P<q2>[^”]+)”'
+    r"|(?<![\w'’])['‘](?P<q3>[^'‘’\"]+(?:['’]\w[^'‘’\"]*)*)['’](?!\w)")
+UNIT_RE = re.compile(r"\n\s*\n|\n(?=\s*(?:[-*]|\d+\.) )|\n(?=\s*\|)|\n(?=#)")
+KINDS = ("no-capture", "bad-page", "quote", "quote-page", "long-quote", "no-page",
+         "copied", "unbalanced")
+MAX_QUOTE = 14
+COPY_RUN = 12
 
 
 def norm(s):
@@ -38,17 +61,29 @@ def norm(s):
     return re.sub(r"[^a-z0-9]+", "", s.lower())
 
 
+def words(s):
+    s = re.sub(r"[-\u00ad]\s*\n\s*", "", s).replace("’", "'")
+    return re.findall(r"[a-z0-9]+(?:'[a-z]+)?", s.lower())
+
+
 def pages_of(text):
     parts = PAGE_RE.split(text)
     return {int(parts[i]): parts[i + 1] for i in range(1, len(parts), 2)}
 
 
-def cited(text):
+def numbers(text):
     out = set()
-    for m in CITE_RE.finditer(text):
-        for a, b in re.findall(r"(\d+)(?:\s*[-–]\s*(\d+))?", m.group(1)):
-            out.update(range(int(a), int(b or a) + 1))
+    for a, b in re.findall(r"(\d+)(?:\s*[-–]\s*(\d+))?", text):
+        out.update(range(int(a), int(b or a) + 1))
     return out
+
+
+def listed_slugs():
+    """The first column of sources.tsv: every source that needs a capture."""
+    path = ROOT / "sources.tsv"
+    require(path)
+    return [line.split("\t")[0] for line in path.read_text(encoding="utf-8").split("\n")
+            if line.strip() and not line.startswith("#")]
 
 
 def in_text(quote, hay):
@@ -56,65 +91,125 @@ def in_text(quote, hay):
     return all(p in hay for p in pieces if p)
 
 
+class Source:
+    def __init__(self, text):
+        self.pages = pages_of(text)
+        self.norm = {n: norm(t) for n, t in self.pages.items()}
+        self.all = norm("\n".join(self.pages.values()))
+        toks = words("\n".join(self.pages.values()))
+        self.runs = {tuple(toks[i:i + COPY_RUN]) for i in range(len(toks) - COPY_RUN + 1)}
+
+    def on_page(self, quote, n):
+        here, after = self.norm.get(n, ""), self.norm.get(n + 1, "")
+        return in_text(quote, here) or (in_text(quote, here + after)
+                                        and not in_text(quote, after))
+
+
+def check_unit(unit, own, src, report, skip):
+    """Check one unit. Return (quotations looked up, page numbers checked)."""
+    text = " ".join(unit.split())
+    linked, quotes, cites, last = [], [], [], None
+    for m in TOKEN_RE.finditer(text):
+        if m.group("link"):
+            slug = m.group("link").strip()
+            if slug in src:
+                last = slug
+                linked.append([slug, False])
+        elif m.group("cite"):
+            homes = [s for s in (last, own) if s]
+            if linked:
+                linked[-1][1] = True
+            ns = numbers(m.group("cite"))
+            cites.append((m.start(), homes, ns, bool(m.group("image"))))
+            bad = sorted(n for n in ns if not any(n in src[s].pages for s in homes))
+            if bad:
+                report("bad-page", f"p. {bad} in {homes or 'no linked source'}", text)
+        else:
+            quotes.append((m.start(), m.group("q1") or m.group("q2") or m.group("q3")))
+    if (text.count('"')) % 2:
+        report("unbalanced", "odd number of quotation marks", text)
+
+    looked_up = 0
+    for at, q in quotes:
+        n = len(q.split())
+        if n > MAX_QUOTE:
+            report("long-quote", f"{n} words", q)
+        if n < 4:
+            skip("short", q)
+            continue
+        after = [c for c in cites if c[0] > at]
+        if after:
+            # "(p. 5; [[b]], p. 9)": citations in one bracket belong together.
+            group = [after[0]]
+            for c in after[1:]:
+                if ")" in text[group[-1][0]:c[0]]:
+                    break
+                group.append(c)
+        else:
+            group = cites[-1:]
+        if any(image for *_, image in group):
+            skip("image", q)
+            continue
+        homes = [s for _, hs, _, _ in group for s in hs] or ([own] if own else [])
+        if not group:
+            skip("uncited", q)
+        if not homes:
+            continue
+        looked_up += 1
+        if not any(in_text(q, src[s].all) for s in homes):
+            report("quote", f"not in {sorted(set(homes))}", q)
+        elif group and not any(src[s].on_page(q, n) for _, hs, ns, _ in group
+                               for s in hs for n in ns):
+            pages = sorted(set().union(*(ns for _, _, ns, _ in group)))
+            report("quote-page", f"not on p. {pages} of {sorted(set(homes))}", q)
+
+    bare = re.sub(r"\[\[[^\]]*\]\]", "", text)
+    if not own and len(bare.split()) > 12 and not text.startswith("#"):
+        paged = {s for s, has in linked if has}
+        for s in {s for s, _ in linked} - paged:
+            report("no-page", s, text)
+
+    plain = re.sub(r'"[^"]*"|“[^”]*”', " \x00 ", re.sub(r"\[\[[^\]]*\]\]", " \x00 ", text))
+    for s in {s for s, _ in linked} | ({own} if own else set()):
+        for part in plain.split("\x00"):
+            toks = words(part)
+            for i in range(len(toks) - COPY_RUN + 1):
+                if tuple(toks[i:i + COPY_RUN]) in src[s].runs:
+                    report("copied", s, " ".join(toks[i:i + COPY_RUN]))
+                    break
+    return looked_up, sum(len(ns) for _, _, ns, _ in cites)
+
+
 def main():
     require_layout()
-    raw = {p.stem: pages_of(p.read_text(encoding="utf-8")) for p in RAW_DIR.glob("*.txt")}
-    whole = {s: norm("\n".join(ps.values())) for s, ps in raw.items()}
-    found = {k: [] for k in ("bad-page", "quote", "quote-page", "long-quote", "no-page")}
-    quotes = cites = images = 0
+    found = {k: [] for k in KINDS}
+    skipped = {"short": [], "image": [], "uncited": []}
+    src = {p.stem: Source(p.read_text(encoding="utf-8")) for p in RAW_DIR.glob("*.txt")}
+    for slug in listed_slugs():
+        if slug not in src or not src[slug].pages:
+            found["no-capture"].append(f"raw/{slug}.txt")
+            src.pop(slug, None)
+    quotes = cites = 0
     for d in load_wiki():
-        own = d["slug"] if d["slug"] in raw else None
-        for block in re.split(r"\n\s*\n|\n(?=\s*(?:[-*]|\d+\.) )", d["body"]):
-            linked = [s for s in LINK_RE.findall(block) if s in raw]
-            srcs = [own, *linked] if own else linked
-            where = f"{d['rel']}: {' '.join(block.split())[:70]}"
-            if own:
-                # "(p. 41)" may belong to the page's own source or to a source
-                # that the block links to, so a number is bad if none has it.
-                pairs = []
-                cites += len(cited(block))
-                bad = sorted(n for n in cited(block) if not any(n in raw[s] for s in srcs))
-                if bad:
-                    found["bad-page"].append(f"{where} -> no cited source has page {bad}")
-            else:
-                bits = re.split(r"(?=\[\[)", block)
-                pairs = [(LINK_RE.match(b).group(1), cited(b)) for b in bits
-                         if LINK_RE.match(b) and LINK_RE.match(b).group(1) in raw]
-                # A bare list of links ("Appears in") makes no claim to cite.
-                claim = re.sub(r"\[\[[^\]]*\]\]", "", block)
-                if (srcs and not cited(block) and len(claim.split()) > 12
-                        and not block.lstrip().startswith("#")):
-                    found["no-page"].append(where)
-            for s, ns in pairs:
-                cites += len(ns)
-                bad = sorted(n for n in ns if n not in raw[s])
-                if bad:
-                    found["bad-page"].append(f"{where} -> {s} has no page {bad}")
-            for m in QUOTE_RE.finditer(block):
-                q = m.group(1) or m.group(2)
-                n = len(q.split())
-                if n < 4 or not srcs:
-                    continue
-                if IMAGE_RE.search(block):
-                    images += 1
-                    continue
-                quotes += 1
-                if n > 15:
-                    found["long-quote"].append(f"{d['rel']}: {n} words: {q[:70]}")
-                if not any(in_text(q, whole[s]) for s in srcs):
-                    found["quote"].append(f"{d['rel']}: {q}")
-                elif cited(block):
-                    near = {p for n in cited(block) for p in (n, n + 1)}
-                    hay = norm("\n".join(raw[s].get(p, "") for s in srcs for p in sorted(near)))
-                    if not in_text(q, hay):
-                        found["quote-page"].append(f"{d['rel']}: {q}")
-    print(f"Checked {quotes} quotation(s) and {cites} page citation(s). "
-          f"{images} quotation(s) marked as image-only were not looked up.")
+        own = d["slug"] if d["slug"] in src else None
+
+        def report(kind, what, text):
+            found[kind].append(f"{d['rel']}: {what}: {text[:110]}")
+
+        def skip(kind, text):
+            skipped[kind].append(f"{d['rel']}: {text}")
+
+        for unit in UNIT_RE.split(d["body"]):
+            q, c = check_unit(unit, own, src, report, skip)
+            quotes, cites = quotes + q, cites + c
+    print(f"Looked up {quotes} quotation(s) and {cites} page number(s) in {len(src)} capture(s).")
     for k, v in found.items():
         print(f"  {k:<11}{len(v):>4} found")
-    for k, v in found.items():
-        for line in v:
-            print(f"{k}: {line}")
+    print("Skipped quotations: " + ", ".join(f"{len(v)} {k}" for k, v in skipped.items()))
+    for groups in (found, skipped if "--skipped" in sys.argv[1:] else {}):
+        for k, v in groups.items():
+            for line in v:
+                print(f"{k}: {line}")
     return 1 if any(found.values()) else 0
 
 

@@ -13,11 +13,11 @@ tags: []
 ## Answer
 
 The synthesized answer, drawing across pages, with citations:
-(see <source-page>, <concept-page>).
+([[source-slug]], p. 12).
 
 ## Supporting evidence
 
-- Point — (see <source-page>).
+- Point — ([[source-slug]], p. 12).
 
 ## Caveats & open questions
 
