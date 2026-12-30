@@ -14,7 +14,8 @@ Usage:
 
 What counts as a candidate:
     same-slug     the slug already exists
-    same-source   another source page has the same source_url or source_path
+    same-source   another source page has the same source_path, or shares a URL in
+                  source_url. A source_url can hold several URLs, with spaces between.
     same-title    the normalized titles are equal
     near-slug     slug similarity  >= SLUG_RATIO   (difflib ratio)
     near-title    title similarity >= TITLE_RATIO  (difflib ratio)
@@ -95,6 +96,11 @@ def norm_url(url: str) -> str:
     return f"{host}{s.path.rstrip('/')}" + (f"?{query}" if query else "")
 
 
+def norm_urls(urls: str) -> frozenset[str]:
+    """The normalized URLs in a source_url, which can hold several."""
+    return frozenset(norm_url(u) for u in urls.split() if u != "external")
+
+
 def version_siblings(a: str, b: str) -> bool:
     """True if both slugs have numeric tokens and differ only in those."""
     ta, tb = a.split("-"), b.split("-")
@@ -145,16 +151,16 @@ def nearest_pages(new: dict, pages: list[dict], limit: int = 3) -> list[tuple[fl
 def compare(a: dict, b: dict) -> list[str] | None:
     """Return the reasons that page `a` and page `b` may be duplicates.
 
-    `a` and `b` are dicts with keys slug, title, url, path; url and path are
+    `a` and `b` are dicts with keys slug, title, urls, path; urls and path are
     already normalized. Returns None when the pair is version siblings with
     no exact match, so callers can count the skipped near-match tests.
     """
     reasons = []
     if a["slug"] == b["slug"]:
         reasons.append("same-slug")
-    for key in ("url", "path"):
-        if a[key] and a[key] == b[key] and a[key] != "external":
-            reasons.append(f"same-source ({key}: {a[key]})")
+    reasons += [f"same-source (url: {url})" for url in sorted(a["urls"] & b["urls"])]
+    if a["path"] and a["path"] == b["path"] and a["path"] != "external":
+        reasons.append(f"same-source (path: {a['path']})")
     ta, tb = norm_title(a["title"]), norm_title(b["title"])
     if ta and ta == tb:
         reasons.append("same-title")
@@ -176,14 +182,14 @@ def compare(a: dict, b: dict) -> list[str] | None:
 
 def as_candidate(page: dict) -> dict:
     try:
-        url = norm_url(page["fm"].get("source_url", ""))
+        urls = norm_urls(page["fm"].get("source_url", ""))
     except ValueError as e:
         print(f"error: {page['rel']}: source_url is not a valid URL: {e}", file=sys.stderr)
         raise SystemExit(2)
     return {
         "slug": page["slug"],
         "title": page["title"],
-        "url": url,
+        "urls": urls,
         "path": norm_path(page["fm"].get("source_path", "")),
         "rel": page["rel"],
         "created": page["fm"].get("created", ""),
@@ -194,7 +200,7 @@ def cmd_check(slug: str, title: str, url: str, path: str) -> int:
     pages = [as_candidate(p) for p in load_wiki()]
     ignore = load_ignore()
     new = {"slug": slug, "title": title or slug.replace("-", " "),
-           "url": norm_url(url), "path": norm_path(path)}
+           "urls": norm_urls(url), "path": norm_path(path)}
     hits, judged, siblings = [], [], []
     for p in pages:
         reasons = compare(new, p)
@@ -283,7 +289,7 @@ def main(argv: list[str]) -> int:
     ap = argparse.ArgumentParser(prog="dedup.py check")
     ap.add_argument("slug", help="proposed page slug (file name without .md)")
     ap.add_argument("--title", default="", help="proposed page title")
-    ap.add_argument("--url", default="", help="source_url of a proposed source page")
+    ap.add_argument("--url", default="", help="source_url of a proposed source page; several URLs with spaces between")
     ap.add_argument("--path", default="", help="source_path of a proposed source page")
     if argv[1] != "check":
         print(f"error: unknown command {argv[1]!r}; use `check` or `--all`", file=sys.stderr)
@@ -294,7 +300,7 @@ def main(argv: list[str]) -> int:
         print(f"error: slug {slug!r} is not lowercase kebab-case", file=sys.stderr)
         return 2
     try:
-        norm_url(args.url)
+        norm_urls(args.url)
     except ValueError as e:
         print(f"error: --url {args.url!r} is not a valid URL: {e}", file=sys.stderr)
         return 2

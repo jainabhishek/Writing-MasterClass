@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Make the text captures in raw/ from the PDFs listed in sources.tsv.
+"""Make the text captures in raw/ from the PDFs in sources.tsv, and check all captures.
 
     python3 tools/extract_pdfs.py          # extract PDFs that have no capture
     python3 tools/extract_pdfs.py --check  # report only; write nothing
@@ -16,6 +16,11 @@ writes nothing for it and tells you to restore it. "web" means text copied from
 a web page, and the second column then holds its URLs, with a space between them.
 This tool does not open web pages, so it also reports a missing "web" capture.
 
+The mark of each page must fit the last column: [text] or [ocr] for "script",
+[transcribed] for "hand", and [web] for "web". A "web" capture has one page for
+each URL, in the same order. Each page starts with a "URL:" line that holds this
+URL, and then a "Date:" line. The tool cannot see whether the words are complete.
+
 captures.tsv holds a fingerprint of the words on each page of each capture. The
 tool adds the lines for a capture that has none, and never changes a line. If the
 words on a page differ from its fingerprint, that is a problem. A page that OCR
@@ -24,8 +29,9 @@ note for such a page, and you compare it with the PDF. The lines above page 1 ar
 not checked. To accept a new version of a capture, delete its lines first.
 
 Exit 1 if a PDF is not in sources.tsv, a listed PDF is missing, an extraction
-fails, any capture is still missing at the end, or a capture does not match its
-lines in captures.tsv.
+fails, any capture is still missing at the end, a capture does not match its
+lines in captures.tsv, a page has the wrong mark, the second column of a "web" line
+holds something that is not a web address, or a "web" capture does not match its URLs.
 """
 import hashlib
 import re
@@ -33,6 +39,7 @@ import subprocess
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from check_citations import PAGE_RE
 from wikilib import options
@@ -40,6 +47,7 @@ from wikilib import options
 ROOT = Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw"
 CAPTURES = ROOT / "captures.tsv"
+MARKS = {"script": ("text", "ocr"), "hand": ("transcribed",), "web": ("web",)}
 
 
 def manifest():
@@ -49,7 +57,7 @@ def manifest():
         if not line.strip() or line.startswith("#"):
             continue
         cells = line.split("\t")
-        if len(cells) != 4 or cells[3] not in ("script", "hand", "web"):
+        if len(cells) != 4 or cells[3] not in MARKS:
             raise SystemExit(f"error: sources.tsv:{number}: expected slug, PDF or URLs, title, "
                              f"and 'script', 'hand', or 'web', separated by tabs")
         rows.append(cells)
@@ -102,6 +110,36 @@ def check_captures(rows, record):
     return bad, notes
 
 
+def is_web_address(url):
+    try:
+        parts = urlsplit(url)
+        return parts.scheme in ("http", "https") and "." in (parts.hostname or "").strip(".")
+    except ValueError:
+        return False
+
+
+def check_form(rows):
+    """Check the page marks of each capture, and the URLs and dates of web captures."""
+    bad = []
+    for slug, where, _, how in rows:
+        path = RAW / f"{slug}.txt"
+        if not path.is_file():
+            continue
+        text = path.read_text(encoding="utf-8")
+        wrong = [n for n, (kind, _) in fingerprints(slug).items() if kind not in MARKS[how]]
+        if wrong:
+            bad.append(f"raw/{slug}.txt: the mark on p. {', '.join(wrong)} does not fit '{how}' in sources.tsv")
+        if how != "web":
+            continue
+        urls, pages = where.split(" "), PAGE_RE.split(text)[2::2]
+        if len(urls) != len(pages):
+            bad.append(f"raw/{slug}.txt has {len(pages)} page(s) for {len(urls)} URL(s) in sources.tsv")
+        for n, (url, page) in enumerate(zip(urls, pages), 1):
+            if not re.match(rf"\s*URL: {re.escape(url)}\nDate: \S", page):
+                bad.append(f"raw/{slug}.txt: p. {n} does not start with 'URL: {url}' and a 'Date:' line")
+    return bad
+
+
 def extract(rows):
     """Extract each row's PDF, four at a time. Return the failure messages."""
     RAW.mkdir(exist_ok=True)
@@ -135,7 +173,7 @@ def main() -> int:
             if p.suffix.lower() == ".pdf" and p.name not in pdfs]
     bad += [f"listed PDF is missing: {pdf}" for pdf in pdfs if not (ROOT / pdf).is_file()]
     bad += [f"not a web address: {url}" for r in rows if r[3] == "web"
-            for url in r[1].split(" ") if not url.startswith("https://")]
+            for url in r[1].split(" ") if not is_web_address(url)]
 
     def missing(how):
         return [r for r in rows if r[3] == how and not (RAW / f"{r[0]}.txt").is_file()]
@@ -149,7 +187,7 @@ def main() -> int:
     bad += [f"no web capture: raw/{r[0]}.txt. Restore it from a backup, or copy the text "
             f"again from {r[1]}" for r in missing("web")]
     differ, notes = check_captures(rows, record=not check)
-    bad += differ
+    bad += differ + check_form(rows)
     for line in bad + notes:
         print(line)
     print(f"{len(rows)} listed, {sum(len(missing(k)) for k in ('script', 'hand', 'web'))} without a capture, "

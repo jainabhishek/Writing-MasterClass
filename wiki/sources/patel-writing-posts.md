@@ -7,7 +7,7 @@ updated: 2026-12-29
 author: Dwarkesh Patel
 date: 2025-04-20 to 2026-12-18
 source_path: raw/patel-writing-posts.txt
-source_url: "https://x.com/dwarkesh_sp"
+source_url: "https://x.com/dwarkesh_sp/status/1914063267196256765 https://x.com/dwarkesh_sp/status/1968012981016608934 https://x.com/dwarkesh_sp/status/2127492331205234698 https://x.com/dwarkesh_sp/status/2134018906188865747"
 tags: [nonfiction, clarity, essays, revision, thinking]
 ---
 
@@ -17,14 +17,14 @@ tags: [nonfiction, clarity, essays, revision, thinking]
 
 ## Summary
 
-The page numbers here are post numbers, oldest first.
+The page numbers here are post numbers, oldest first. Each date links to the post on X.
 
 | Post | Date | Point |
 |---|---|---|
-| p. 1 | 20 April 2025 | Ask what you are trying to say, and write that |
-| p. 2 | 16 September 2025 | How Patel repairs a friend's announcement |
-| p. 3 | 30 November 2026 | Why writing is so much slower than talking |
-| p. 4 | 18 December 2026 | Why the first sentence matters to the writer too |
+| p. 1 | [20 April 2025](https://x.com/dwarkesh_sp/status/1914063267196256765) | Ask what you are trying to say, and write that |
+| p. 2 | [16 September 2025](https://x.com/dwarkesh_sp/status/1968012981016608934) | How Patel repairs a friend's announcement |
+| p. 3 | [30 November 2026](https://x.com/dwarkesh_sp/status/2127492331205234698) | Why writing is so much slower than talking |
+| p. 4 | [18 December 2026](https://x.com/dwarkesh_sp/status/2134018906188865747) | Why the first sentence matters to the writer too |
 
 ## Lessons
 

@@ -363,7 +363,7 @@ Concept page: [[openings]]. Exercises here: 9.
 
 Concept page: [[finding-your-point]]. Exercises here: 3.
 
-- **Four questions about your topic** `15 min` — Answer four questions, such as what you keep telling people about the topic. Start the piece with the best answer. Gwern ([[gwern-make-me-care]], p. 1).
+- **Four questions about your topic** `15 min` — Answer four questions, such as what you keep telling people about the topic. Start the piece with the most interesting answer. Gwern ([[gwern-make-me-care]], p. 1).
 - **Say it, then write it** `15 min` `wiki` — Record yourself for two minutes while you explain the idea to someone new to it. Compare your first words with the first line of the draft. This wiki, from Patel ([[patel-writing-posts]], p. 2).
 - **Delete three paragraphs** `15 min` `wiki` — Cut the first three paragraphs of an essay. Put back only what the reader misses. This wiki, from Patel ([[patel-writing-posts]], p. 2).
 

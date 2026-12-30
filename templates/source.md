@@ -7,7 +7,7 @@ updated: <YYYY-MM-DD>
 author: <author>
 date: <date or unknown>
 source_path: raw/<slug>.txt
-source_pdf: "<PDF file name>"   # for a web source: source_url: "<URL>"
+source_pdf: "<PDF file name>"   # for a web source: source_url: "<URL> <URL>", each URL in sources.tsv
 tags: []
 ---
 

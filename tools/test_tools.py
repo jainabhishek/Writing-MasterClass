@@ -30,7 +30,7 @@ CAPTURE_C = """Title: C
 He is unable to write every day. He says you can't stop now. Then he rewrites
 """
 CAPTURE_B = """Title: B
-=== PAGE 1 [text] ===
+=== PAGE 1 [transcribed] ===
 Some other words entirely, from another writer.
 """
 
@@ -289,6 +289,14 @@ class Lint(Wiki):
         self.write("dedup-ignore.txt", "topic topics  # test\n")
         self.assertNotRegex(self.run_tool("lint.py")[1], r"\nduplicates \(")
 
+    def test_duplicate_source_among_several_urls(self):
+        self.page("sources/src.md", "See [[topic]].", "source", "Alpha guide",
+                  'source_path: raw/src.txt\nsource_url: "https://a.example/1 https://a.example/2"\n')
+        for urls, code in (("https://a.example/2", 1), ("https://a.example/9 http://www.a.example/1/", 1),
+                           ("https://a.example/3", 0), ("https://a.example", 0)):
+            got, out = self.run_tool("dedup.py", "check", "zebra", "--title", "Zebra", "--url", urls)
+            self.assertEqual(got, code, f"{urls}: {out}")
+
     def test_every_check_has_a_test(self):
         source = (TOOLS / "lint.py").read_text(encoding="utf-8")
         checks = re.findall(r'^        \("([\w-]+)", check_', source, re.M)
@@ -369,7 +377,7 @@ class ExtractPdfs(Wiki):
             swapped = re.sub(r"\b(else|entirely)\b", "changed", whole).replace("either", "neither")
             self.assertNotEqual(swapped, whole)
             for broken in ("", "=== PAGE 1 [text] ===\n", whole[:len(whole) * 2 // 3], whole + "more",
-                           swapped, whole.replace("PAGE 1 [text]", "PAGE 1 [ocr]"),
+                           swapped, re.sub(r"PAGE 1 \[\w+\]", "PAGE 1 [ocr]", whole),
                            whole + "=== PAGE 9 [text] ===\nmore\n"):
                 self.write(f"raw/{name}.txt", broken)
                 for args in ((), ("--check",)):
@@ -424,15 +432,46 @@ class ExtractPdfs(Wiki):
 
     def test_web_source_needs_a_capture_and_no_pdf(self):
         rows = (self.root / "sources.tsv").read_text(encoding="utf-8")
-        self.write("sources.tsv", rows + "post\thttps://a.example/1 https://a.example/2\tP\tweb\n")
+        one, two = "https://a.example/1", "http://a.example/2"
+
+        def item(n, url, date="Date: 2026-01-01", mark="web"):
+            return f"=== PAGE {n} [{mark}] ===\nURL: {url}\n{date}\n\nSome words\n"
+
+        self.write("sources.tsv", f"{rows}post\t{one} {two}\tP\tweb\n")
         code, out = self.check()
         self.assertEqual(code, 1, out)
         self.assertIn("no web capture: raw/post.txt", out)
-        self.write("raw/post.txt", "=== PAGE 1 [web] ===\nSome words\n")
+        marks = self.root / "captures.tsv"
+        before = marks.read_text(encoding="utf-8")
+        for text, message in (
+                (item(1, one), "has 1 page(s) for 2 URL(s)"),
+                (item(1, one) + item(2, one), "p. 2 does not start with"),
+                (item(1, two) + item(2, one), "p. 1 does not start with"),
+                (item(1, one) + item(2, two, date=""), "p. 2 does not start with"),
+                (item(1, one) + item(2, two, mark="ocr"), "the mark on p. 2 does not fit 'web'")):
+            marks.write_text(before, encoding="utf-8")
+            self.write("raw/post.txt", text)
+            for args in ((), ("--check",)):
+                code, out = self.check(*args)
+                self.assertEqual(code, 1, out)
+                self.assertIn(message, out)
+        marks.write_text(before, encoding="utf-8")
+        self.write("raw/post.txt", item(1, one) + item(2, two))
         self.assertEqual(self.check()[0], 0)
         self.assertEqual(self.check("--check")[0], 0)
-        self.write("sources.tsv", rows + "post\tpost.pdf\tP\tweb\n")
-        self.assertIn("not a web address: post.pdf", self.check("--check")[1])
+
+    def test_second_column_that_is_not_a_web_address(self):
+        rows = (self.root / "sources.tsv").read_text(encoding="utf-8")
+        for bad in ("post.pdf", "https://", "https://.", "ftp://a.example/1", "https://a", "https://[a"):
+            self.write("sources.tsv", f"{rows}post\t{bad}\tP\tweb\n")
+            self.assertIn(f"not a web address: {bad}", self.check("--check")[1])
+
+    def test_mark_that_does_not_fit_the_kind_of_capture(self):
+        for name, whole, mark in (("src", CAPTURE_A, "transcribed"), ("other", CAPTURE_B, "ocr")):
+            (self.root / "captures.tsv").unlink()
+            self.write(f"raw/{name}.txt", re.sub(r"PAGE 1 \[\w+\]", f"PAGE 1 [{mark}]", whole))
+            self.assertIn(f"raw/{name}.txt: the mark on p. 1 does not fit", self.check()[1])
+            self.write(f"raw/{name}.txt", whole)
 
     def test_bad_manifest_line(self):
         self.write("sources.tsv", "src\ta.pdf\tA\n")

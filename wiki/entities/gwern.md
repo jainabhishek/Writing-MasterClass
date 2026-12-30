@@ -9,11 +9,11 @@ tags: [essayist, nonfiction, web-writing]
 
 # Gwern
 
-> Writer of long nonfiction essays on the website gwern.net. This wiki holds one of them ([[gwern-make-me-care]], p. 1).
+> Writer of the essay "First, Make Me Care", on the website gwern.net ([[gwern-make-me-care]], p. 1).
 
 ## Overview
 
-Gwern's advice is for nonfiction, and above all for blogs and essays ([[gwern-make-me-care]], p. 1). It starts from a reader who has not yet decided to read. That reader wants a reason to care before any background ([[gwern-make-me-care]], p. 1).
+Gwern's advice is for nonfiction, and names blogs and essays ([[gwern-make-me-care]], p. 1). It starts from a reader who has not yet decided to read. That reader wants a reason to care before any background ([[gwern-make-me-care]], p. 1).
 
 ## Known for teaching
 

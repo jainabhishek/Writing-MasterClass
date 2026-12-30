@@ -19,7 +19,7 @@ tags: [nonfiction, openings, hooks, essays, titles]
 
 Gwern says that most nonfiction introductions start with history that the reader has no reason to want (p. 1). The fix is to find the anomaly in the topic, put it in one phrase, and start there. The background can follow later. The essay teaches this with one long example, the empire of Venice (p. 1).
 
-The essay is one web page, so every citation here is p. 1.
+The essay is [one web page](https://gwern.net/blog/2026/make-me-care), so every citation here is p. 1.
 
 ## Lessons
 
