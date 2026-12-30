@@ -1,13 +1,13 @@
 ---
 title: "<Source Title>"
 type: source
-kind: <class-guide | outline | script | pitch | story-bible | draft | interview | cheat-sheet>
+kind: <class-guide | outline | script | pitch | story-bible | draft | interview | cheat-sheet | essay | posts>
 created: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
 author: <author>
 date: <date or unknown>
 source_path: raw/<slug>.txt
-source_pdf: "<PDF file name>"
+source_pdf: "<PDF file name>"   # for a web source: source_url: "<URL> <URL>", each URL in sources.tsv
 tags: []
 ---
 

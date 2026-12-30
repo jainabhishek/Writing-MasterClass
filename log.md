@@ -96,3 +96,23 @@ Append-only. Newest at the bottom.
 - a fourth reviewer found no invented quote, no false number, no wrong page number, and no false disagreement. Its three blockers were in check_citations.
 - 19 sentences presented advice in a guide as the writer's own habit; they now say who gives the advice
 - the publishing page now has the exception that Gay's guide allows for self-publishing
+
+## [2026-12-29] schema | Web pages can be sources
+- sources.tsv: a source can now be `web`, with URLs in place of a PDF; extract_pdfs reports a missing web capture
+- CLAUDE.md: how to capture a web page, and what a page number means there
+
+## [2026-12-29] ingest | First, Make Me Care
+## [2026-12-29] ingest | Four posts on writing
+- an essay by Gwern, and four posts by Dwarkesh Patel; replies by other people were left out
+- new concept page: finding-your-point. No page taught a nonfiction writer to find the claim and put it first.
+- also changed: openings, titles, drafting-and-revision, self-doubt-and-writers-block, overview, exercise-catalog
+
+## [2026-12-30] lint | Review of the two web sources
+- a reviewer compared both captures with the live pages, and found no difference in the words. The verdict was "not yet": three blockers.
+- CLAUDE.md still said that every source is a PDF, and that only two captures need a backup. It now covers web sources.
+- finding-your-point: removed a disagreement about openings that Gladwell's guide does not support. Two remarks by Patel are no longer presented as Patel's methods.
+- the entry "Four posts on writing" says that no page taught a nonfiction writer to find the claim first. That was too strong: the Woodward and Gladwell guides teach parts of it, and no concept page joined them.
+
+## [2026-12-30] schema | Checks for web captures
+- extract_pdfs: the mark on each page must fit the kind of capture. A web capture needs one page for each URL, with its URL and date. Both web captures were changed: one got its URL line, and one got a note about an image.
+- dedup: a source_url can hold several URLs, and one shared URL is enough for a match

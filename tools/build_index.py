@@ -11,7 +11,7 @@ topics", so a new page never disappears.
 from wikilib import INDEX_FILE, load_wiki, options, require_layout
 
 GROUPS = [
-    ("Starting and planning", "finding-ideas journals-and-observation outlining-and-planning research"),
+    ("Starting and planning", "finding-ideas finding-your-point journals-and-observation outlining-and-planning research"),
     ("Story", "plot-and-structure openings endings scene-construction conflict-and-stakes suspense-and-pacing theme-and-meaning"),
     ("People and voice", "character-development villains-and-monsters dialogue point-of-view voice-and-style humor setting-and-worldbuilding"),
     ("True stories", "interviewing-and-reporting memory-and-personal-material writing-about-real-people writing-for-social-change"),

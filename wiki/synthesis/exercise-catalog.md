@@ -12,7 +12,7 @@ tags: [exercises, practice, writing-prompts]
 
 ## How to read an entry
 
-- **The writer** is the person whose class guide or workbook prints the exercise. MasterClass staff wrote many of the tasks, so an exercise is not always the writer's own habit.
+- **The writer** is the person whose class guide, workbook, essay, or post holds the exercise. MasterClass staff wrote many of the tasks, so an exercise is not always the writer's own habit.
 - `15 min` marks a task that takes about 15 minutes or less. The mark is this wiki's estimate from the task, and not a claim by the writer. For a habit, it covers one session. These entries come first in each group.
 - `shared` marks one task that two or more guides print in the same or nearly the same words. Count it as one MasterClass voice, and not as writers who agree. See [[shared-house-text]].
 - `wiki` marks an exercise that this wiki invented from a source. The guide does not set it.
@@ -359,6 +359,14 @@ Concept page: [[openings]]. Exercises here: 9.
 - **Four openings** — Write four opening scenes for a pilot. Vary the characters and the way that the lead appears, and pick the best. Rhimes ([[rhimes-class-guide]], p. 31).
 - **Chapter one** — Write your first chapter, and end it on a cliffhanger. Stine ([[stine-class-guide]], p. 30).
 
+### Finding your point
+
+Concept page: [[finding-your-point]]. Exercises here: 3.
+
+- **Four questions about your topic** `15 min` — Answer four questions, such as what you keep telling people about the topic. Start the piece with the most interesting answer. Gwern ([[gwern-make-me-care]], p. 1).
+- **Say it, then write it** `15 min` `wiki` — Record yourself for two minutes while you explain the idea to someone new to it. Compare your first words with the first line of the draft. This wiki, from Patel ([[patel-writing-posts]], p. 2).
+- **Delete three paragraphs** `15 min` `wiki` — Cut the first three paragraphs of an essay. Put back only what the reader misses. This wiki, from Patel ([[patel-writing-posts]], p. 2).
+
 ### Endings
 
 Concept page: [[endings]]. Exercises here: 11.
@@ -685,7 +693,7 @@ Concept page: [[writing-for-social-change]]. Exercises here: 1.
 
 ## Count
 
-This catalog lists **466 exercises** in 36 skill groups. Of these, 142 have the `15 min` mark, 24 have the `shared` mark, and 21 have the `wiki` mark. A script counted the entries in the finished page on 2026-12-29.
+This catalog lists **469 exercises** in 37 skill groups. Of these, 145 have the `15 min` mark, 24 have the `shared` mark, and 23 have the `wiki` mark. A script counted the entries in the finished page on 2026-12-29.
 
 The number depends on how tasks are split. A source page may put several tasks in one item, and this catalog lists them separately when you can do them on separate days. It joins tasks into one entry when guides share the text, or when the steps depend on each other. The query letter is one entry because three guides set the same task.
 

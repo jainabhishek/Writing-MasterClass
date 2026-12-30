@@ -8,11 +8,11 @@ tags: [overview, craft, start-here]
 
 # Overview: how to use this wiki to write better
 
-> Twenty writers teach here. They agree on a few habits, and disagree on almost every method. Take the habits from all of them, and choose the methods that suit your piece.
+> Twenty-two writers teach here. They agree on a few habits, and disagree on almost every method. Take the habits from all of them, and choose the methods that suit your piece.
 
 ## What is in here
 
-The library holds 39 PDFs: 20 class guides, and 19 companion documents such as outlines, scripts, drafts, and interview transcripts. The guides say what the writers advise. The companion documents show what writers did, and they are often the better teacher.
+The library holds 39 PDFs: 20 class guides, and 19 companion documents such as outlines, scripts, drafts, and interview transcripts. It also holds two web sources on nonfiction, by Gwern and Dwarkesh Patel. The guides say what the writers advise. The companion documents show what writers did, and they are often the better teacher.
 
 ## Where to start
 
@@ -20,10 +20,11 @@ The library holds 39 PDFs: 20 class guides, and 19 companion documents such as o
 |---|---|
 | Practice today | [[exercise-catalog]], "Pick one now" |
 | Start something new | [[finding-ideas]], then [[outlining-and-planning]] |
+| Write an essay, a post, or an announcement | [[finding-your-point]], then [[openings]] and [[titles]] |
 | Fix a draft | [[drafting-and-revision]], then [[scene-construction]] and [[dialogue]] |
 | Get unstuck | [[self-doubt-and-writers-block]] and [[writing-routine]] |
 | Write about your own life | [[memory-and-personal-material]] and [[writing-about-real-people]] |
-| Write reported nonfiction | [[research]], [[interviewing-and-reporting]], and [[voice-and-style]] |
+| Write reported nonfiction | [[finding-your-point]], [[research]], [[interviewing-and-reporting]], and [[voice-and-style]] |
 | Write poems | [[poetic-craft]] and [[performance-and-reading-aloud]] |
 | Write for the screen | [[writing-for-stage-and-screen]] and [[writing-a-series]] |
 | Send work out | [[feedback-and-collaboration]] and [[publishing-and-career]] |

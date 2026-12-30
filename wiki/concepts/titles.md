@@ -26,6 +26,8 @@ tags: [titles, hooks, marketing, revision]
 4. Look for two words that pull against each other, as in *Unsafe at Any Speed*.
 5. Show the list to friends, and listen to what they expect.
 
+**Gwern: name the contradiction.** Put the most surprising thing about your topic in one sentence, and cut the title out of it. An empire with no agriculture becomes "Empires Without Farms" ([[gwern-make-me-care]], p. 1). It works like the two opposed words in Gladwell's method. That comparison is this wiki's.
+
 **Stine: the title does the setup.** Give only the basics. *Give Me a K-I-L-L* tells you that there are cheerleaders and that someone will die ([[stine-class-guide]], p. 10).
 
 **Patterson's guide: write three more.** From your outline, find three alternative titles ([[patterson-class-guide]], p. 51).
