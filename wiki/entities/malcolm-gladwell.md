@@ -1,0 +1,48 @@
+---
+title: Malcolm Gladwell
+type: entity
+subtype: person
+created: 2026-12-29
+updated: 2026-12-29
+tags: [nonfiction, journalism, magazine-writing, new-yorker]
+---
+
+# Malcolm Gladwell
+
+> A New Yorker staff writer and author who explains ideas from social science through people and stories.
+
+## Overview
+
+Gladwell joined The New Yorker in 1996 ([[gladwell-class-guide]], p. 2). His books include *The Tipping Point*, *Blink*, *Outliers*, *What the Dog Saw*, and *David and Goliath*. He also hosts the podcast *Revisionist History* (p. 2). Page numbers on this page refer to [[gladwell-class-guide]].
+
+He is known for teaching three things. The first is how to make a hard idea clear and worth repeating (p. 7). The second is how to control when the reader learns each fact (pp. 9, 25). The third is how to show a person through their surroundings (p. 23).
+
+## How he works
+
+- He thinks about a piece about ten times longer than he takes to write it (p. 37).
+- He writes in the morning, and counts one good page as a productive day (p. 37).
+- He tells an idea to several people, and watches their faces and questions (p. 15).
+- He starts to write after the first interview (p. 37).
+- He interviews slowly, says "wait" often, and stops when he yawns (p. 19).
+- He finds the ending early and works backward (p. 37).
+
+## Key facts
+
+- His prose tested at an eighth- and ninth-grade reading level, which pleased him (p. 27).
+- *The Tipping Point* reached the bestseller list two or three years after publication, after long promotion (p. 40).
+- He looks for subjects whom he likes, and avoids attack pieces (p. 25).
+- A playwright copied parts of his 1997 profile "Damaged". He answered with "Something Borrowed", an essay that partly defends her (pp. 55-60).
+- He once tried on purpose to write like Michael Lewis (p. 45).
+
+## Relationships
+
+- [[david-sedaris]] — another nonfiction writer in this wiki. Sedaris builds essays on his own life ([[sedaris-class-guide]], p. 12). Gladwell warns against first-person writing ([[gladwell-class-guide]], p. 14).
+
+## Appears in
+
+- [[gladwell-class-guide]]
+
+## Contradictions / open questions
+
+- He warns against the first person (p. 14), yet "Something Borrowed" is told in it (pp. 55-60). The likely reason is that he was part of the dispute.
+- The guide dates *David and Goliath* to 2015 (p. 2). Check the first-edition date before you cite it.

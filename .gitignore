@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.obsidian/workspace*.json
+.obsidian/cache
+# Copyrighted originals and their text copies stay on this Mac
+*.pdf
+*.PDF
+raw/*

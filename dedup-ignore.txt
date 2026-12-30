@@ -1,0 +1,5 @@
+# Page pairs that are not duplicates. tools/dedup.py and tools/lint.py skip them.
+# One pair per line: two slugs, then an optional reason after "#".
+baldacci-the-innocent-outline baldacci-the-fix-outline  # outlines of two different novels
+rhimes-greys-anatomy-pitch rhimes-greys-anatomy-pilot  # a pitch document and a script
+stine-slappy-outline-revised stine-slappy-outline-original  # two versions, kept apart to compare them

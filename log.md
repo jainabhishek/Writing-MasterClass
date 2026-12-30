@@ -1,0 +1,56 @@
+# Log
+
+Append-only. Newest at the bottom.
+
+## [2026-12-29] schema | Wiki created
+- pattern: Karpathy, llm-wiki.md (gist 442a6bf555914893e9891c11519de94f)
+- tools: search, dedup, lint, and sync_agents come from ai-agent-wiki; the others are new
+
+## [2026-12-29] ingest | Amanda Gorman Teaches Writing and Performing Poetry
+## [2026-12-29] ingest | Amy Tan Teaches Fiction, Memory, and Imagination
+## [2026-12-29] ingest | Bob Woodward Teaches Investigative Journalism
+## [2026-12-29] ingest | David Baldacci: handwritten outline for The Fix
+## [2026-12-29] ingest | David Baldacci: handwritten outline for The Innocent
+## [2026-12-29] ingest | Shonda Rhimes: Scandal pilot, early draft (Damage Control)
+## [2026-12-29] ingest | Shonda Rhimes: Grey's Anatomy pilot script
+## [2026-12-29] ingest | Shonda Rhimes: Scandal pilot, final draft
+## [2026-12-29] ingest | Shonda Rhimes: Scandal episode 301 script (It's Handled)
+## [2026-12-29] ingest | Shonda Rhimes: Grey's Anatomy story bible
+## [2026-12-29] ingest | Shonda Rhimes: Grey's Anatomy original pitch (Surgeons)
+## [2026-12-29] ingest | Billy Collins Teaches Reading and Writing Poetry
+## [2026-12-29] ingest | Dan Brown Teaches Writing Thrillers
+## [2026-12-29] ingest | David Mamet Teaches Dramatic Writing
+## [2026-12-29] ingest | R.L. Stine: character cheat sheet for Give Me a K-I-L-L
+## [2026-12-29] ingest | James Patterson and Howard Roughan: outline for Honeymoon
+## [2026-12-29] ingest | R.L. Stine: I Am Slappy's Evil Twin, original outline
+## [2026-12-29] ingest | R.L. Stine: I Am Slappy's Evil Twin, revised outline
+## [2026-12-29] ingest | Judy Blume Teaches Writing
+## [2026-12-29] ingest | Joy Harjo Teaches Poetic Thinking
+## [2026-12-29] ingest | James Patterson Teaches Writing
+## [2026-12-29] ingest | Skillen: Labor Day, revised draft
+## [2026-12-29] ingest | Skillen: Labor Day, original draft
+## [2026-12-29] ingest | Skillen: Labor Day, tracked changes
+## [2026-12-29] ingest | Margaret Atwood Teaches Creative Writing
+## [2026-12-29] ingest | Malcolm Gladwell Teaches Writing
+## [2026-12-29] ingest | N. K. Jemisin Teaches Fantasy and Science Fiction Writing
+## [2026-12-29] ingest | Corey Waite Arnold: Near Death (short story)
+## [2026-12-29] ingest | Bob Woodward: interview with Barack Obama, July 10, 2010
+## [2026-12-29] ingest | Roxane Gay Teaches Writing for Social Change
+## [2026-12-29] ingest | R.L. Stine Teaches Writing for Young Audiences
+## [2026-12-29] ingest | Shonda Rhimes Teaches Writing for Television
+## [2026-12-29] ingest | Salman Rushdie Teaches Storytelling and Writing
+## [2026-12-29] ingest | Shonda Rhimes: Scandal alternative opening scenes
+## [2026-12-29] ingest | Bob Woodward and Robert Costa: interview with Donald Trump, 2016
+## [2026-12-29] ingest | Walter Mosley Teaches Fiction and Storytelling
+## [2026-12-29] ingest | David Baldacci Teaches Mystery and Thriller Writing
+## [2026-12-29] ingest | David Sedaris Teaches Storytelling and Humor
+## [2026-12-29] ingest | Joyce Carol Oates Teaches the Art of the Short Story
+- one batch of 39 PDFs; each has a page in wiki/sources/ with the same slug as its capture
+- also written: 20 writer pages, 36 concept pages, overview, exercise-catalog, shared-house-text
+- the two Baldacci outlines are transcriptions from page images
+
+## [2026-12-29] lint | First full check
+- tools/lint.py: 0 problems
+- tools/check_citations.py: no wrong page numbers. One quote is not in any capture: the title of a poem that gorman-class-guide prints only as an image (p. 12).
+- 24 random claims from concept pages compared by hand with their cited pages: all supported
+- error in the sources: the "magic lantern" remark is credited to Gladwell in one guide and to Woodward in another
