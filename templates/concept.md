@@ -1,36 +1,36 @@
 ---
-title: <Concept Name>
+title: "<Topic>"
 type: concept
 created: <YYYY-MM-DD>
 updated: <YYYY-MM-DD>
 tags: []
 ---
 
-# <Concept Name>
+# <Topic>
 
-> One-line definition.
+> One sentence: the main thing to know. (tools/build_index.py copies this line.)
 
-## Definition
+Leave out a section that has no real content.
 
-A clear, careful explanation of the concept as understood across the sources.
-Cite with real source-page wikilinks.
+## What the writers agree on
 
-## Why it matters
+Only writers who speak for themselves. See [[shared-house-text]].
 
-Its significance in the context of this wiki's topic.
+## Methods to try
 
-## Related concepts
+Named writer, concrete steps, and a citation: ([[source-slug]], p. 12).
 
-- <concept-page> — how they relate.
+## Where the writers disagree
 
-## Key entities
+Both sides, why they differ, and when each suits you. Mark the last part as
+this wiki's suggestion.
 
-- <entity-page> — relevance to this concept.
+## Seen in the drafts
 
-## Appears in
+Evidence from scripts, outlines, drafts, and interviews.
 
-- <source-page>
+## Exercises
 
-## Contradictions / open questions
+## Checklist
 
-- _None recorded._
+## Related
